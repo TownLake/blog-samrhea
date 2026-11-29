@@ -10,6 +10,7 @@ tags:
   - "Cloudflare"
   - "development"
 description: "One-click demos that your audience can use."
+dots_image: "2020-03-21-share-demos.dots.svg"
 art:
   place: grid
   props: [computer]

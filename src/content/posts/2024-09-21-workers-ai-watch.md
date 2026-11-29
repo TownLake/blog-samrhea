@@ -12,6 +12,7 @@ tags:
   - "AI"
 description: "AI on the Apple Watch before Apple AI."
 
+dots_image: "2024-09-21-workers-ai-watch.dots.svg"
 art:
   place: grid
   props: [robot]

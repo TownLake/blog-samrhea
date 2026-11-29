@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A camera. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(106 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-10 16L-7 10H7L10 16Z" stroke-width="4"/>
+      <path d="M-20 13h7v3h-7z" stroke-width="4"/>
+      <path d="M-21 16h42q3 0 3 3v23q0 3 -3 3h-42q-3 0 -3 -3v-23q0 -3 3 -3z" stroke-width="4"/>
+      <path d="M14 20h6v4h-6z" stroke-width="4"/>
+      <path d="M-8.5 31a8.5 8.5 0 1 0 17 0a8.5 8.5 0 1 0 -17 0z" stroke-width="7" fill="none"/>
+      <path d="M-3.5 31a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0 -7 0z" stroke-width="4"/>
+    </g>
+    <path d="M-10 16L-7 10H7L10 16Z" fill="#b8b8b8"/>
+    <path d="M-20 13h7v3h-7z" fill="#ffffff"/>
+    <path d="M-21 16h42q3 0 3 3v23q0 3 -3 3h-42q-3 0 -3 -3v-23q0 -3 3 -3z" fill="#b8b8b8"/>
+    <path d="M14 20h6v4h-6z" fill="#ffffff"/>
+    <path d="M-11 31a11 11 0 1 0 22 0a11 11 0 1 0 -22 0z" fill="#000"/>
+    <path d="M-8.5 31a8.5 8.5 0 1 0 17 0a8.5 8.5 0 1 0 -17 0z" fill="none" stroke="#ffffff" stroke-width="3"/>
+    <path d="M-3.5 31a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0 -7 0z" fill="#ffffff"/>
+  </g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A capitol. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(68 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-40 34h12v8h-12z" stroke-width="4"/>
+      <path d="M28 34h12v8h-12z" stroke-width="4"/>
+      <path d="M-14 26Q-14 9 0 9Q14 9 14 26Z" stroke-width="4"/>
+      <path d="M-2 3h4v7h-4z" stroke-width="4"/>
+      <path d="M-16 24h32v4h-32z" stroke-width="4"/>
+      <path d="M-22 31h3v11h-3z" stroke-width="4"/>
+      <path d="M-14 31h3v11h-3z" stroke-width="4"/>
+      <path d="M-6 31h3v11h-3z" stroke-width="4"/>
+      <path d="M3 31h3v11h-3z" stroke-width="4"/>
+      <path d="M11 31h3v11h-3z" stroke-width="4"/>
+      <path d="M19 31h3v11h-3z" stroke-width="4"/>
+      <path d="M-26 28h52v3h-52z" stroke-width="4"/>
+      <path d="M-42 42h84v3h-84z" stroke-width="4"/>
+      <path d="M-34 45h68v3h-68z" stroke-width="4"/>
+    </g>
+    <path d="M-40 34h12v8h-12z" fill="#b8b8b8"/>
+    <path d="M28 34h12v8h-12z" fill="#b8b8b8"/>
+    <path d="M-14 26Q-14 9 0 9Q14 9 14 26Z" fill="#b8b8b8"/>
+    <path d="M-2 3h4v7h-4z" fill="#ffffff"/>
+    <path d="M-16 24h32v4h-32z" fill="#ffffff"/>
+    <path d="M-22 31h3v11h-3z" fill="#b8b8b8"/>
+    <path d="M-14 31h3v11h-3z" fill="#b8b8b8"/>
+    <path d="M-6 31h3v11h-3z" fill="#b8b8b8"/>
+    <path d="M3 31h3v11h-3z" fill="#b8b8b8"/>
+    <path d="M11 31h3v11h-3z" fill="#b8b8b8"/>
+    <path d="M19 31h3v11h-3z" fill="#b8b8b8"/>
+    <path d="M-26 28h52v3h-52z" fill="#ffffff"/>
+    <path d="M-42 42h84v3h-84z" fill="#ffffff"/>
+    <path d="M-34 45h68v3h-68z" fill="#b8b8b8"/>
+  </g>
+</svg>

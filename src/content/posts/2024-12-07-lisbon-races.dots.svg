@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A car at speed. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(57 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-30 30H30Q33 30 33 34V40H-33V34Q-33 30 -30 30Z" stroke-width="4" transform="translate(8 0) scale(1)"/>
+      <path d="M-17 30L-10 19H10L19 30Z" stroke-width="4" transform="translate(8 0) scale(1)"/>
+      <path d="M-12 29L-8 21H-1V29Z" stroke-width="4" transform="translate(8 0) scale(1)"/>
+      <path d="M2 21H9L15 29H2Z" stroke-width="4" transform="translate(8 0) scale(1)"/>
+      <path d="M-24 41a6 6 0 1 0 12 0a6 6 0 1 0 -12 0z" stroke-width="4" transform="translate(8 0) scale(1)"/>
+      <path d="M12 41a6 6 0 1 0 12 0a6 6 0 1 0 -12 0z" stroke-width="4" transform="translate(8 0) scale(1)"/>
+      <path d="M30 32h3v3h-3z" stroke-width="4" transform="translate(8 0) scale(1)"/>
+      <path d="M-44 24h14v2h-14z" stroke-width="4"/>
+      <path d="M-40 31h10v2h-10z" stroke-width="4"/>
+      <path d="M-44 38h14v2h-14z" stroke-width="4"/>
+    </g>
+    <path d="M-30 30H30Q33 30 33 34V40H-33V34Q-33 30 -30 30Z" fill="#b8b8b8" transform="translate(8 0) scale(1)"/>
+    <path d="M-17 30L-10 19H10L19 30Z" fill="#b8b8b8" transform="translate(8 0) scale(1)"/>
+    <path d="M-12 29L-8 21H-1V29Z" fill="#ffffff" transform="translate(8 0) scale(1)"/>
+    <path d="M2 21H9L15 29H2Z" fill="#ffffff" transform="translate(8 0) scale(1)"/>
+    <path d="M-24 41a6 6 0 1 0 12 0a6 6 0 1 0 -12 0z" fill="#ffffff" transform="translate(8 0) scale(1)"/>
+    <path d="M-20 41a2 2 0 1 0 4 0a2 2 0 1 0 -4 0z" fill="#000" transform="translate(8 0) scale(1)"/>
+    <path d="M12 41a6 6 0 1 0 12 0a6 6 0 1 0 -12 0z" fill="#ffffff" transform="translate(8 0) scale(1)"/>
+    <path d="M16 41a2 2 0 1 0 4 0a2 2 0 1 0 -4 0z" fill="#000" transform="translate(8 0) scale(1)"/>
+    <path d="M30 32h3v3h-3z" fill="#ffffff" transform="translate(8 0) scale(1)"/>
+    <path d="M-44 24h14v2h-14z" fill="#b8b8b8"/>
+    <path d="M-40 31h10v2h-10z" fill="#b8b8b8"/>
+    <path d="M-44 38h14v2h-14z" fill="#b8b8b8"/>
+  </g>
+</svg>

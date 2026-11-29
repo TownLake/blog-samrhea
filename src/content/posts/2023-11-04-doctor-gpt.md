@@ -9,6 +9,7 @@ tags:
   - "walkthrough"
   - "AI"
 description: "So, should I skip my annual check up?"
+dots_image: "2023-11-04-doctor-gpt.dots.svg"
 art:
   place: city
   time: day

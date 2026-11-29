@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A suitcase. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(99 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-8 16V9H8V16" stroke-width="6.5" fill="none"/>
+      <path d="M-19 16h38q3 0 3 3v24q0 3 -3 3h-38q-3 0 -3 -3v-24q0 -3 3 -3z" stroke-width="4"/>
+      <path d="M-13 16h3v30h-3z" stroke-width="4"/>
+      <path d="M10 16h3v30h-3z" stroke-width="4"/>
+    </g>
+    <path d="M-8 16V9H8V16" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+    <path d="M-19 16h38q3 0 3 3v24q0 3 -3 3h-38q-3 0 -3 -3v-24q0 -3 3 -3z" fill="#b8b8b8"/>
+    <path d="M-13 16h3v30h-3z" fill="#ffffff"/>
+    <path d="M10 16h3v30h-3z" fill="#ffffff"/>
+  </g>
+</svg>

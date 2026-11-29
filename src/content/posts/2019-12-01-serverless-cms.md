@@ -10,6 +10,7 @@ tags:
   - "serverless"
   - "Cloudflare"
 description: "What if a public blog was also weirdly transparent?"
+dots_image: "2019-12-01-serverless-cms.dots.svg"
 art:
   place: grid
   props: [folder]

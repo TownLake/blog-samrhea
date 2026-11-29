@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A chapel. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(95 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-1 1h2v12h-2z" stroke-width="4"/>
+      <path d="M-4 4h8v2h-8z" stroke-width="4"/>
+      <path d="M-16 47V27L0 14L16 27V47Z" stroke-width="4"/>
+      <path d="M-20 28L0 12L20 28" stroke-width="7" fill="none"/>
+    </g>
+    <path d="M-1 1h2v12h-2z" fill="#ffffff"/>
+    <path d="M-4 4h8v2h-8z" fill="#ffffff"/>
+    <path d="M-16 47V27L0 14L16 27V47Z" fill="#b8b8b8"/>
+    <path d="M-20 28L0 12L20 28" fill="none" stroke="#ffffff" stroke-width="3"/>
+    <path d="M-4 47V39Q0 34 4 39V47Z" fill="#000"/>
+    <path d="M-3 27a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z" fill="#000"/>
+  </g>
+</svg>

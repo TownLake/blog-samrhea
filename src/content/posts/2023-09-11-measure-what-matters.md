@@ -23,6 +23,7 @@ book:
     - "Lisbon"
     - "United 65"
 
+dots_image: "2023-09-11-measure-what-matters.dots.svg"
 art:
   place: grid
   props: [barchart]

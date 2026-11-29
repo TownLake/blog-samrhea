@@ -22,6 +22,7 @@ book:
   places:
     - "Austin"
 
+dots_image: "2025-12-27-all-these-worlds.dots.svg"
 art:
   place: space
   props:

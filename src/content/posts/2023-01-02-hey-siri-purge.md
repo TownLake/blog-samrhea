@@ -12,6 +12,7 @@ tags:
   - "Cloudflare"
   - "AI"
 description: "Purge the Cloudflare cache of your site with iOS Shortcuts"
+dots_image: "2023-01-02-hey-siri-purge.dots.svg"
 art:
   place: grid
   props: [microphone]

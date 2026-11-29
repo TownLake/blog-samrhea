@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A balance. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(97 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-24 12L-32 30M-24 12L-16 30M24 12L32 30M24 12L16 30" stroke-width="5.6" fill="none"/>
+      <path d="M-1.5 8h3v36h-3z" stroke-width="4"/>
+      <path d="M-12 44h24v3h-24z" stroke-width="4"/>
+      <path d="M-26 10h52v3h-52z" stroke-width="4"/>
+      <path d="M-3 7a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z" stroke-width="4"/>
+      <path d="M-35 30H-13Q-15 38 -24 38Q-33 38 -35 30Z" stroke-width="4"/>
+      <path d="M13 30H35Q33 38 24 38Q15 38 13 30Z" stroke-width="4"/>
+    </g>
+    <path d="M-24 12L-32 30M-24 12L-16 30M24 12L32 30M24 12L16 30" fill="none" stroke="#b8b8b8" stroke-width="1.6"/>
+    <path d="M-1.5 8h3v36h-3z" fill="#ffffff"/>
+    <path d="M-12 44h24v3h-24z" fill="#ffffff"/>
+    <path d="M-26 10h52v3h-52z" fill="#ffffff"/>
+    <path d="M-3 7a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z" fill="#ffffff"/>
+    <path d="M-35 30H-13Q-15 38 -24 38Q-33 38 -35 30Z" fill="#b8b8b8"/>
+    <path d="M13 30H35Q33 38 24 38Q15 38 13 30Z" fill="#b8b8b8"/>
+  </g>
+</svg>

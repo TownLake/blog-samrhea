@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A rising chart. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(47 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-22 36h8v10h-8z" stroke-width="4"/>
+      <path d="M-10 30h8v16h-8z" stroke-width="4"/>
+      <path d="M2 23h8v23h-8z" stroke-width="4"/>
+      <path d="M14 15h8v31h-8z" stroke-width="4"/>
+      <path d="M-26 46h52v2h-52z" stroke-width="4"/>
+      <path d="M-24 24L10 6" stroke-width="6" fill="none"/>
+      <path d="M14 3L4 3L10 12Z" stroke-width="4"/>
+    </g>
+    <path d="M-22 36h8v10h-8z" fill="#b8b8b8"/>
+    <path d="M-10 30h8v16h-8z" fill="#b8b8b8"/>
+    <path d="M2 23h8v23h-8z" fill="#b8b8b8"/>
+    <path d="M14 15h8v31h-8z" fill="#ffffff"/>
+    <path d="M-26 46h52v2h-52z" fill="#ffffff"/>
+    <path d="M-24 24L10 6" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <path d="M14 3L4 3L10 12Z" fill="#ffffff"/>
+  </g>
+</svg>

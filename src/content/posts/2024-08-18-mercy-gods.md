@@ -24,6 +24,7 @@ book:
     - "Sintra"
     - "Honest Greens"
 
+dots_image: "2024-08-18-mercy-gods.dots.svg"
 art:
   place: desert
   time: night

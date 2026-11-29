@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A wedge-shaped starship. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(64 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M42 26L-36 6V46Z" stroke-width="4"/>
+      <path d="M-36 19L-4 24V28L-36 33Z" stroke-width="4"/>
+      <path d="M-30 21h9v10h-9z" stroke-width="4"/>
+    </g>
+    <path d="M42 26L-36 6V46Z" fill="#b8b8b8"/>
+    <path d="M-36 19L-4 24V28L-36 33Z" fill="#ffffff"/>
+    <path d="M-30 21h9v10h-9z" fill="#ffffff"/>
+    <path d="M-27 24h3v4h-3z" fill="#000"/>
+    <path d="M-4 26H40" fill="none" stroke="#000" stroke-width="1"/>
+  </g>
+</svg>

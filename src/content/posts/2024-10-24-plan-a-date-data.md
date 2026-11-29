@@ -12,6 +12,7 @@ tags:
   - "AI"
 description: "Even less romantic than the app"
 
+dots_image: "2024-10-24-plan-a-date-data.dots.svg"
 art:
   place: grid
   props:

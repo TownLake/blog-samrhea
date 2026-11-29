@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A television showing a chart. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(43 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-8 2L0 10L8 2" stroke-width="6" fill="none"/>
+      <path d="M-15 41h4v5h-4z" stroke-width="4"/>
+      <path d="M11 41h4v5h-4z" stroke-width="4"/>
+      <path d="M-22 10h44q3 0 3 3v25q0 3 -3 3h-44q-3 0 -3 -3v-25q0 -3 3 -3z" stroke-width="4"/>
+      <path d="M-16 27h5v8h-5z" stroke-width="4"/>
+      <path d="M-8 22h5v13h-5z" stroke-width="4"/>
+      <path d="M0 25h5v10h-5z" stroke-width="4"/>
+      <path d="M8 17h5v18h-5z" stroke-width="4"/>
+    </g>
+    <path d="M-8 2L0 10L8 2" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <path d="M-15 41h4v5h-4z" fill="#ffffff"/>
+    <path d="M11 41h4v5h-4z" fill="#ffffff"/>
+    <path d="M-22 10h44q3 0 3 3v25q0 3 -3 3h-44q-3 0 -3 -3v-25q0 -3 3 -3z" fill="#b8b8b8"/>
+    <path d="M-21 14h42v23h-42z" fill="#000"/>
+    <path d="M-16 27h5v8h-5z" fill="#ffffff"/>
+    <path d="M-8 22h5v13h-5z" fill="#ffffff"/>
+    <path d="M0 25h5v10h-5z" fill="#ffffff"/>
+    <path d="M8 17h5v18h-5z" fill="#ffffff"/>
+  </g>
+</svg>

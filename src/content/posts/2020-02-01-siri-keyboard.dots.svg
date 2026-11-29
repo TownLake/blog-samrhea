@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A microphone. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(39 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M18 13Q23 20 18 27M-18 13Q-23 20 -18 27" stroke-width="6" fill="none"/>
+      <path d="M26 8Q35 20 26 32M-26 8Q-35 20 -26 32" stroke-width="6" fill="none"/>
+      <path d="M-12 20Q-12 36 0 36Q12 36 12 20" stroke-width="6.5" fill="none"/>
+      <path d="M-1.5 36h3v8h-3z" stroke-width="4"/>
+      <path d="M-9 44h18v3h-18z" stroke-width="4"/>
+      <path d="M0 5h0q7 0 7 7v10q0 7 -7 7h0q-7 0 -7 -7v-10q0 -7 7 -7z" stroke-width="4"/>
+    </g>
+    <path d="M18 13Q23 20 18 27M-18 13Q-23 20 -18 27" fill="none" stroke="#b8b8b8" stroke-width="2"/>
+    <path d="M26 8Q35 20 26 32M-26 8Q-35 20 -26 32" fill="none" stroke="#b8b8b8" stroke-width="2"/>
+    <path d="M-12 20Q-12 36 0 36Q12 36 12 20" fill="none" stroke="#b8b8b8" stroke-width="2.5"/>
+    <path d="M-1.5 36h3v8h-3z" fill="#ffffff"/>
+    <path d="M-9 44h18v3h-18z" fill="#ffffff"/>
+    <path d="M0 5h0q7 0 7 7v10q0 7 -7 7h0q-7 0 -7 -7v-10q0 -7 7 -7z" fill="#ffffff"/>
+    <path d="M-4 12h8v2h-8z" fill="#000"/>
+    <path d="M-4 17h8v2h-8z" fill="#000"/>
+    <path d="M-4 22h8v2h-8z" fill="#000"/>
+  </g>
+</svg>

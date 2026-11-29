@@ -24,6 +24,7 @@ book:
     - "Sintra"
     - "Stockholm"
 
+dots_image: "2024-10-03-ghost-brigades.dots.svg"
 art:
   place: city
   time: night

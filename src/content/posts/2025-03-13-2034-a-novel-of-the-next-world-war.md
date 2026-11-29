@@ -24,6 +24,7 @@ book:
     - "Sintra"
     - "Lisbon"
 
+dots_image: "2025-03-13-2034-a-novel-of-the-next-world-war.dots.svg"
 art:
   place: sea
   time: night

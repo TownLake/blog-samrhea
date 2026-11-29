@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A shirt. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(56 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-8 7Q0 14 8 7L20 11L31 22L24 29L18 24V47H-18V24L-24 29L-31 22L-20 11Z" stroke-width="4"/>
+      <path d="M6 21a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z" stroke-width="4"/>
+    </g>
+    <path d="M-8 7Q0 14 8 7L20 11L31 22L24 29L18 24V47H-18V24L-24 29L-31 22L-20 11Z" fill="#b8b8b8"/>
+    <path d="M6 21a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z" fill="#ffffff"/>
+  </g>
+</svg>

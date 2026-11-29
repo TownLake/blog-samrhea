@@ -56,6 +56,10 @@ const posts = defineCollection({
     draft: z.boolean().default(false),
     book: book.optional(),
     art: art.optional(),
+    /** The photo drawn in dots at the top of the post: a URL, or a path from the post or the repo root. */
+    dots_image: z.string().optional(),
+    /** Where to centre the crop of `dots_image`, as "x y": "50% 30%" or "0.5 0.3". */
+    dots_focus: z.string().optional(),
   }),
 });
 

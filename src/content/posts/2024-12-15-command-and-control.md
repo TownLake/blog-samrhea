@@ -23,6 +23,7 @@ book:
     - "Lisbon"
     - "Sintra"
 
+dots_image: "2024-12-15-command-and-control.dots.svg"
 art:
   place: sea
   props: [cargoship]

@@ -24,6 +24,7 @@ book:
     - "Sintra"
     - "the flu"
 
+dots_image: "2025-01-27-defense-protocol.dots.svg"
 art:
   place: sea
   props: [speedboat]

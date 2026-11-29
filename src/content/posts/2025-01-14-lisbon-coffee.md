@@ -10,6 +10,7 @@ tags:
   - "hits"
 description: "Or my son's recent property crime spree."
 
+dots_image: "2025-01-14-lisbon-coffee.dots.svg"
 art:
   place: lisbon
   props: [coffeecup]

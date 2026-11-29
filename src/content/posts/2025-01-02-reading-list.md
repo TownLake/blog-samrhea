@@ -10,6 +10,7 @@ tags:
   - "books"
 description: "Another year of Clancy."
 
+dots_image: "2025-01-02-reading-list.dots.svg"
 art:
   place: indoors
   props:

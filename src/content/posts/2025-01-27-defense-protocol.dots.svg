@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A speedboat. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(87 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-44 47q5 -4 10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0" stroke-width="6" fill="none"/>
+      <path d="M-56 38h20v2h-20z" stroke-width="4"/>
+      <path d="M-50 33h12v2h-12z" stroke-width="4"/>
+      <path d="M-2 30L5 20H11L9 30Z" stroke-width="4"/>
+      <path d="M-32 30H20L38 25L27 41H-28Z" stroke-width="4"/>
+      <path d="M-27 34h50v2h-50z" stroke-width="4"/>
+    </g>
+    <path d="M-44 47q5 -4 10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0" fill="none" stroke="#b8b8b8" stroke-width="2"/>
+    <path d="M-56 38h20v2h-20z" fill="#b8b8b8"/>
+    <path d="M-50 33h12v2h-12z" fill="#808080"/>
+    <path d="M-2 30L5 20H11L9 30Z" fill="#ffffff"/>
+    <path d="M-32 30H20L38 25L27 41H-28Z" fill="#b8b8b8"/>
+    <path d="M-27 34h50v2h-50z" fill="#ffffff"/>
+  </g>
+</svg>

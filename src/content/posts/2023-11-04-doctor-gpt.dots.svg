@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A first aid kit. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(99 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-8 14V8H8V14" stroke-width="6.5" fill="none"/>
+      <path d="M-20 14h40q3 0 3 3v25q0 3 -3 3h-40q-3 0 -3 -3v-25q0 -3 3 -3z" stroke-width="4"/>
+      <path d="M-3.5 19.5h7v20h-7z" stroke-width="4"/>
+      <path d="M-10 26h20v7h-20z" stroke-width="4"/>
+    </g>
+    <path d="M-8 14V8H8V14" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+    <path d="M-20 14h40q3 0 3 3v25q0 3 -3 3h-40q-3 0 -3 -3v-25q0 -3 3 -3z" fill="#b8b8b8"/>
+    <path d="M-13 29.5a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z" fill="#000"/>
+    <path d="M-3.5 19.5h7v20h-7z" fill="#ffffff"/>
+    <path d="M-10 26h20v7h-20z" fill="#ffffff"/>
+  </g>
+</svg>

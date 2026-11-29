@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A Lisbon tram. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(78 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M2 13L20 3" stroke-width="6" fill="none"/>
+      <path d="M-34 16H34V38Q34 40 32 40H-32Q-34 40 -34 38Z" stroke-width="4"/>
+      <path d="M-36 12h72v4h-72z" stroke-width="4"/>
+      <path d="M-30 20h10v9h-10z" stroke-width="4"/>
+      <path d="M-17.5 20h10v9h-10z" stroke-width="4"/>
+      <path d="M-5 20h10v9h-10z" stroke-width="4"/>
+      <path d="M7.5 20h10v9h-10z" stroke-width="4"/>
+      <path d="M20 20h10v9h-10z" stroke-width="4"/>
+      <path d="M-34 33h68v2h-68z" stroke-width="4"/>
+      <path d="M-27 40h54v2h-54z" stroke-width="4"/>
+      <path d="M-23 44a4 4 0 1 0 8 0a4 4 0 1 0 -8 0z" stroke-width="4"/>
+      <path d="M15 44a4 4 0 1 0 8 0a4 4 0 1 0 -8 0z" stroke-width="4"/>
+    </g>
+    <path d="M2 13L20 3" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <path d="M-34 16H34V38Q34 40 32 40H-32Q-34 40 -34 38Z" fill="#808080"/>
+    <path d="M-36 12h72v4h-72z" fill="#ffffff"/>
+    <path d="M-30 20h10v9h-10z" fill="#ffffff"/>
+    <path d="M-17.5 20h10v9h-10z" fill="#ffffff"/>
+    <path d="M-5 20h10v9h-10z" fill="#ffffff"/>
+    <path d="M7.5 20h10v9h-10z" fill="#ffffff"/>
+    <path d="M20 20h10v9h-10z" fill="#ffffff"/>
+    <path d="M-34 33h68v2h-68z" fill="#b8b8b8"/>
+    <path d="M-27 40h54v2h-54z" fill="#b8b8b8"/>
+    <path d="M-23 44a4 4 0 1 0 8 0a4 4 0 1 0 -8 0z" fill="#ffffff"/>
+    <path d="M15 44a4 4 0 1 0 8 0a4 4 0 1 0 -8 0z" fill="#ffffff"/>
+  </g>
+</svg>

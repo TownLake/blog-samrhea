@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A camel. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(84 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-24 26L-29 35" stroke-width="6" fill="none"/>
+      <path d="M-20 32h3.5v15h-3.5z" stroke-width="4"/>
+      <path d="M-11 32h3.5v15h-3.5z" stroke-width="4"/>
+      <path d="M4 32h3.5v15h-3.5z" stroke-width="4"/>
+      <path d="M12 32h3.5v15h-3.5z" stroke-width="4"/>
+      <path d="M-24 30Q-24 22 -16 22Q-10 9 -3 22Q2 22 8 22Q14 20 14 14L16 5H24L27 10L21 12L20 24Q20 34 12 34H-18Q-24 34 -24 30Z" stroke-width="4"/>
+    </g>
+    <path d="M-24 26L-29 35" fill="none" stroke="#b8b8b8" stroke-width="2"/>
+    <path d="M-20 32h3.5v15h-3.5z" fill="#b8b8b8"/>
+    <path d="M-11 32h3.5v15h-3.5z" fill="#b8b8b8"/>
+    <path d="M4 32h3.5v15h-3.5z" fill="#b8b8b8"/>
+    <path d="M12 32h3.5v15h-3.5z" fill="#b8b8b8"/>
+    <path d="M-24 30Q-24 22 -16 22Q-10 9 -3 22Q2 22 8 22Q14 20 14 14L16 5H24L27 10L21 12L20 24Q20 34 12 34H-18Q-24 34 -24 30Z" fill="#ffffff"/>
+  </g>
+</svg>

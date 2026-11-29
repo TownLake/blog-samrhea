@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A graduation cap. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(78 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-16 27V39Q0 47 16 39V27L0 34Z" stroke-width="4"/>
+      <path d="M0 11L31 22L0 33L-31 22Z" stroke-width="4"/>
+      <path d="M23 23V38" stroke-width="6" fill="none"/>
+      <path d="M21 38h4v7h-4z" stroke-width="4"/>
+    </g>
+    <path d="M-16 27V39Q0 47 16 39V27L0 34Z" fill="#b8b8b8"/>
+    <path d="M0 11L31 22L0 33L-31 22Z" fill="#ffffff"/>
+    <path d="M23 23V38" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <path d="M21 38h4v7h-4z" fill="#ffffff"/>
+  </g>
+</svg>

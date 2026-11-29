@@ -11,6 +11,7 @@ tags:
   - "networking"
   - "Cloudflare"
 description: "Running Argo Tunnel alongside Kubernetes."
+dots_image: "2019-07-20-sidecar-cloudflared.dots.svg"
 art:
   place: grid
   props: [tram]

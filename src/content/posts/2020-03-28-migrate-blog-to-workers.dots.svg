@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A rocket lifting off. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(29 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-18.5 47a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0 -9 0z" stroke-width="4"/>
+      <path d="M9.5 47a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0 -9 0z" stroke-width="4"/>
+      <path d="M-25 49a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z" stroke-width="4"/>
+      <path d="M19 49a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z" stroke-width="4"/>
+      <path d="M-6 37H6L0 51Z" stroke-width="4"/>
+      <path d="M-9 27L-18 40H-9Z" stroke-width="4"/>
+      <path d="M9 27L18 40H9Z" stroke-width="4"/>
+      <path d="M0 2Q9 12 9 26V37H-9V26Q-9 12 0 2Z" stroke-width="4"/>
+    </g>
+    <path d="M-18.5 47a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0 -9 0z" fill="#808080"/>
+    <path d="M9.5 47a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0 -9 0z" fill="#808080"/>
+    <path d="M-25 49a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z" fill="#808080"/>
+    <path d="M19 49a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z" fill="#808080"/>
+    <path d="M-6 37H6L0 51Z" fill="#b8b8b8"/>
+    <path d="M-9 27L-18 40H-9Z" fill="#b8b8b8"/>
+    <path d="M9 27L18 40H9Z" fill="#b8b8b8"/>
+    <path d="M0 2Q9 12 9 26V37H-9V26Q-9 12 0 2Z" fill="#ffffff"/>
+    <path d="M-3.5 19a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0 -7 0z" fill="#000"/>
+    <path d="M-9 30h18v2h-18z" fill="#000"/>
+  </g>
+</svg>

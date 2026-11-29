@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A speech bubble. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(41 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-10 33L-17 47L3 35Z" stroke-width="4"/>
+      <path d="M-16 7h32q9 0 9 9v11q0 9 -9 9h-32q-9 0 -9 -9v-11q0 -9 9 -9z" stroke-width="4"/>
+    </g>
+    <path d="M-10 33L-17 47L3 35Z" fill="#ffffff"/>
+    <path d="M-16 7h32q9 0 9 9v11q0 9 -9 9h-32q-9 0 -9 -9v-11q0 -9 9 -9z" fill="#ffffff"/>
+    <path d="M-14 21.5a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z" fill="#000"/>
+    <path d="M-3 21.5a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z" fill="#000"/>
+    <path d="M8 21.5a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z" fill="#000"/>
+  </g>
+</svg>

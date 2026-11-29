@@ -9,6 +9,7 @@ tags:
   - "technology"
 description: "Losing the battle to justify a _nice_ watch."
 
+dots_image: "2024-04-12-apple-mechanical-watch.dots.svg"
 art:
   place: lisbon
   props: [watch]

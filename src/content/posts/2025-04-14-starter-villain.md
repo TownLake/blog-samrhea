@@ -25,6 +25,7 @@ book:
     - "Bangalore"
     - "Abu Dhabi"
 
+dots_image: "2025-04-14-starter-villain.dots.svg"
 art:
   place: grid
   props: [bomb]

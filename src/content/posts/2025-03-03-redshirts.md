@@ -23,6 +23,7 @@ book:
     - "Lisbon"
     - "Tel Aviv"
 
+dots_image: "2025-03-03-redshirts.dots.svg"
 art:
   place: space
   props: [tshirt]

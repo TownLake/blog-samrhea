@@ -1,0 +1,37 @@
+---
+import type { Entry } from '../lib/content';
+
+interface Props {
+    entries: Entry[];
+    /** Text for the first column of each row, in place of the post's month. */
+    labels?: string[];
+}
+
+const { entries, labels } = Astro.props;
+---
+
+<ul class="rows" role="list">
+    {entries.map(({ name, date, url, external }, i) => (
+        <li>
+            <a
+                href={url}
+                target={external ? '_blank' : undefined}
+                rel={external ? 'noopener noreferrer' : undefined}
+                data-astro-prefetch={external ? undefined : true}
+            >
+                {labels ? (
+                    <span class="label">{labels[i]}</span>
+                ) : (
+                    <time datetime={date.toISOString().slice(0, 10)}>{date.toISOString().slice(0, 7)}</time>
+                )}
+                <span class="title">
+                    {name}
+                    {external && (
+                        <span class="away" aria-hidden="true">↗</span>
+                        <span class="sr-only">(on the Cloudflare blog)</span>
+                    )}
+                </span>
+            </a>
+        </li>
+    ))}
+</ul>

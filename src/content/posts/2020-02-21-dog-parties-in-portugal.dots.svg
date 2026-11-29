@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A dog in a party hat. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(55 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-14 22Q-25 21 -23 37Q-18 40 -14 33Z" stroke-width="4"/>
+      <path d="M14 22Q25 21 23 37Q18 40 14 33Z" stroke-width="4"/>
+      <path d="M-14 27Q-14 16 0 16Q14 16 14 27V37Q14 48 0 48Q-14 48 -14 37Z" stroke-width="4"/>
+      <path d="M-9 17L0 2L9 17Z" stroke-width="4"/>
+      <path d="M-2.8 2.5a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0 -5.6 0z" stroke-width="4"/>
+    </g>
+    <path d="M-14 22Q-25 21 -23 37Q-18 40 -14 33Z" fill="#b8b8b8"/>
+    <path d="M14 22Q25 21 23 37Q18 40 14 33Z" fill="#b8b8b8"/>
+    <path d="M-14 27Q-14 16 0 16Q14 16 14 27V37Q14 48 0 48Q-14 48 -14 37Z" fill="#ffffff"/>
+    <path d="M-7.9 28a1.9 1.9 0 1 0 3.8 0a1.9 1.9 0 1 0 -3.8 0z" fill="#000"/>
+    <path d="M4.1 28a1.9 1.9 0 1 0 3.8 0a1.9 1.9 0 1 0 -3.8 0z" fill="#000"/>
+    <path d="M-3.6 36a3.6 2.6 0 1 0 7.2 0a3.6 2.6 0 1 0 -7.2 0z" fill="#000"/>
+    <path d="M0 38V41M-5 41Q0 45 5 41" fill="none" stroke="#000" stroke-width="1.4"/>
+    <path d="M-11 19H11" fill="none" stroke="#000" stroke-width="2.5"/>
+    <path d="M-9 17L0 2L9 17Z" fill="#ffffff"/>
+    <path d="M-4.5 11L4 8M-7 15.5L7 12.5" fill="none" stroke="#000" stroke-width="1.6"/>
+    <path d="M-2.8 2.5a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0 -5.6 0z" fill="#ffffff"/>
+  </g>
+</svg>

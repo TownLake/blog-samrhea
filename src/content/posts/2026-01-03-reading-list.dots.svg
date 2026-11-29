@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A stack of books, 2025. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(77 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-21 3h6v2h-6zM-23 5h2v2h-2zM-15 5h2v2h-2zM-15 7h2v2h-2zM-17 9h2v2h-2zM-19 11h2v2h-2zM-21 13h2v2h-2zM-23 15h10v2h-10zM-9 3h6v2h-6zM-11 5h2v2h-2zM-3 5h2v2h-2zM-11 7h2v2h-2zM-5 7h4v2h-4zM-11 9h2v2h-2zM-7 9h2v2h-2zM-3 9h2v2h-2zM-11 11h4v2h-4zM-3 11h2v2h-2zM-11 13h2v2h-2zM-3 13h2v2h-2zM-9 15h6v2h-6zM3 3h6v2h-6zM1 5h2v2h-2zM9 5h2v2h-2zM9 7h2v2h-2zM7 9h2v2h-2zM5 11h2v2h-2zM3 13h2v2h-2zM1 15h10v2h-10zM13 3h10v2h-10zM13 5h2v2h-2zM13 7h8v2h-8zM21 9h2v2h-2zM21 11h2v2h-2zM13 13h2v2h-2zM21 13h2v2h-2zM15 15h6v2h-6z" stroke-width="4"/>
+      <path d="M-22 22h38v8h-38z" stroke-width="4"/>
+      <path d="M-16 31h36v8h-36z" stroke-width="4"/>
+      <path d="M-20 40h40v8h-40z" stroke-width="4"/>
+    </g>
+    <path d="M-21 3h6v2h-6zM-23 5h2v2h-2zM-15 5h2v2h-2zM-15 7h2v2h-2zM-17 9h2v2h-2zM-19 11h2v2h-2zM-21 13h2v2h-2zM-23 15h10v2h-10zM-9 3h6v2h-6zM-11 5h2v2h-2zM-3 5h2v2h-2zM-11 7h2v2h-2zM-5 7h4v2h-4zM-11 9h2v2h-2zM-7 9h2v2h-2zM-3 9h2v2h-2zM-11 11h4v2h-4zM-3 11h2v2h-2zM-11 13h2v2h-2zM-3 13h2v2h-2zM-9 15h6v2h-6zM3 3h6v2h-6zM1 5h2v2h-2zM9 5h2v2h-2zM9 7h2v2h-2zM7 9h2v2h-2zM5 11h2v2h-2zM3 13h2v2h-2zM1 15h10v2h-10zM13 3h10v2h-10zM13 5h2v2h-2zM13 7h8v2h-8zM21 9h2v2h-2zM21 11h2v2h-2zM13 13h2v2h-2zM21 13h2v2h-2zM15 15h6v2h-6z" fill="#ffffff"/>
+    <path d="M-22 22h38v8h-38z" fill="#b8b8b8"/>
+    <path d="M-17 25h8v2h-8z" fill="#000"/>
+    <path d="M-16 31h36v8h-36z" fill="#ffffff"/>
+    <path d="M8 34h8v2h-8z" fill="#000"/>
+    <path d="M-20 40h40v8h-40z" fill="#b8b8b8"/>
+    <path d="M-15 43h12v2h-12z" fill="#000"/>
+  </g>
+</svg>

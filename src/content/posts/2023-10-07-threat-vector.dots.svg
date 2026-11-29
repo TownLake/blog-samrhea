@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A laptop. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(71 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-19 7h38q2 0 2 2v24q0 2 -2 2h-38q-2 0 -2 -2v-24q0 -2 2 -2z" stroke-width="4"/>
+      <path d="M-14 14h6v2h-6z" stroke-width="4"/>
+      <path d="M-14 19h15v2h-15z" stroke-width="4"/>
+      <path d="M-14 24h9v2h-9z" stroke-width="4"/>
+      <path d="M-26 36H26L31 43H-31Z" stroke-width="4"/>
+    </g>
+    <path d="M-19 7h38q2 0 2 2v24q0 2 -2 2h-38q-2 0 -2 -2v-24q0 -2 2 -2z" fill="#b8b8b8"/>
+    <path d="M-17 11h34v20h-34z" fill="#000"/>
+    <path d="M-14 14h6v2h-6z" fill="#ffffff"/>
+    <path d="M-14 19h15v2h-15z" fill="#ffffff"/>
+    <path d="M-14 24h9v2h-9z" fill="#b8b8b8"/>
+    <path d="M-26 36H26L31 43H-31Z" fill="#ffffff"/>
+  </g>
+</svg>

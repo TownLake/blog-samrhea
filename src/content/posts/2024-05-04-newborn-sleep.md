@@ -9,6 +9,7 @@ tags:
   - "parenting"
 description: "Don't waste your own sleep."
 
+dots_image: "2024-05-04-newborn-sleep.dots.svg"
 art:
   place: clouds
   time: night

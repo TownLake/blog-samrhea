@@ -9,6 +9,7 @@ tags:
   - "Portugal"
   - "walkthrough"
 description: "0 to 60 in 93 days."
+dots_image: "2021-12-28-foreign-license-exchange.dots.svg"
 art:
   place: lisbon
   time: day

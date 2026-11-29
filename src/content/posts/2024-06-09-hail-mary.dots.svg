@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A spaceship. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(76 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-70 25h5v2h-5z" stroke-width="4"/>
+      <path d="M-61 25h5v2h-5z" stroke-width="4"/>
+      <path d="M-31 21L-52 26L-31 31Z" stroke-width="4"/>
+      <path d="M-30 18L-41 7H-25L-13 18Z" stroke-width="4"/>
+      <path d="M-30 34L-41 45H-25L-13 34Z" stroke-width="4"/>
+      <path d="M-30 18H12Q30 19 38 26Q30 33 12 34H-30Z" stroke-width="4"/>
+      <path d="M16 18.2Q31 19.5 38 26Q31 32.5 16 33.8Z" stroke-width="4"/>
+    </g>
+    <path d="M-70 25h5v2h-5z" fill="#808080"/>
+    <path d="M-61 25h5v2h-5z" fill="#808080"/>
+    <path d="M-31 21L-52 26L-31 31Z" fill="#ffffff"/>
+    <path d="M-30 18L-41 7H-25L-13 18Z" fill="#ffffff"/>
+    <path d="M-30 34L-41 45H-25L-13 34Z" fill="#ffffff"/>
+    <path d="M-30 18H12Q30 19 38 26Q30 33 12 34H-30Z" fill="#b8b8b8"/>
+    <path d="M16 18.2Q31 19.5 38 26Q31 32.5 16 33.8Z" fill="#ffffff"/>
+    <path d="M-1.5 26a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0 -7 0z" fill="#000"/>
+    <path d="M-22 18h2v16h-2z" fill="#000"/>
+  </g>
+</svg>

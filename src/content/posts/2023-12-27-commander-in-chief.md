@@ -24,6 +24,7 @@ book:
     - "Madrid"
     - "Sintra"
 
+dots_image: "2023-12-27-commander-in-chief.dots.svg"
 art:
   place: snow
   props: [tank]

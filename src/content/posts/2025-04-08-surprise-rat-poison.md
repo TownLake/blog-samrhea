@@ -10,6 +10,7 @@ tags:
   - "hits"
 description: "Do it. Accept the invite."
 
+dots_image: "2025-04-08-surprise-rat-poison.dots.svg"
 art:
   place: indoors
   props: [rat]

@@ -10,6 +10,7 @@ tags:
   - "portugal"
   - "expat"
 description: "A guide to Portuguese phone plans."
+dots_image: "2019-09-02-switching-country-phones.dots.svg"
 art:
   place: lisbon
   props: [phone]

@@ -23,6 +23,7 @@ book:
     - "Dolomites"
     - "Lisbon"
 
+dots_image: "2026-09-10-rules-of-engagement.dots.svg"
 art:
   place: clouds
   time: dusk

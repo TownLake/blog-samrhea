@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A gas giant and two moons. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(91 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-16 27a16 16 0 1 0 32 0a16 16 0 1 0 -32 0z" stroke-width="4"/>
+      <path d="M22.5 11a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0 -9 0z" stroke-width="4"/>
+      <path d="M-32 40a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z" stroke-width="4"/>
+    </g>
+    <path d="M-16 27a16 16 0 1 0 32 0a16 16 0 1 0 -32 0z" fill="#b8b8b8"/>
+    <path d="M-14 20H14M-16 29H16M-12 37H12" fill="none" stroke="#000" stroke-width="2"/>
+    <path d="M22.5 11a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0 -9 0z" fill="#ffffff"/>
+    <path d="M-32 40a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z" fill="#ffffff"/>
+  </g>
+</svg>

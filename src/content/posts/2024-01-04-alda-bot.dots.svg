@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A robot with something to say. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(84 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-27 23h4v10h-4z" stroke-width="4"/>
+      <path d="M9 23h4v10h-4z" stroke-width="4"/>
+      <path d="M-8 6h2v9h-2z" stroke-width="4"/>
+      <path d="M-9.6 5a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0z" stroke-width="4"/>
+      <path d="M-18 14h22q5 0 5 5v17q0 5 -5 5h-22q-5 0 -5 -5v-17q0 -5 5 -5z" stroke-width="4"/>
+      <path d="M20 5h10q4 0 4 4v5q0 4 -4 4h-10q-4 0 -4 -4v-5q0 -4 4 -4z" stroke-width="4"/>
+      <path d="M19 17L15 24L25 18Z" stroke-width="4"/>
+    </g>
+    <path d="M-27 23h4v10h-4z" fill="#b8b8b8"/>
+    <path d="M9 23h4v10h-4z" fill="#b8b8b8"/>
+    <path d="M-8 6h2v9h-2z" fill="#ffffff"/>
+    <path d="M-9.6 5a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0z" fill="#ffffff"/>
+    <path d="M-18 14h22q5 0 5 5v17q0 5 -5 5h-22q-5 0 -5 -5v-17q0 -5 5 -5z" fill="#ffffff"/>
+    <path d="M-17 25a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z" fill="#000"/>
+    <path d="M-3 25a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z" fill="#000"/>
+    <path d="M-14 33h14v2.5h-14z" fill="#000"/>
+    <path d="M20 5h10q4 0 4 4v5q0 4 -4 4h-10q-4 0 -4 -4v-5q0 -4 4 -4z" fill="#b8b8b8"/>
+    <path d="M19 17L15 24L25 18Z" fill="#b8b8b8"/>
+    <path d="M20 9h10v1.6h-10z" fill="#000"/>
+    <path d="M20 13h7v1.6h-7z" fill="#000"/>
+  </g>
+</svg>

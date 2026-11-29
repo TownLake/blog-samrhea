@@ -24,6 +24,7 @@ book:
     - "Lisbon"
     - "Sintra"
 
+dots_image: "2025-04-12-moon-hits-your-eye.dots.svg"
 art:
   place: hills
   time: night

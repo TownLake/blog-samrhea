@@ -24,6 +24,7 @@ book:
   places:
     - "Road trips all across Portugal"
 
+dots_image: "2023-07-10-people-vacation.dots.svg"
 art:
   place: beach
   props: [suitcase]

@@ -14,6 +14,8 @@ art:
   time: day
   props:
     - { model: dog, variant: "serra" }
+dots_image: "https://imagedelivery.net/BO71HffCLgVKrpfgjL7r7Q/200a1d06-c7f8-4e2f-548c-a1b025246300/public"
+dots_focus: "78% 40%"
 ---
 
 When we moved to Lisbon nearly three years ago, we settled in Campo de Ourique, a neighborhood northwest of the city center home to Portuguese families and French expats. The neighborhood sits on top of one of the city’s tallest hills, lacks a metro station, and lacks must-see attractions. Tourists, especially Americans, are rare.

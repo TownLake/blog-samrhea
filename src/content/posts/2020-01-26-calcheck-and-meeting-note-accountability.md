@@ -9,6 +9,7 @@ tags:
   - "productivity"
   - "walkthrough"
 description: "A calendar notification approach to getting things done."
+dots_image: "2020-01-26-calcheck-and-meeting-note-accountability.dots.svg"
 art:
   place: grid
   props: [calendar]

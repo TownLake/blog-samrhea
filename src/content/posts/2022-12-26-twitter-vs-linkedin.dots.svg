@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A bird and a necktie. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(93 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-20 40V47M-13 40V47" stroke-width="5.8" fill="none"/>
+      <path d="M-28 28L-40 21L-35 35Z" stroke-width="4"/>
+      <path d="M-30 31a13 10 0 1 0 26 0a13 10 0 1 0 -26 0z" stroke-width="4"/>
+      <path d="M-13 19a7 7 0 1 0 14 0a7 7 0 1 0 -14 0z" stroke-width="4"/>
+      <path d="M0 17L9 20L0 23Z" stroke-width="4"/>
+      <path d="M20 7H32L30 15H22Z" stroke-width="4"/>
+      <path d="M22 15H30L34 38L26 47L18 38Z" stroke-width="4"/>
+    </g>
+    <path d="M-20 40V47M-13 40V47" fill="none" stroke="#b8b8b8" stroke-width="1.8"/>
+    <path d="M-28 28L-40 21L-35 35Z" fill="#ffffff"/>
+    <path d="M-30 31a13 10 0 1 0 26 0a13 10 0 1 0 -26 0z" fill="#ffffff"/>
+    <path d="M-13 19a7 7 0 1 0 14 0a7 7 0 1 0 -14 0z" fill="#ffffff"/>
+    <path d="M0 17L9 20L0 23Z" fill="#b8b8b8"/>
+    <path d="M-5.5 18a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0z" fill="#000"/>
+    <path d="M-25 29Q-17 37 -9 31" fill="none" stroke="#000" stroke-width="1.6"/>
+    <path d="M20 7H32L30 15H22Z" fill="#ffffff"/>
+    <path d="M22 15H30L34 38L26 47L18 38Z" fill="#b8b8b8"/>
+    <path d="M20 24L33 30M19 33L33 39" fill="none" stroke="#000" stroke-width="1.6"/>
+  </g>
+</svg>

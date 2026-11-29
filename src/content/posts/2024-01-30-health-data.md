@@ -9,6 +9,7 @@ tags:
   - "habits"
 description: "Is there an outcome?"
 
+dots_image: "2024-01-30-health-data.dots.svg"
 art:
   place: clouds
   props: [heart]

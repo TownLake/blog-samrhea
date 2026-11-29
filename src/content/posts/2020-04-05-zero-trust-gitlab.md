@@ -9,6 +9,7 @@ tags:
   - "Cloudflare"
   - "walkthrough"
 description: "What if our self-managed apps felt like SaaS tools?"
+dots_image: "2020-04-05-zero-trust-gitlab.dots.svg"
 art:
   place: hills
   props: [fox]

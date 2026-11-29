@@ -22,6 +22,7 @@ book:
   places:
     - "Austin"
 
+dots_image: "2025-12-24-for-we-are-many.dots.svg"
 art:
   place: space
   props:

@@ -9,6 +9,7 @@ tags:
   - "reading-list"
   - "books"
 description: "The year of Scalzi and spies."
+dots_image: "2026-01-03-reading-list.dots.svg"
 art:
   place: indoors
   props:

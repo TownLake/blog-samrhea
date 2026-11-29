@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A traffic light. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(31 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-2 42h4v8h-4z" stroke-width="4"/>
+      <path d="M-6 3h12q4 0 4 4v32q0 4 -4 4h-12q-4 0 -4 -4v-32q0 -4 4 -4z" stroke-width="4"/>
+      <path d="M-4.5 11a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0 -9 0z" stroke-width="4"/>
+      <path d="M-3 23a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z" stroke-width="5.6" fill="none"/>
+      <path d="M-3 35a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z" stroke-width="5.6" fill="none"/>
+    </g>
+    <path d="M-2 42h4v8h-4z" fill="#b8b8b8"/>
+    <path d="M-6 3h12q4 0 4 4v32q0 4 -4 4h-12q-4 0 -4 -4v-32q0 -4 4 -4z" fill="#b8b8b8"/>
+    <path d="M-5.5 11a5.5 5.5 0 1 0 11 0a5.5 5.5 0 1 0 -11 0z" fill="#000"/>
+    <path d="M-5.5 23a5.5 5.5 0 1 0 11 0a5.5 5.5 0 1 0 -11 0z" fill="#000"/>
+    <path d="M-5.5 35a5.5 5.5 0 1 0 11 0a5.5 5.5 0 1 0 -11 0z" fill="#000"/>
+    <path d="M-4.5 11a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0 -9 0z" fill="#ffffff"/>
+    <path d="M-3 23a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z" fill="none" stroke="#b8b8b8" stroke-width="1.6"/>
+    <path d="M-3 35a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z" fill="none" stroke="#b8b8b8" stroke-width="1.6"/>
+  </g>
+</svg>

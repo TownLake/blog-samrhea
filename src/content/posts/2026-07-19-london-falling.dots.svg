@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A clock tower. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(82 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M4 33h26v15h-26z" stroke-width="4"/>
+      <path d="M6 29h3v4h-3z" stroke-width="4"/>
+      <path d="M12 29h3v4h-3z" stroke-width="4"/>
+      <path d="M18 29h3v4h-3z" stroke-width="4"/>
+      <path d="M24 29h3v4h-3z" stroke-width="4"/>
+      <path d="M-18 13h17v35h-17z" stroke-width="4"/>
+      <path d="M-19 13L-9.5 1L0 13Z" stroke-width="4"/>
+      <path d="M-15.5 22a6 6 0 1 0 12 0a6 6 0 1 0 -12 0z" stroke-width="4"/>
+      <path d="M-21 46h23v3h-23z" stroke-width="4"/>
+    </g>
+    <path d="M4 33h26v15h-26z" fill="#b8b8b8"/>
+    <path d="M6 29h3v4h-3z" fill="#b8b8b8"/>
+    <path d="M12 29h3v4h-3z" fill="#b8b8b8"/>
+    <path d="M18 29h3v4h-3z" fill="#b8b8b8"/>
+    <path d="M24 29h3v4h-3z" fill="#b8b8b8"/>
+    <path d="M9 38h3v6h-3z" fill="#000"/>
+    <path d="M16 38h3v6h-3z" fill="#000"/>
+    <path d="M23 38h3v6h-3z" fill="#000"/>
+    <path d="M-18 13h17v35h-17z" fill="#b8b8b8"/>
+    <path d="M-19 13L-9.5 1L0 13Z" fill="#ffffff"/>
+    <path d="M-15.5 22a6 6 0 1 0 12 0a6 6 0 1 0 -12 0z" fill="#ffffff"/>
+    <path d="M-9.5 22V18M-9.5 22H-6.5" fill="none" stroke="#000" stroke-width="1.3"/>
+    <path d="M-14 32h2.5v11h-2.5z" fill="#000"/>
+    <path d="M-7.5 32h2.5v11h-2.5z" fill="#000"/>
+    <path d="M-21 46h23v3h-23z" fill="#ffffff"/>
+  </g>
+</svg>

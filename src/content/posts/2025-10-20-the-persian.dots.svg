@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A tooth. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(74 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-12 7Q-17 7 -17 18Q-17 28 -11 44Q-9 49 -6 40Q-4 30 0 30Q4 30 6 40Q9 49 11 44Q17 28 17 18Q17 7 12 7Q6 7 0 11Q-6 7 -12 7Z" stroke-width="4"/>
+    </g>
+    <path d="M-12 7Q-17 7 -17 18Q-17 28 -11 44Q-9 49 -6 40Q-4 30 0 30Q4 30 6 40Q9 49 11 44Q17 28 17 18Q17 7 12 7Q6 7 0 11Q-6 7 -12 7Z" fill="#ffffff"/>
+  </g>
+</svg>

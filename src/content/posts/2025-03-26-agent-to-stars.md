@@ -23,6 +23,7 @@ book:
   places:
     - "Lisbon"
 
+dots_image: "2025-03-26-agent-to-stars.dots.svg"
 art:
   place: hills
   time: night

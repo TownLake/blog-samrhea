@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A circus tent. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(70 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-1 1h2v7h-2z" stroke-width="4"/>
+      <path d="M1 1H9L1 6Z" stroke-width="4"/>
+      <path d="M-22 26h44v21h-44z" stroke-width="4"/>
+      <path d="M0 7L-27 26H27Z" stroke-width="4"/>
+      <path d="M-27 25h54v3h-54z" stroke-width="4"/>
+    </g>
+    <path d="M-1 1h2v7h-2z" fill="#ffffff"/>
+    <path d="M1 1H9L1 6Z" fill="#ffffff"/>
+    <path d="M-22 26h44v21h-44z" fill="#b8b8b8"/>
+    <path d="M-15 28h4v19h-4z" fill="#000"/>
+    <path d="M11 28h4v19h-4z" fill="#000"/>
+    <path d="M-5 47V37Q0 31 5 37V47Z" fill="#000"/>
+    <path d="M0 7L-27 26H27Z" fill="#ffffff"/>
+    <path d="M0 7L-15 26H-8Z" fill="#000"/>
+    <path d="M0 7L8 26H15Z" fill="#000"/>
+    <path d="M-27 25h54v3h-54z" fill="#ffffff"/>
+  </g>
+</svg>

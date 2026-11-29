@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A beach umbrella. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(41 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-38 47Q0 40 38 47V49H-38Z" stroke-width="4"/>
+      <path d="M0 22V45" stroke-width="6" fill="none"/>
+      <path d="M-28 24Q-26 4 0 4Q26 4 28 24Q21 19 14 24Q7 19 0 24Q-7 19 -14 24Q-21 19 -28 24Z" stroke-width="4"/>
+    </g>
+    <path d="M-38 47Q0 40 38 47V49H-38Z" fill="#b8b8b8"/>
+    <path d="M0 22V45" fill="none" stroke="#b8b8b8" stroke-width="2"/>
+    <path d="M-28 24Q-26 4 0 4Q26 4 28 24Q21 19 14 24Q7 19 0 24Q-7 19 -14 24Q-21 19 -28 24Z" fill="#ffffff"/>
+    <path d="M0 4Q-9 10 -14 23" fill="none" stroke="#000" stroke-width="1.6"/>
+    <path d="M0 4Q9 10 14 23" fill="none" stroke="#000" stroke-width="1.6"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A floppy disk. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(66 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-18 7H12L18 13V45H-18Z" stroke-width="4"/>
+      <path d="M-8 7h16v11h-16z" stroke-width="4"/>
+      <path d="M-12 26h24v19h-24z" stroke-width="4"/>
+    </g>
+    <path d="M-18 7H12L18 13V45H-18Z" fill="#b8b8b8"/>
+    <path d="M-8 7h16v11h-16z" fill="#ffffff"/>
+    <path d="M2 9h4v7h-4z" fill="#000"/>
+    <path d="M-12 26h24v19h-24z" fill="#ffffff"/>
+    <path d="M-8 31h16v1.5h-16z" fill="#000"/>
+    <path d="M-8 36h16v1.5h-16z" fill="#000"/>
+  </g>
+</svg>

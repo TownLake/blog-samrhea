@@ -23,6 +23,7 @@ book:
     - "Sintra"
     - "Lisbon"
 
+dots_image: "2023-04-23-for-profit.dots.svg"
 art:
   place: city
   time: golden

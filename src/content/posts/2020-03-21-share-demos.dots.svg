@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A screen with a play button. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(29 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-3 37h6v6h-6z" stroke-width="4"/>
+      <path d="M-13 43h26v3h-26z" stroke-width="4"/>
+      <path d="M-22 5h44q3 0 3 3v26q0 3 -3 3h-44q-3 0 -3 -3v-26q0 -3 3 -3z" stroke-width="4"/>
+      <path d="M-6 13L9 21L-6 29Z" stroke-width="4"/>
+    </g>
+    <path d="M-3 37h6v6h-6z" fill="#b8b8b8"/>
+    <path d="M-13 43h26v3h-26z" fill="#ffffff"/>
+    <path d="M-22 5h44q3 0 3 3v26q0 3 -3 3h-44q-3 0 -3 -3v-26q0 -3 3 -3z" fill="#b8b8b8"/>
+    <path d="M-21 9h42v24h-42z" fill="#000"/>
+    <path d="M-6 13L9 21L-6 29Z" fill="#ffffff"/>
+  </g>
+</svg>

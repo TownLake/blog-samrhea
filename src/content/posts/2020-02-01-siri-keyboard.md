@@ -9,6 +9,7 @@ tags:
   - "productivity"
   - "iOS"
 description: "How the iPhone+AirPods leapfrog the iPad."
+dots_image: "2020-02-01-siri-keyboard.dots.svg"
 art:
   place: indoors
   props: [microphone]

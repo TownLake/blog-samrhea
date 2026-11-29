@@ -22,6 +22,7 @@ book:
   places:
     - "Paris"
 
+dots_image: "2026-07-19-london-falling.dots.svg"
 art:
   place: city
   time: dusk

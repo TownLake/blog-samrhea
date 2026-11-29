@@ -9,6 +9,7 @@ tags:
   - "Cloudflare"
   - "Portugal"
 description: "One year in a new home."
+dots_image: "2020-08-18-one-year-lisbon.dots.svg"
 art:
   place: lisbon
   props: [tram]

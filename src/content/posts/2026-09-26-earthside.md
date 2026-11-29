@@ -23,6 +23,7 @@ book:
     - "Lisbon"
     - "while fighting viral bronchitis"
 
+dots_image: "2026-09-26-earthside.dots.svg"
 art:
   place: space
   props: [globe]

@@ -23,6 +23,7 @@ book:
     - "Sintra"
     - "Lisbon"
 
+dots_image: "2023-05-13-beach-read.dots.svg"
 art:
   place: beach
   props: [umbrella]

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A tank. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(93 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M10 22h29v3h-29z" stroke-width="4"/>
+      <path d="M-13 30V21H10L15 30Z" stroke-width="4"/>
+      <path d="M-30 30H30L35 38H-35Z" stroke-width="4"/>
+      <path d="M-30.5 38h61q4.5 0 4.5 4.5v0q0 4.5 -4.5 4.5h-61q-4.5 0 -4.5 -4.5v0q0 -4.5 4.5 -4.5z" stroke-width="4"/>
+    </g>
+    <path d="M10 22h29v3h-29z" fill="#ffffff"/>
+    <path d="M-13 30V21H10L15 30Z" fill="#ffffff"/>
+    <path d="M-30 30H30L35 38H-35Z" fill="#b8b8b8"/>
+    <path d="M-30.5 38h61q4.5 0 4.5 4.5v0q0 4.5 -4.5 4.5h-61q-4.5 0 -4.5 -4.5v0q0 -4.5 4.5 -4.5z" fill="#ffffff"/>
+    <path d="M-27.2 42.5a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0z" fill="#000"/>
+    <path d="M-14.7 42.5a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0z" fill="#000"/>
+    <path d="M-2.2 42.5a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0z" fill="#000"/>
+    <path d="M10.3 42.5a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0z" fill="#000"/>
+    <path d="M22.8 42.5a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0z" fill="#000"/>
+  </g>
+</svg>

@@ -10,6 +10,7 @@ tags:
   - "iOS"
   - "walkthrough"
 description: "Let's all agree on a new standard."
+dots_image: "2020-01-18-ios-photo-sharing.dots.svg"
 art:
   place: beach
   props: [camera]

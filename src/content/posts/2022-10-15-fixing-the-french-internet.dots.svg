@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A football. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(103 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-29 26Q-14 7 0 7Q14 7 29 26Q14 45 0 45Q-14 45 -29 26Z" stroke-width="4"/>
+    </g>
+    <path d="M-29 26Q-14 7 0 7Q14 7 29 26Q14 45 0 45Q-14 45 -29 26Z" fill="#ffffff"/>
+    <path d="M-10 25h20v2h-20z" fill="#000"/>
+    <path d="M-8 21h1.8v10h-1.8z" fill="#000"/>
+    <path d="M-3 21h1.8v10h-1.8z" fill="#000"/>
+    <path d="M2 21h1.8v10h-1.8z" fill="#000"/>
+    <path d="M7 21h1.8v10h-1.8z" fill="#000"/>
+    <path d="M-18 13Q-13 26 -18 39M18 13Q13 26 18 39" fill="none" stroke="#000" stroke-width="2"/>
+  </g>
+</svg>

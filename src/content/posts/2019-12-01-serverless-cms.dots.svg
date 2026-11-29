@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A folder with a page sticking out. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(29 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-12 5h26v18h-26z" stroke-width="4"/>
+      <path d="M-24 14H-8L-4 19H24V24H-24Z" stroke-width="4"/>
+      <path d="M-21 20h42q3 0 3 3v21q0 3 -3 3h-42q-3 0 -3 -3v-21q0 -3 3 -3z" stroke-width="4"/>
+    </g>
+    <path d="M-12 5h26v18h-26z" fill="#ffffff"/>
+    <path d="M-8 9h16v1.6h-16z" fill="#000"/>
+    <path d="M-8 13h11v1.6h-11z" fill="#000"/>
+    <path d="M-24 14H-8L-4 19H24V24H-24Z" fill="#ffffff"/>
+    <path d="M-21 20h42q3 0 3 3v21q0 3 -3 3h-42q-3 0 -3 -3v-21q0 -3 3 -3z" fill="#b8b8b8"/>
+  </g>
+</svg>

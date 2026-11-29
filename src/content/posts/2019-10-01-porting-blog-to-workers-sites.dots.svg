@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A crab. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(99 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-14 36L-25 42M-12 40L-21 48M14 36L25 42M12 40L21 48" stroke-width="6" fill="none"/>
+      <path d="M-14 28Q-26 26 -27 16M14 28Q26 26 27 16" stroke-width="7" fill="none"/>
+      <path d="M-33.5 12a6.5 6.5 0 1 0 13 0a6.5 6.5 0 1 0 -13 0z" stroke-width="4"/>
+      <path d="M20.5 12a6.5 6.5 0 1 0 13 0a6.5 6.5 0 1 0 -13 0z" stroke-width="4"/>
+      <path d="M-6.5 17h2.5v8h-2.5z" stroke-width="4"/>
+      <path d="M4 17h2.5v8h-2.5z" stroke-width="4"/>
+      <path d="M-8.05 16a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0 -5.6 0z" stroke-width="4"/>
+      <path d="M2.45 16a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0 -5.6 0z" stroke-width="4"/>
+      <path d="M-17 33a17 10 0 1 0 34 0a17 10 0 1 0 -34 0z" stroke-width="4"/>
+    </g>
+    <path d="M-14 36L-25 42M-12 40L-21 48M14 36L25 42M12 40L21 48" fill="none" stroke="#b8b8b8" stroke-width="2"/>
+    <path d="M-14 28Q-26 26 -27 16M14 28Q26 26 27 16" fill="none" stroke="#b8b8b8" stroke-width="3"/>
+    <path d="M-33.5 12a6.5 6.5 0 1 0 13 0a6.5 6.5 0 1 0 -13 0z" fill="#ffffff"/>
+    <path d="M-27 13L-32 3H-22Z" fill="#000"/>
+    <path d="M20.5 12a6.5 6.5 0 1 0 13 0a6.5 6.5 0 1 0 -13 0z" fill="#ffffff"/>
+    <path d="M27 13L32 3H22Z" fill="#000"/>
+    <path d="M-6.5 17h2.5v8h-2.5z" fill="#ffffff"/>
+    <path d="M4 17h2.5v8h-2.5z" fill="#ffffff"/>
+    <path d="M-8.05 16a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0 -5.6 0z" fill="#ffffff"/>
+    <path d="M2.45 16a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0 -5.6 0z" fill="#ffffff"/>
+    <path d="M-17 33a17 10 0 1 0 34 0a17 10 0 1 0 -34 0z" fill="#ffffff"/>
+  </g>
+</svg>

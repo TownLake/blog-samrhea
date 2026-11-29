@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A brain. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(107 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M3 37h6v9h-6z" stroke-width="4"/>
+      <path d="M-18 30Q-25 18 -12 12Q-4 3 8 9Q23 8 23 22Q27 34 12 38Q4 44 -4 38Q-16 41 -18 30Z" stroke-width="4"/>
+    </g>
+    <path d="M3 37h6v9h-6z" fill="#b8b8b8"/>
+    <path d="M-18 30Q-25 18 -12 12Q-4 3 8 9Q23 8 23 22Q27 34 12 38Q4 44 -4 38Q-16 41 -18 30Z" fill="#ffffff"/>
+    <path d="M-11 16Q-2 20 -9 29" fill="none" stroke="#000" stroke-width="1.6"/>
+    <path d="M2 9Q9 18 2 24Q-3 30 6 37" fill="none" stroke="#000" stroke-width="1.6"/>
+    <path d="M15 14Q10 22 19 29" fill="none" stroke="#000" stroke-width="1.6"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A stopwatch. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(113 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-3 5h6v7h-6z" stroke-width="4"/>
+      <path d="M12 14L16 10" stroke-width="7" fill="none"/>
+      <path d="M-16 29a16 16 0 1 0 32 0a16 16 0 1 0 -32 0z" stroke-width="7.5" fill="none"/>
+      <path d="M0 29V18" stroke-width="6.5" fill="none"/>
+      <path d="M-2.2 29a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0z" stroke-width="4"/>
+      <path d="M9 28h3v2h-3z" stroke-width="4"/>
+      <path d="M-12 28h3v2h-3z" stroke-width="4"/>
+      <path d="M-1 38h2v3h-2z" stroke-width="4"/>
+    </g>
+    <path d="M-3 5h6v7h-6z" fill="#ffffff"/>
+    <path d="M12 14L16 10" fill="none" stroke="#ffffff" stroke-width="3"/>
+    <path d="M-16 29a16 16 0 1 0 32 0a16 16 0 1 0 -32 0z" fill="none" stroke="#ffffff" stroke-width="3.5"/>
+    <path d="M0 29V18" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+    <path d="M-2.2 29a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0z" fill="#ffffff"/>
+    <path d="M9 28h3v2h-3z" fill="#b8b8b8"/>
+    <path d="M-12 28h3v2h-3z" fill="#b8b8b8"/>
+    <path d="M-1 38h2v3h-2z" fill="#b8b8b8"/>
+  </g>
+</svg>

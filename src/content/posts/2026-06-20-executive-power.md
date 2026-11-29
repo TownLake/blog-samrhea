@@ -23,6 +23,7 @@ book:
     - "Lisbon"
     - "Flights to Amsterdam and London"
 
+dots_image: "2026-06-20-executive-power.dots.svg"
 art:
   place: desert
   time: dusk

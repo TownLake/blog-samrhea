@@ -8,6 +8,7 @@ category: "Work"
 tags:
   - "Work"
 description: "A checklist manifesto of things to avoid."
+dots_image: "2020-05-15-mistakes-i-try-to-never-make-again.dots.svg"
 art:
   place: indoors
   props: [clipboard]

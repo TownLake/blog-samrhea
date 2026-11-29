@@ -24,6 +24,7 @@ book:
     - "Sintra"
     - "Praia Grande"
 
+dots_image: "2024-06-08-oath-of-office.dots.svg"
 art:
   place: space
   props: [satellite]

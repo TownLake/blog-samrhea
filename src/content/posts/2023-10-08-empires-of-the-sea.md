@@ -25,6 +25,7 @@ book:
     - "Half Marathon Training"
     - "Lisbon Half Marathon"
 
+dots_image: "2023-10-08-empires-of-the-sea.dots.svg"
 art:
   place: sea
   props: [anchor]

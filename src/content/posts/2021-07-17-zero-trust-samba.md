@@ -9,6 +9,7 @@ tags:
   - "Cloudflare"
   - "walkthrough"
 description: "Connecting through Cloudflare to my own Samba server from any location."
+dots_image: "2021-07-17-zero-trust-samba.dots.svg"
 art:
   place: indoors
   props: [filecabinet]

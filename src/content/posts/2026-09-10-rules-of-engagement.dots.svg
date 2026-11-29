@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- An aircraft from above. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(94 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M0 3Q4.5 8 4.5 16L31 31V36L4.5 30V40L13 46V49.5L0 46.5L-13 49.5V46L-4.5 40V30L-31 36V31L-4.5 16Q-4.5 8 0 3Z" stroke-width="4"/>
+    </g>
+    <path d="M0 3Q4.5 8 4.5 16L31 31V36L4.5 30V40L13 46V49.5L0 46.5L-13 49.5V46L-4.5 40V30L-31 36V31L-4.5 16Q-4.5 8 0 3Z" fill="#ffffff"/>
+  </g>
+</svg>

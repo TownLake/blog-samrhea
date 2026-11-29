@@ -22,6 +22,7 @@ book:
   places:
     - "Lisbon"
 
+dots_image: "2026-02-21-not-till-we-are-lost.dots.svg"
 art:
   place: space
   props:

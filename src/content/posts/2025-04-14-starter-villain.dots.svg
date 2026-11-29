@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A cat. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(111 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M11 44Q25 45 23 31" stroke-width="7" fill="none"/>
+      <path d="M-11 47Q-15 28 -5 22L-7 10L-1 15H5L11 10L9 22Q17 30 13 47Z" stroke-width="4"/>
+    </g>
+    <path d="M11 44Q25 45 23 31" fill="none" stroke="#ffffff" stroke-width="3"/>
+    <path d="M-11 47Q-15 28 -5 22L-7 10L-1 15H5L11 10L9 22Q17 30 13 47Z" fill="#ffffff"/>
+    <path d="M-2.9 20a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0 -2.8 0z" fill="#000"/>
+    <path d="M4.1 20a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0 -2.8 0z" fill="#000"/>
+  </g>
+</svg>

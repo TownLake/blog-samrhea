@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A padlock. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(49 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-9 24V15Q-9 6 0 6Q9 6 9 15V24" stroke-width="8" fill="none"/>
+      <path d="M-13 22h26q3 0 3 3v19q0 3 -3 3h-26q-3 0 -3 -3v-19q0 -3 3 -3z" stroke-width="4"/>
+    </g>
+    <path d="M-9 24V15Q-9 6 0 6Q9 6 9 15V24" fill="none" stroke="#ffffff" stroke-width="4"/>
+    <path d="M-13 22h26q3 0 3 3v19q0 3 -3 3h-26q-3 0 -3 -3v-19q0 -3 3 -3z" fill="#ffffff"/>
+    <path d="M-3.4 31a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0 -6.8 0z" fill="#000"/>
+    <path d="M-1.7 33.04L-3.06 41.2H3.06L1.7 33.04Z" fill="#000"/>
+  </g>
+</svg>

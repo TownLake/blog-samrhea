@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A suit of armour. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(90 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-21 22h6v17h-6z" stroke-width="4"/>
+      <path d="M15 22h6v17h-6z" stroke-width="4"/>
+      <path d="M-10 39h8v9h-8z" stroke-width="4"/>
+      <path d="M2 39h8v9h-8z" stroke-width="4"/>
+      <path d="M-10 21h20q3 0 3 3v12q0 3 -3 3h-20q-3 0 -3 -3v-12q0 -3 3 -3z" stroke-width="4"/>
+      <path d="M-3 29a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z" stroke-width="4"/>
+      <path d="M-6 5h12q3 0 3 3v8q0 3 -3 3h-12q-3 0 -3 -3v-8q0 -3 3 -3z" stroke-width="4"/>
+    </g>
+    <path d="M-21 22h6v17h-6z" fill="#b8b8b8"/>
+    <path d="M15 22h6v17h-6z" fill="#b8b8b8"/>
+    <path d="M-10 39h8v9h-8z" fill="#ffffff"/>
+    <path d="M2 39h8v9h-8z" fill="#ffffff"/>
+    <path d="M-10 21h20q3 0 3 3v12q0 3 -3 3h-20q-3 0 -3 -3v-12q0 -3 3 -3z" fill="#b8b8b8"/>
+    <path d="M-3 29a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z" fill="#ffffff"/>
+    <path d="M-6 5h12q3 0 3 3v8q0 3 -3 3h-12q-3 0 -3 -3v-8q0 -3 3 -3z" fill="#ffffff"/>
+    <path d="M-6 10h12v3h-12z" fill="#000"/>
+  </g>
+</svg>

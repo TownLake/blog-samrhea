@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A wrapped sweet. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(33 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-9 26L-27 15V37Z" stroke-width="4"/>
+      <path d="M9 26L27 15V37Z" stroke-width="4"/>
+      <path d="M-12 26a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z" stroke-width="4"/>
+    </g>
+    <path d="M-9 26L-27 15V37Z" fill="#b8b8b8"/>
+    <path d="M9 26L27 15V37Z" fill="#b8b8b8"/>
+    <path d="M-12 26a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z" fill="#ffffff"/>
+    <path d="M-5 16Q4 26 -5 36" fill="none" stroke="#000" stroke-width="2"/>
+    <path d="M3 15Q12 26 3 37" fill="none" stroke="#000" stroke-width="2"/>
+  </g>
+</svg>

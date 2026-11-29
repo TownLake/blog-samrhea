@@ -9,6 +9,7 @@ tags:
   - "texas"
   - hits
 description: "How I answer questions about Texas in Portugal."
+dots_image: "2020-02-08-dimestore-cowboy.dots.svg"
 art:
   place: hills
   time: dusk

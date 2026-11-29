@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A heart with an arrow through it. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(65 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-36 42L-14 32" stroke-width="7" fill="none"/>
+      <path d="M-37 37L-31 40M-33 46L-29 42" stroke-width="6" fill="none"/>
+      <path d="M0 16.8q-7.800000000000001 -13 -18.2 -5.2q-7.800000000000001 7.800000000000001 2.6 20.8l15.600000000000001 15.600000000000001l15.600000000000001 -15.600000000000001q10.4 -13 2.6 -20.8q-10.4 -7.800000000000001 -18.2 5.2z" stroke-width="4"/>
+      <path d="M14 19L34 10" stroke-width="7" fill="none"/>
+      <path d="M40 7L28 7L34 17Z" stroke-width="4"/>
+    </g>
+    <path d="M-36 42L-14 32" fill="none" stroke="#ffffff" stroke-width="3"/>
+    <path d="M-37 37L-31 40M-33 46L-29 42" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <path d="M0 16.8q-7.800000000000001 -13 -18.2 -5.2q-7.800000000000001 7.800000000000001 2.6 20.8l15.600000000000001 15.600000000000001l15.600000000000001 -15.600000000000001q10.4 -13 2.6 -20.8q-10.4 -7.800000000000001 -18.2 5.2z" fill="#ffffff"/>
+    <path d="M14 19L34 10" fill="none" stroke="#ffffff" stroke-width="3"/>
+    <path d="M40 7L28 7L34 17Z" fill="#ffffff"/>
+  </g>
+</svg>

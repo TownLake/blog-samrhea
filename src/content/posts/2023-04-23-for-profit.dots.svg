@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A coin. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(77 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-20 26a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z" stroke-width="4"/>
+      <path d="M-19 26a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z" stroke-width="6.5" fill="none"/>
+      <path d="M-4 16h12v3h-12zM-7 19h3v3h-3zM-7 22h3v3h-3zM-4 25h9v3h-9zM5 28h3v3h-3zM5 31h3v3h-3zM-7 34h12v3h-12z" stroke-width="4"/>
+      <path d="M-1.5 12h3v28h-3z" stroke-width="4"/>
+    </g>
+    <path d="M-20 26a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z" fill="#808080"/>
+    <path d="M-19 26a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+    <path d="M-4 16h12v3h-12zM-7 19h3v3h-3zM-7 22h3v3h-3zM-4 25h9v3h-9zM5 28h3v3h-3zM5 31h3v3h-3zM-7 34h12v3h-12z" fill="#ffffff"/>
+    <path d="M-1.5 12h3v28h-3z" fill="#ffffff"/>
+  </g>
+</svg>

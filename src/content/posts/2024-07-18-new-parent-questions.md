@@ -9,6 +9,7 @@ tags:
   - "parenting"
 description: "Some ideas for your next chat."
 
+dots_image: "2024-07-18-new-parent-questions.dots.svg"
 art:
   place: hills
   props: [questionblock]

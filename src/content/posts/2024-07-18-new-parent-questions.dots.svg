@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A question block. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(71 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-16 6h32q3 0 3 3v34q0 3 -3 3h-32q-3 0 -3 -3v-34q0 -3 3 -3z" stroke-width="7" fill="none"/>
+      <path d="M-6 12h12v4h-12zM-10 16h4v4h-4zM6 16h4v4h-4zM6 20h4v4h-4zM2 24h4v4h-4zM-2 28h4v4h-4zM-2 36h4v4h-4z" stroke-width="4"/>
+    </g>
+    <path d="M-16 6h32q3 0 3 3v34q0 3 -3 3h-32q-3 0 -3 -3v-34q0 -3 3 -3z" fill="none" stroke="#b8b8b8" stroke-width="3"/>
+    <path d="M-6 12h12v4h-12zM-10 16h4v4h-4zM6 16h4v4h-4zM6 20h4v4h-4zM2 24h4v4h-4zM-2 28h4v4h-4zM-2 36h4v4h-4z" fill="#ffffff"/>
+  </g>
+</svg>

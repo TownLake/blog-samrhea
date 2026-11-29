@@ -10,6 +10,7 @@ tags:
   - "portugal"
   - "hits"
 description: "Balancing work across time zones."
+dots_image: "2019-11-24-euro-office-time.dots.svg"
 art:
   place: lisbon
   props: [clock]

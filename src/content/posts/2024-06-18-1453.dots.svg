@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A cannon. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(70 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M33.5 14a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0 -7 0z" stroke-width="4"/>
+      <path d="M28 16h4v2h-4z" stroke-width="4"/>
+      <path d="M-28 21L22 16V27L-28 32Q-33 26.5 -28 21Z" stroke-width="4"/>
+      <path d="M-18 37a10 10 0 1 0 20 0a10 10 0 1 0 -20 0z" stroke-width="7" fill="none"/>
+      <path d="M-8 27V47M-18 37H2" stroke-width="6" fill="none"/>
+      <path d="M-11 37a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z" stroke-width="4"/>
+    </g>
+    <path d="M33.5 14a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0 -7 0z" fill="#ffffff"/>
+    <path d="M28 16h4v2h-4z" fill="#b8b8b8"/>
+    <path d="M-28 21L22 16V27L-28 32Q-33 26.5 -28 21Z" fill="#ffffff"/>
+    <path d="M-18 37a10 10 0 1 0 20 0a10 10 0 1 0 -20 0z" fill="none" stroke="#b8b8b8" stroke-width="3"/>
+    <path d="M-8 27V47M-18 37H2" fill="none" stroke="#b8b8b8" stroke-width="2"/>
+    <path d="M-11 37a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z" fill="#ffffff"/>
+  </g>
+</svg>

@@ -10,6 +10,7 @@ tags:
   - "hits"
 description: "A cultural primer for the traveling European."
 
+dots_image: "2024-07-15-texas-visit.dots.svg"
 art:
   place: hills
   time: dusk

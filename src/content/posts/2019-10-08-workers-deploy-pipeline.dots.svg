@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A locked delivery truck. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(75 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-34 38h62v3h-62z" stroke-width="4"/>
+      <path d="M6 22H20L28 30V38H6Z" stroke-width="4"/>
+      <path d="M10 25H19L24 30H10Z" stroke-width="4"/>
+      <path d="M-32 13h36q2 0 2 2v21q0 2 -2 2h-36q-2 0 -2 -2v-21q0 -2 2 -2z" stroke-width="4"/>
+      <path d="M-28 42a6 6 0 1 0 12 0a6 6 0 1 0 -12 0z" stroke-width="4"/>
+      <path d="M12 42a6 6 0 1 0 12 0a6 6 0 1 0 -12 0z" stroke-width="4"/>
+    </g>
+    <path d="M-34 38h62v3h-62z" fill="#b8b8b8"/>
+    <path d="M6 22H20L28 30V38H6Z" fill="#b8b8b8"/>
+    <path d="M10 25H19L24 30H10Z" fill="#ffffff"/>
+    <path d="M-32 13h36q2 0 2 2v21q0 2 -2 2h-36q-2 0 -2 -2v-21q0 -2 2 -2z" fill="#ffffff"/>
+    <path d="M-17.2 22a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0z" fill="#000"/>
+    <path d="M-15.6 23.92L-16.88 31.6H-11.12L-12.4 23.92Z" fill="#000"/>
+    <path d="M-28 42a6 6 0 1 0 12 0a6 6 0 1 0 -12 0z" fill="#ffffff"/>
+    <path d="M-24 42a2 2 0 1 0 4 0a2 2 0 1 0 -4 0z" fill="#000"/>
+    <path d="M12 42a6 6 0 1 0 12 0a6 6 0 1 0 -12 0z" fill="#ffffff"/>
+    <path d="M16 42a2 2 0 1 0 4 0a2 2 0 1 0 -4 0z" fill="#000"/>
+  </g>
+</svg>

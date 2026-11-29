@@ -9,6 +9,7 @@ tags:
   - "parenting"
 description: "Pushing the attention span boundaries."
 
+dots_image: "2024-03-14-naps-and-junk-food.dots.svg"
 art:
   place: clouds
   props: [candy]

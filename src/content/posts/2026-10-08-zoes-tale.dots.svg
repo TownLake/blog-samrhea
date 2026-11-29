@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A helmet. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(85 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-14 34Q-12 45 0 46Q12 45 14 34" stroke-width="6" fill="none"/>
+      <path d="M-20 31Q-21 9 0 9Q21 9 20 31Z" stroke-width="4"/>
+      <path d="M-22.5 30h45q2.5 0 2.5 2.5v0q0 2.5 -2.5 2.5h-45q-2.5 0 -2.5 -2.5v0q0 -2.5 2.5 -2.5z" stroke-width="4"/>
+    </g>
+    <path d="M-14 34Q-12 45 0 46Q12 45 14 34" fill="none" stroke="#b8b8b8" stroke-width="2"/>
+    <path d="M-20 31Q-21 9 0 9Q21 9 20 31Z" fill="#ffffff"/>
+    <path d="M-22.5 30h45q2.5 0 2.5 2.5v0q0 2.5 -2.5 2.5h-45q-2.5 0 -2.5 -2.5v0q0 -2.5 2.5 -2.5z" fill="#b8b8b8"/>
+  </g>
+</svg>

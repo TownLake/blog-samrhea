@@ -1,0 +1,19 @@
+---
+import { FILTERS } from '../lib/content';
+
+interface Props {
+    /** Slug of the active topic; omitted on tag pages, where none is. */
+    active?: string;
+}
+
+const { active } = Astro.props;
+---
+
+<nav class="topics" aria-label="Topics">
+    {FILTERS.map((f, i) => (
+        <span>
+            <a href={f.slug ? `/${f.slug}/` : '/'} aria-current={active === f.slug ? 'page' : undefined} data-astro-prefetch>{f.label}</a>
+            {i < FILTERS.length - 1 && <span class="slash" aria-hidden="true">/</span>}
+        </span>
+    ))}
+</nav>

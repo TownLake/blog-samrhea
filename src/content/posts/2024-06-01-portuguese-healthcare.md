@@ -10,6 +10,7 @@ tags:
   - "hits"
 description: "Or how I became a dad."
 
+dots_image: "2024-06-01-portuguese-healthcare.dots.svg"
 art:
   place: indoors
   props: [flask]

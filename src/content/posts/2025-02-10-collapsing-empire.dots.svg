@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A ringed planet, cracking. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(33 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-28 26a28 6 0 1 0 56 0a28 6 0 1 0 -56 0z" stroke-width="6.5" fill="none"/>
+      <path d="M-15 26a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z" stroke-width="4"/>
+      <path d="M-28 26a28 6 0 0 0 56 0" stroke-width="6.5" fill="none"/>
+    </g>
+    <path d="M-28 26a28 6 0 1 0 56 0a28 6 0 1 0 -56 0z" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+    <path d="M-15 26a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z" fill="#b8b8b8"/>
+    <path d="M-4 11L3 21L-3 28L4 41" fill="none" stroke="#000" stroke-width="1.6"/>
+    <path d="M-28 26a28 6 0 0 0 56 0" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+  </g>
+</svg>

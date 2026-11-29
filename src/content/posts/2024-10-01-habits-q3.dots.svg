@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A toothbrush, 2024 Q3. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(39 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-31.5 17h47q2.5 0 2.5 2.5v0q0 2.5 -2.5 2.5h-47q-2.5 0 -2.5 -2.5v0q0 -2.5 2.5 -2.5z" stroke-width="4"/>
+      <path d="M14 15h20v7h-20z" stroke-width="4"/>
+      <path d="M16 6h16v9h-16z" stroke-width="4"/>
+      <path d="M-27 30h6v2h-6zM-29 32h2v2h-2zM-21 32h2v2h-2zM-21 34h2v2h-2zM-23 36h2v2h-2zM-25 38h2v2h-2zM-27 40h2v2h-2zM-29 42h10v2h-10zM-11 30h2v2h-2zM-13 32h4v2h-4zM-15 34h2v2h-2zM-11 34h2v2h-2zM-17 36h2v2h-2zM-11 36h2v2h-2zM-17 38h10v2h-10zM-11 40h2v2h-2zM-11 42h2v2h-2zM9 30h6v2h-6zM7 32h2v2h-2zM15 32h2v2h-2zM7 34h2v2h-2zM15 34h2v2h-2zM7 36h2v2h-2zM15 36h2v2h-2zM7 38h2v2h-2zM11 38h2v2h-2zM15 38h2v2h-2zM7 40h2v2h-2zM13 40h2v2h-2zM9 42h4v2h-4zM15 42h2v2h-2zM19 30h8v2h-8zM27 32h2v2h-2zM27 34h2v2h-2zM21 36h6v2h-6zM27 38h2v2h-2zM27 40h2v2h-2zM19 42h8v2h-8z" stroke-width="4"/>
+    </g>
+    <path d="M-31.5 17h47q2.5 0 2.5 2.5v0q0 2.5 -2.5 2.5h-47q-2.5 0 -2.5 -2.5v0q0 -2.5 2.5 -2.5z" fill="#b8b8b8"/>
+    <path d="M14 15h20v7h-20z" fill="#ffffff"/>
+    <path d="M16 6h16v9h-16z" fill="#ffffff"/>
+    <path d="M20 6h1.5v8h-1.5z" fill="#000"/>
+    <path d="M25.5 6h1.5v8h-1.5z" fill="#000"/>
+    <path d="M-27 30h6v2h-6zM-29 32h2v2h-2zM-21 32h2v2h-2zM-21 34h2v2h-2zM-23 36h2v2h-2zM-25 38h2v2h-2zM-27 40h2v2h-2zM-29 42h10v2h-10zM-11 30h2v2h-2zM-13 32h4v2h-4zM-15 34h2v2h-2zM-11 34h2v2h-2zM-17 36h2v2h-2zM-11 36h2v2h-2zM-17 38h10v2h-10zM-11 40h2v2h-2zM-11 42h2v2h-2zM9 30h6v2h-6zM7 32h2v2h-2zM15 32h2v2h-2zM7 34h2v2h-2zM15 34h2v2h-2zM7 36h2v2h-2zM15 36h2v2h-2zM7 38h2v2h-2zM11 38h2v2h-2zM15 38h2v2h-2zM7 40h2v2h-2zM13 40h2v2h-2zM9 42h4v2h-4zM15 42h2v2h-2zM19 30h8v2h-8zM27 32h2v2h-2zM27 34h2v2h-2zM21 36h6v2h-6zM27 38h2v2h-2zM27 40h2v2h-2zM19 42h8v2h-8z" fill="#ffffff"/>
+  </g>
+</svg>

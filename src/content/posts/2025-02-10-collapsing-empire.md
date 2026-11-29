@@ -23,6 +23,7 @@ book:
     - "Lisbon"
     - "Sintra"
 
+dots_image: "2025-02-10-collapsing-empire.dots.svg"
 art:
   place: space
   props:

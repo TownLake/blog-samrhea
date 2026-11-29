@@ -22,6 +22,7 @@ book:
   places:
     - "Sintra"
 
+dots_image: "2023-08-11-dead-or-alive.dots.svg"
 art:
   place: desert
   props: [target]

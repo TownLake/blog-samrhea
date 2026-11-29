@@ -10,6 +10,7 @@ tags:
   - "productivity"
   - "Cloudflare"
 description: "So, where should we hang out now?"
+dots_image: "2022-12-26-twitter-vs-linkedin.dots.svg"
 art:
   place: hills
   time: day

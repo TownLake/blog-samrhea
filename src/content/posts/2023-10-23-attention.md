@@ -8,6 +8,7 @@ category: "Productivity"
 tags:
   - "Productivity"
 description: "I am trying."
+dots_image: "2023-10-23-attention.dots.svg"
 art:
   place: desert
   props: [hourglass]

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A baby bottle. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(70 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-4 11Q-6 2 0 2Q6 2 4 11Z" stroke-width="4"/>
+      <path d="M-9 10h18v5h-18z" stroke-width="4"/>
+      <path d="M-6 15h12q4 0 4 4v25q0 4 -4 4h-12q-4 0 -4 -4v-25q0 -4 4 -4z" stroke-width="4"/>
+      <path d="M-10 28H10V44Q10 48 6 48H-6Q-10 48 -10 44Z" stroke-width="4"/>
+    </g>
+    <path d="M-4 11Q-6 2 0 2Q6 2 4 11Z" fill="#ffffff"/>
+    <path d="M-9 10h18v5h-18z" fill="#ffffff"/>
+    <path d="M-6 15h12q4 0 4 4v25q0 4 -4 4h-12q-4 0 -4 -4v-25q0 -4 4 -4z" fill="#b8b8b8"/>
+    <path d="M-10 28H10V44Q10 48 6 48H-6Q-10 48 -10 44Z" fill="#ffffff"/>
+    <path d="M2 33h6v1.5h-6z" fill="#000"/>
+    <path d="M2 39h6v1.5h-6z" fill="#000"/>
+  </g>
+</svg>

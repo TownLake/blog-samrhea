@@ -9,6 +9,7 @@ tags:
   - "technology"
 description: "What are they going to name the setting?."
 
+dots_image: "2024-04-10-netflix-ai-toggles.dots.svg"
 art:
   place: grid
   props: [toggle]

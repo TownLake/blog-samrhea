@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A ghost. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(22 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-15 47V20Q-15 5 0 5Q15 5 15 20V47L10 42L5 47L0 42L-5 47L-10 42Z" stroke-width="4"/>
+    </g>
+    <path d="M-15 47V20Q-15 5 0 5Q15 5 15 20V47L10 42L5 47L0 42L-5 47L-10 42Z" fill="#ffffff"/>
+    <path d="M-8.3 20a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0 -5.6 0z" fill="#000"/>
+    <path d="M2.7 20a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0 -5.6 0z" fill="#000"/>
+    <path d="M-2.8 30a2.8 4 0 1 0 5.6 0a2.8 4 0 1 0 -5.6 0z" fill="#000"/>
+  </g>
+</svg>

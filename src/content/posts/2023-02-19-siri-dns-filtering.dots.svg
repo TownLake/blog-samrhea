@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A shield. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(35 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M0 4L21 11V26Q21 40 0 49Q-21 40 -21 26V11Z" stroke-width="4"/>
+    </g>
+    <path d="M0 4L21 11V26Q21 40 0 49Q-21 40 -21 26V11Z" fill="#ffffff"/>
+    <path d="M-10 26L-3 33L11 18" fill="none" stroke="#000" stroke-width="4"/>
+  </g>
+</svg>

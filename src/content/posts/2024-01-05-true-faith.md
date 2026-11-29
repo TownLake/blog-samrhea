@@ -23,6 +23,7 @@ book:
     - "Lisbon"
     - "Sintra"
 
+dots_image: "2024-01-05-true-faith.dots.svg"
 art:
   place: hills
   props:

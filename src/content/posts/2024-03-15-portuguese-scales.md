@@ -9,6 +9,7 @@ tags:
   - "portugal"
 description: "Your own map to Portuguese standards."
 
+dots_image: "2024-03-15-portuguese-scales.dots.svg"
 art:
   place: lisbon
   props: [scales]

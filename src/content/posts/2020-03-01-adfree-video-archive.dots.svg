@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A film projector. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(47 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M24 27L45 17V45L24 35Z" stroke-width="4"/>
+      <path d="M-12 41L-16 49M4 41L8 49" stroke-width="6.5" fill="none"/>
+      <path d="M-20 13a7 7 0 1 0 14 0a7 7 0 1 0 -14 0z" stroke-width="7" fill="none"/>
+      <path d="M-14.8 13a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="4"/>
+      <path d="M-2 13a7 7 0 1 0 14 0a7 7 0 1 0 -14 0z" stroke-width="7" fill="none"/>
+      <path d="M3.2 13a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" stroke-width="4"/>
+      <path d="M-19 22h32q3 0 3 3v13q0 3 -3 3h-32q-3 0 -3 -3v-13q0 -3 3 -3z" stroke-width="4"/>
+      <path d="M16 26h8v10h-8z" stroke-width="4"/>
+    </g>
+    <path d="M24 27L45 17V45L24 35Z" fill="#808080"/>
+    <path d="M-12 41L-16 49M4 41L8 49" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+    <path d="M-20 13a7 7 0 1 0 14 0a7 7 0 1 0 -14 0z" fill="none" stroke="#ffffff" stroke-width="3"/>
+    <path d="M-14.8 13a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" fill="#ffffff"/>
+    <path d="M-2 13a7 7 0 1 0 14 0a7 7 0 1 0 -14 0z" fill="none" stroke="#ffffff" stroke-width="3"/>
+    <path d="M3.2 13a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z" fill="#ffffff"/>
+    <path d="M-19 22h32q3 0 3 3v13q0 3 -3 3h-32q-3 0 -3 -3v-13q0 -3 3 -3z" fill="#b8b8b8"/>
+    <path d="M16 26h8v10h-8z" fill="#ffffff"/>
+  </g>
+</svg>

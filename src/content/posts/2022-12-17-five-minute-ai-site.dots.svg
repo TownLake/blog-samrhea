@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A typewriter. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(33 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-12 4h24v20h-24z" stroke-width="4"/>
+      <path d="M-29.2 24.5a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0z" stroke-width="4"/>
+      <path d="M22.8 24.5a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0z" stroke-width="4"/>
+      <path d="M-23 22h46v5h-46z" stroke-width="4"/>
+      <path d="M-24 29H24L29 46H-29Z" stroke-width="4"/>
+      <path d="M-19.5 33h3v3h-3z" stroke-width="4"/>
+      <path d="M-13.5 33h3v3h-3z" stroke-width="4"/>
+      <path d="M-7.5 33h3v3h-3z" stroke-width="4"/>
+      <path d="M-1.5 33h3v3h-3z" stroke-width="4"/>
+      <path d="M4.5 33h3v3h-3z" stroke-width="4"/>
+      <path d="M10.5 33h3v3h-3z" stroke-width="4"/>
+      <path d="M16.5 33h3v3h-3z" stroke-width="4"/>
+      <path d="M-16.5 39h3v3h-3z" stroke-width="4"/>
+      <path d="M-10.5 39h3v3h-3z" stroke-width="4"/>
+      <path d="M-4.5 39h3v3h-3z" stroke-width="4"/>
+      <path d="M1.5 39h3v3h-3z" stroke-width="4"/>
+      <path d="M7.5 39h3v3h-3z" stroke-width="4"/>
+      <path d="M13.5 39h3v3h-3z" stroke-width="4"/>
+    </g>
+    <path d="M-12 4h24v20h-24z" fill="#ffffff"/>
+    <path d="M-8 8h16v1.6h-16z" fill="#000"/>
+    <path d="M-8 13h12v1.6h-12z" fill="#000"/>
+    <path d="M-29.2 24.5a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0z" fill="#b8b8b8"/>
+    <path d="M22.8 24.5a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0z" fill="#b8b8b8"/>
+    <path d="M-23 22h46v5h-46z" fill="#ffffff"/>
+    <path d="M-24 29H24L29 46H-29Z" fill="#b8b8b8"/>
+    <path d="M-19.5 33h3v3h-3z" fill="#ffffff"/>
+    <path d="M-13.5 33h3v3h-3z" fill="#ffffff"/>
+    <path d="M-7.5 33h3v3h-3z" fill="#ffffff"/>
+    <path d="M-1.5 33h3v3h-3z" fill="#ffffff"/>
+    <path d="M4.5 33h3v3h-3z" fill="#ffffff"/>
+    <path d="M10.5 33h3v3h-3z" fill="#ffffff"/>
+    <path d="M16.5 33h3v3h-3z" fill="#ffffff"/>
+    <path d="M-16.5 39h3v3h-3z" fill="#ffffff"/>
+    <path d="M-10.5 39h3v3h-3z" fill="#ffffff"/>
+    <path d="M-4.5 39h3v3h-3z" fill="#ffffff"/>
+    <path d="M1.5 39h3v3h-3z" fill="#ffffff"/>
+    <path d="M7.5 39h3v3h-3z" fill="#ffffff"/>
+    <path d="M13.5 39h3v3h-3z" fill="#ffffff"/>
+  </g>
+</svg>

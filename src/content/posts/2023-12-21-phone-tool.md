@@ -8,6 +8,7 @@ category: "Productivity"
 tags:
   - "Productivity"
 description: "Or how I'm trying to not use this thing."
+dots_image: "2023-12-21-phone-tool.dots.svg"
 art:
   place: hills
   props: [tent]

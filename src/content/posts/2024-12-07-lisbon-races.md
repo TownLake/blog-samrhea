@@ -9,6 +9,7 @@ tags:
   - "portugal"
 description: "Or how I met someone in my building."
 
+dots_image: "2024-12-07-lisbon-races.dots.svg"
 art:
   place: lisbon
   time: dusk

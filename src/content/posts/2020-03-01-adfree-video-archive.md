@@ -9,6 +9,7 @@ tags:
   - "Cloudflare"
   - "walkthrough"
 description: "Stop sending your family ads."
+dots_image: "2020-03-01-adfree-video-archive.dots.svg"
 art:
   place: indoors
   props: [projector]

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- Two Earths. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(96 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-16 26a16 16 0 1 0 32 0a16 16 0 1 0 -32 0z" stroke-width="4" transform="translate(-16 0) scale(1)"/>
+      <path d="M-8 14Q-2 12 0 18Q-2 24 -8 24Q-12 20 -8 14Z" stroke-width="4" transform="translate(-16 0) scale(1)"/>
+      <path d="M4 24Q12 22 12 30Q8 38 4 34Z" stroke-width="4" transform="translate(-16 0) scale(1)"/>
+      <path d="M-10 30Q-4 30 -6 38Q-10 38 -10 30Z" stroke-width="4" transform="translate(-16 0) scale(1)"/>
+      <path d="M-16 26a16 16 0 1 0 32 0a16 16 0 1 0 -32 0z" stroke-width="4" transform="translate(20 8) scale(0.7)"/>
+      <path d="M-8 14Q-2 12 0 18Q-2 24 -8 24Q-12 20 -8 14Z" stroke-width="4" transform="translate(20 8) scale(0.7)"/>
+      <path d="M4 24Q12 22 12 30Q8 38 4 34Z" stroke-width="4" transform="translate(20 8) scale(0.7)"/>
+      <path d="M-10 30Q-4 30 -6 38Q-10 38 -10 30Z" stroke-width="4" transform="translate(20 8) scale(0.7)"/>
+    </g>
+    <path d="M-16 26a16 16 0 1 0 32 0a16 16 0 1 0 -32 0z" fill="#b8b8b8" transform="translate(-16 0) scale(1)"/>
+    <path d="M-8 14Q-2 12 0 18Q-2 24 -8 24Q-12 20 -8 14Z" fill="#ffffff" transform="translate(-16 0) scale(1)"/>
+    <path d="M4 24Q12 22 12 30Q8 38 4 34Z" fill="#ffffff" transform="translate(-16 0) scale(1)"/>
+    <path d="M-10 30Q-4 30 -6 38Q-10 38 -10 30Z" fill="#ffffff" transform="translate(-16 0) scale(1)"/>
+    <path d="M-16 26a16 16 0 1 0 32 0a16 16 0 1 0 -32 0z" fill="#b8b8b8" transform="translate(20 8) scale(0.7)"/>
+    <path d="M-8 14Q-2 12 0 18Q-2 24 -8 24Q-12 20 -8 14Z" fill="#ffffff" transform="translate(20 8) scale(0.7)"/>
+    <path d="M4 24Q12 22 12 30Q8 38 4 34Z" fill="#ffffff" transform="translate(20 8) scale(0.7)"/>
+    <path d="M-10 30Q-4 30 -6 38Q-10 38 -10 30Z" fill="#ffffff" transform="translate(20 8) scale(0.7)"/>
+  </g>
+</svg>

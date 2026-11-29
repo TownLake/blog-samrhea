@@ -9,6 +9,7 @@ tags:
   - "walkthrough"
   - "auth"
 description: "My own Soderbergh media diet."
+dots_image: "2019-04-07-analyze-media-habits.dots.svg"
 art:
   place: indoors
   props: [tv]

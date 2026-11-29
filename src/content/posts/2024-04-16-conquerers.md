@@ -22,6 +22,7 @@ book:
   places:
     - "Gyms and runs all over Lisbon"
 
+dots_image: "2024-04-16-conquerers.dots.svg"
 art:
   place: sea
   props: [caravel]

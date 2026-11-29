@@ -23,6 +23,7 @@ book:
     - "Lisbon"
     - "Portugal & Utah, USA"
 
+dots_image: "2025-01-10-act-of-defiance.dots.svg"
 art:
   place: sea
   time: night

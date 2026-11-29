@@ -9,6 +9,7 @@ tags:
   - "habits"
 description: "How hard should we try?"
 
+dots_image: "2024-01-15-nebuchadnezzar.dots.svg"
 art:
   place: lisbon
   time: dusk

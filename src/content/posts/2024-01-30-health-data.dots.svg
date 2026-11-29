@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A heart and its trace. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(45 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M0 16.8q-7.800000000000001 -13 -18.2 -5.2q-7.800000000000001 7.800000000000001 2.6 20.8l15.600000000000001 15.600000000000001l15.600000000000001 -15.600000000000001q10.4 -13 2.6 -20.8q-10.4 -7.800000000000001 -18.2 5.2z" stroke-width="4"/>
+      <path d="M-42 28H-13L-8 17L-1 40L6 21L10 28H42" stroke-width="6" fill="none"/>
+    </g>
+    <path d="M0 16.8q-7.800000000000001 -13 -18.2 -5.2q-7.800000000000001 7.800000000000001 2.6 20.8l15.600000000000001 15.600000000000001l15.600000000000001 -15.600000000000001q10.4 -13 2.6 -20.8q-10.4 -7.800000000000001 -18.2 5.2z" fill="#b8b8b8"/>
+    <path d="M-42 28H-13L-8 17L-1 40L6 21L10 28H42" fill="none" stroke="#ffffff" stroke-width="2"/>
+  </g>
+</svg>

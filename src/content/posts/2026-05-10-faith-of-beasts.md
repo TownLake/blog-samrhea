@@ -22,6 +22,7 @@ book:
   places:
     - "Lisbon"
 
+dots_image: "2026-05-10-faith-of-beasts.dots.svg"
 art:
   place: snow
   time: night

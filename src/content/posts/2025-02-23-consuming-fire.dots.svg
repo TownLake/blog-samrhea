@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A flame. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(63 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M0 3Q15 18 15 32Q15 47 0 47Q-15 47 -15 32Q-15 22 -6 16Q-4 24 0 22Q-2 12 0 3Z" stroke-width="4"/>
+      <path d="M0 27Q7.5 33 7.5 39Q7.5 46 0 46Q-7.5 46 -7.5 39Q-7.5 33 0 27Z" stroke-width="4"/>
+    </g>
+    <path d="M0 3Q15 18 15 32Q15 47 0 47Q-15 47 -15 32Q-15 22 -6 16Q-4 24 0 22Q-2 12 0 3Z" fill="#b8b8b8"/>
+    <path d="M0 27Q7.5 33 7.5 39Q7.5 46 0 46Q-7.5 46 -7.5 39Q-7.5 33 0 27Z" fill="#ffffff"/>
+  </g>
+</svg>

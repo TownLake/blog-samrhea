@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A pencil. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(83 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-21 7h2v9h-2z" stroke-width="4"/>
+      <path d="M-24.5 10.5h9v2h-9z" stroke-width="4"/>
+      <path d="M-26 48q5 -4 10 0t10 0t10 0" stroke-width="6" fill="none"/>
+      <path d="M-16.5 34.4L15.5 8.2L20.5 14.4L-11.5 40.6Z" stroke-width="4"/>
+      <path d="M-16.5 34.4L-11.5 40.6L-23 45Z" stroke-width="4"/>
+      <path d="M15.5 8.2L19.5 4.9L24.5 11.1L20.5 14.4Z" stroke-width="4"/>
+    </g>
+    <path d="M-21 7h2v9h-2z" fill="#ffffff"/>
+    <path d="M-24.5 10.5h9v2h-9z" fill="#ffffff"/>
+    <path d="M-26 48q5 -4 10 0t10 0t10 0" fill="none" stroke="#b8b8b8" stroke-width="2"/>
+    <path d="M-16.5 34.4L15.5 8.2L20.5 14.4L-11.5 40.6Z" fill="#b8b8b8"/>
+    <path d="M-16.5 34.4L-11.5 40.6L-23 45Z" fill="#ffffff"/>
+    <path d="M15.5 8.2L19.5 4.9L24.5 11.1L20.5 14.4Z" fill="#ffffff"/>
+  </g>
+</svg>

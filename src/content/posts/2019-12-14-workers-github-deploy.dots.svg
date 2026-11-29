@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A factory. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(58 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M17.5 7a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0 -7 0z" stroke-width="4"/>
+      <path d="M25.5 4a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0z" stroke-width="4"/>
+      <path d="M16 12h9v35h-9z" stroke-width="4"/>
+      <path d="M-30 47V26L-16 18V26L-2 18V26L12 18V47Z" stroke-width="4"/>
+    </g>
+    <path d="M17.5 7a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0 -7 0z" fill="#b8b8b8"/>
+    <path d="M25.5 4a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0z" fill="#b8b8b8"/>
+    <path d="M16 12h9v35h-9z" fill="#ffffff"/>
+    <path d="M-30 47V26L-16 18V26L-2 18V26L12 18V47Z" fill="#b8b8b8"/>
+    <path d="M-24 34h5v7h-5z" fill="#000"/>
+    <path d="M-12 34h5v7h-5z" fill="#000"/>
+    <path d="M0 34h5v7h-5z" fill="#000"/>
+  </g>
+</svg>

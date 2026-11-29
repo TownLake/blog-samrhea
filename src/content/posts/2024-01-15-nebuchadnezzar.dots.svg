@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A wine glass beside a very large bottle. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(99 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-27 6H-5Q-4 24 -16 27Q-28 24 -27 6Z" stroke-width="4"/>
+      <path d="M-27.3 14H-4.7Q-5 24 -16 27Q-27 24 -27.3 14Z" stroke-width="4"/>
+      <path d="M-17 27h2v17h-2z" stroke-width="4"/>
+      <path d="M-25 44h18v3h-18z" stroke-width="4"/>
+      <path d="M10 20Q10 11 14 8V2H20V8Q24 11 24 20V46Q24 48 22 48H12Q10 48 10 46Z" stroke-width="4"/>
+      <path d="M11 27h12v11h-12z" stroke-width="4"/>
+    </g>
+    <path d="M-27 6H-5Q-4 24 -16 27Q-28 24 -27 6Z" fill="#808080"/>
+    <path d="M-27.3 14H-4.7Q-5 24 -16 27Q-27 24 -27.3 14Z" fill="#ffffff"/>
+    <path d="M-17 27h2v17h-2z" fill="#ffffff"/>
+    <path d="M-25 44h18v3h-18z" fill="#ffffff"/>
+    <path d="M10 20Q10 11 14 8V2H20V8Q24 11 24 20V46Q24 48 22 48H12Q10 48 10 46Z" fill="#b8b8b8"/>
+    <path d="M11 27h12v11h-12z" fill="#ffffff"/>
+  </g>
+</svg>

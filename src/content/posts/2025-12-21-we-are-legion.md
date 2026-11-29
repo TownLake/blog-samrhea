@@ -23,6 +23,7 @@ book:
     - "Lisbon"
     - "UA 943"
 
+dots_image: "2025-12-21-we-are-legion.dots.svg"
 art:
   place: space
   props: [probe]

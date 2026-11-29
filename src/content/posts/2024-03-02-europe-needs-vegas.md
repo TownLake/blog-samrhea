@@ -9,6 +9,7 @@ tags:
   - "portugal"
 description: "Our own gravity well of debauchery."
 
+dots_image: "2024-03-02-europe-needs-vegas.dots.svg"
 art:
   place: city
   time: night

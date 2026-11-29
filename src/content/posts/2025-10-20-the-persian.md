@@ -23,6 +23,7 @@ book:
     - "Lisbon"
     - "The Algarve"
 
+dots_image: "2025-10-20-the-persian.dots.svg"
 art:
   place: indoors
   props: [tooth]

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A storm cloud. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(97 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-22 28Q-31 28 -31 20Q-31 12 -20 13Q-16 4 -4 6Q4 1 12 8Q24 6 26 16Q33 18 31 24Q29 28 22 28Z" stroke-width="4"/>
+      <path d="M3 24L-8 39H-1L-5 50L11 33H3L9 24Z" stroke-width="4"/>
+    </g>
+    <path d="M-22 28Q-31 28 -31 20Q-31 12 -20 13Q-16 4 -4 6Q4 1 12 8Q24 6 26 16Q33 18 31 24Q29 28 22 28Z" fill="#b8b8b8"/>
+    <path d="M3 24L-8 39H-1L-5 50L11 33H3L9 24Z" fill="#ffffff"/>
+  </g>
+</svg>

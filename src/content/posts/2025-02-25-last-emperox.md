@@ -23,6 +23,7 @@ book:
     - "Lisbon"
     - "Comporta"
 
+dots_image: "2025-02-25-last-emperox.dots.svg"
 art:
   place: space
   props: [crown]

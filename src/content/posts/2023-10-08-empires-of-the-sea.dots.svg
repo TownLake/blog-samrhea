@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- An anchor. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(80 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-4 8a4 4 0 1 0 8 0a4 4 0 1 0 -8 0z" stroke-width="6" fill="none"/>
+      <path d="M-1.5 12h3v32h-3z" stroke-width="4"/>
+      <path d="M-10 17h20v3h-20z" stroke-width="4"/>
+      <path d="M-18 30Q-16 44 0 45Q16 44 18 30" stroke-width="7" fill="none"/>
+      <path d="M-23 34L-18 24L-12 33Z" stroke-width="4"/>
+      <path d="M23 34L18 24L12 33Z" stroke-width="4"/>
+    </g>
+    <path d="M-4 8a4 4 0 1 0 8 0a4 4 0 1 0 -8 0z" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <path d="M-1.5 12h3v32h-3z" fill="#ffffff"/>
+    <path d="M-10 17h20v3h-20z" fill="#ffffff"/>
+    <path d="M-18 30Q-16 44 0 45Q16 44 18 30" fill="none" stroke="#ffffff" stroke-width="3"/>
+    <path d="M-23 34L-18 24L-12 33Z" fill="#ffffff"/>
+    <path d="M23 34L18 24L12 33Z" fill="#ffffff"/>
+  </g>
+</svg>

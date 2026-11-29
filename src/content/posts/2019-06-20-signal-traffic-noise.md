@@ -9,6 +9,7 @@ tags:
   - "walkthrough"
   - "Texas"
 description: "Data-backed analysis of Austin traffic signals."
+dots_image: "2019-06-20-signal-traffic-noise.dots.svg"
 art:
   place: city
   time: dusk

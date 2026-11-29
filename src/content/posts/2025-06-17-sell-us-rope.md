@@ -24,6 +24,7 @@ book:
     - "Friday Harbor"
     - "Flights from Seattle to Europe"
 
+dots_image: "2025-06-17-sell-us-rope.dots.svg"
 art:
   place: indoors
   props: [masks]

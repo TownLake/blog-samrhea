@@ -9,6 +9,7 @@ tags:
   - "walkthrough"
   - "Cloudflare"
 description: "Setting up a simple workflow with GitHub and Cloudflare Workers for this blog."
+dots_image: "2019-10-08-workers-deploy-pipeline.dots.svg"
 art:
   place: city
   time: day

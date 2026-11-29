@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- An island. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(50 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M22.5 10a5.5 5.5 0 1 0 11 0a5.5 5.5 0 1 0 -11 0z" stroke-width="4"/>
+      <path d="M-36 41Q-22 22 -6 30Q6 12 18 29Q28 33 38 41Z" stroke-width="4"/>
+      <path d="M0 22Q6 12 12 22Q6 20 0 22Z" stroke-width="4"/>
+      <path d="M-44 44q5 -4 10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0" stroke-width="6" fill="none"/>
+      <path d="M-39 49q5 -4 10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0" stroke-width="6" fill="none"/>
+    </g>
+    <path d="M22.5 10a5.5 5.5 0 1 0 11 0a5.5 5.5 0 1 0 -11 0z" fill="#ffffff"/>
+    <path d="M-36 41Q-22 22 -6 30Q6 12 18 29Q28 33 38 41Z" fill="#b8b8b8"/>
+    <path d="M0 22Q6 12 12 22Q6 20 0 22Z" fill="#ffffff"/>
+    <path d="M-44 44q5 -4 10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <path d="M-39 49q5 -4 10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0" fill="none" stroke="#b8b8b8" stroke-width="2"/>
+  </g>
+</svg>

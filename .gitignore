@@ -25,3 +25,6 @@ pnpm-debug.log*
 
 # wrangler
 .wrangler/
+# dot bands drawn by scripts/dots.mjs
+public/dots/
+dots-preview.png

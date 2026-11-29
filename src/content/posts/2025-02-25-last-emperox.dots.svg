@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- An imperial crown. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(106 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-23 37L-25 17L-15 27L-8 14L0 26L8 14L15 27L25 17L23 37Z" stroke-width="4"/>
+      <path d="M-1 1h2v9h-2z" stroke-width="4"/>
+      <path d="M-4 3.5h8v2h-8z" stroke-width="4"/>
+      <path d="M-3 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z" stroke-width="4"/>
+      <path d="M-23 36h46v9h-46z" stroke-width="4"/>
+    </g>
+    <path d="M-23 37L-25 17L-15 27L-8 14L0 26L8 14L15 27L25 17L23 37Z" fill="#b8b8b8"/>
+    <path d="M-1 1h2v9h-2z" fill="#ffffff"/>
+    <path d="M-4 3.5h8v2h-8z" fill="#ffffff"/>
+    <path d="M-3 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z" fill="#ffffff"/>
+    <path d="M-23 36h46v9h-46z" fill="#ffffff"/>
+    <path d="M-15 40.5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0z" fill="#000"/>
+    <path d="M-2 40.5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0z" fill="#000"/>
+    <path d="M11 40.5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0z" fill="#000"/>
+  </g>
+</svg>

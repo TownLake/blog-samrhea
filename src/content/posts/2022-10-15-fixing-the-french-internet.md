@@ -9,6 +9,7 @@ tags:
   - "Texas"
   - hits
 description: "Solving minor Internet problems in a foreign land with a new friend."
+dots_image: "2022-10-15-fixing-the-french-internet.dots.svg"
 art:
   place: hills
   time: night

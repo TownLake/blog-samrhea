@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A cloud with a keyhole. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(66 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-26 42Q-37 42 -37 31Q-37 21 -26 21Q-24 9 -10 9Q0 3 10 11Q24 9 28 22Q38 24 37 34Q35 42 26 42Z" stroke-width="4"/>
+    </g>
+    <path d="M-26 42Q-37 42 -37 31Q-37 21 -26 21Q-24 9 -10 9Q0 3 10 11Q24 9 28 22Q38 24 37 34Q35 42 26 42Z" fill="#ffffff"/>
+    <path d="M-4 23a4 4 0 1 0 8 0a4 4 0 1 0 -8 0z" fill="#000"/>
+    <path d="M-2 25.4L-3.6 35H3.6L2 25.4Z" fill="#000"/>
+  </g>
+</svg>

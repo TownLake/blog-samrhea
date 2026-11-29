@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A briefcase. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(90 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-7 18V11H7V18" stroke-width="6.5" fill="none"/>
+      <path d="M-20 18h40q3 0 3 3v22q0 3 -3 3h-40q-3 0 -3 -3v-22q0 -3 3 -3z" stroke-width="4"/>
+      <path d="M-3.5 26h7v6h-7z" stroke-width="4"/>
+    </g>
+    <path d="M-7 18V11H7V18" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+    <path d="M-20 18h40q3 0 3 3v22q0 3 -3 3h-40q-3 0 -3 -3v-22q0 -3 3 -3z" fill="#b8b8b8"/>
+    <path d="M-23 29H23" fill="none" stroke="#000" stroke-width="1.6"/>
+    <path d="M-3.5 26h7v6h-7z" fill="#ffffff"/>
+  </g>
+</svg>

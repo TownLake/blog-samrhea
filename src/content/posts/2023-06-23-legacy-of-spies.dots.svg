@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A fedora. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(45 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-33 37a33 6 0 1 0 66 0a33 6 0 1 0 -66 0z" stroke-width="4"/>
+      <path d="M-17 36Q-20 12 -6 11Q0 16 6 11Q20 12 17 36Z" stroke-width="4"/>
+    </g>
+    <path d="M-33 37a33 6 0 1 0 66 0a33 6 0 1 0 -66 0z" fill="#b8b8b8"/>
+    <path d="M-17 36Q-20 12 -6 11Q0 16 6 11Q20 12 17 36Z" fill="#ffffff"/>
+    <path d="M-18 28h36v4h-36z" fill="#000"/>
+  </g>
+</svg>

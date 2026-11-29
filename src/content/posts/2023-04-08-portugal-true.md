@@ -8,6 +8,7 @@ category: "portugal"
 tags:
   - "portugal"
 description: "Briefly becoming the main attraction in the Alentejan village of Arcos."
+dots_image: "2023-04-08-portugal-true.dots.svg"
 art:
   place: lisbon
   props: [speechbubble]

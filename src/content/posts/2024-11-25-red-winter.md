@@ -25,6 +25,7 @@ book:
     - "Berlin"
     - "Brussels"
 
+dots_image: "2024-11-25-red-winter.dots.svg"
 art:
   place: desert
   time: night

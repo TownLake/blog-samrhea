@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- Nesting dolls. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(84 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M0 4Q9 4 9 14Q9 19 13 24Q18 32 16 42Q15 48 0 48Q-15 48 -16 42Q-18 32 -13 24Q-9 19 -9 14Q-9 4 0 4Z" stroke-width="4" transform="translate(-12 0) scale(1)"/>
+      <path d="M-6 14a6 6 0 1 0 12 0a6 6 0 1 0 -12 0z" stroke-width="4" transform="translate(-12 0) scale(1)"/>
+      <path d="M-9 36a9 8 0 1 0 18 0a9 8 0 1 0 -18 0z" stroke-width="4" transform="translate(-12 0) scale(1)"/>
+      <path d="M0 4Q9 4 9 14Q9 19 13 24Q18 32 16 42Q15 48 0 48Q-15 48 -16 42Q-18 32 -13 24Q-9 19 -9 14Q-9 4 0 4Z" stroke-width="4" transform="translate(16 19.5) scale(0.58)"/>
+      <path d="M-6 14a6 6 0 1 0 12 0a6 6 0 1 0 -12 0z" stroke-width="4" transform="translate(16 19.5) scale(0.58)"/>
+      <path d="M-9 36a9 8 0 1 0 18 0a9 8 0 1 0 -18 0z" stroke-width="4" transform="translate(16 19.5) scale(0.58)"/>
+      <path d="M0 4Q9 4 9 14Q9 19 13 24Q18 32 16 42Q15 48 0 48Q-15 48 -16 42Q-18 32 -13 24Q-9 19 -9 14Q-9 4 0 4Z" stroke-width="4" transform="translate(31 29) scale(0.38)"/>
+      <path d="M-6 14a6 6 0 1 0 12 0a6 6 0 1 0 -12 0z" stroke-width="4" transform="translate(31 29) scale(0.38)"/>
+      <path d="M-9 36a9 8 0 1 0 18 0a9 8 0 1 0 -18 0z" stroke-width="4" transform="translate(31 29) scale(0.38)"/>
+    </g>
+    <path d="M0 4Q9 4 9 14Q9 19 13 24Q18 32 16 42Q15 48 0 48Q-15 48 -16 42Q-18 32 -13 24Q-9 19 -9 14Q-9 4 0 4Z" fill="#b8b8b8" transform="translate(-12 0) scale(1)"/>
+    <path d="M-6 14a6 6 0 1 0 12 0a6 6 0 1 0 -12 0z" fill="#ffffff" transform="translate(-12 0) scale(1)"/>
+    <path d="M-3.2 13a1 1 0 1 0 2 0a1 1 0 1 0 -2 0z" fill="#000" transform="translate(-12 0) scale(1)"/>
+    <path d="M1.2000000000000002 13a1 1 0 1 0 2 0a1 1 0 1 0 -2 0z" fill="#000" transform="translate(-12 0) scale(1)"/>
+    <path d="M-9 36a9 8 0 1 0 18 0a9 8 0 1 0 -18 0z" fill="#ffffff" transform="translate(-12 0) scale(1)"/>
+    <path d="M-3 36a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z" fill="#000" transform="translate(-12 0) scale(1)"/>
+    <path d="M0 4Q9 4 9 14Q9 19 13 24Q18 32 16 42Q15 48 0 48Q-15 48 -16 42Q-18 32 -13 24Q-9 19 -9 14Q-9 4 0 4Z" fill="#b8b8b8" transform="translate(16 19.5) scale(0.58)"/>
+    <path d="M-6 14a6 6 0 1 0 12 0a6 6 0 1 0 -12 0z" fill="#ffffff" transform="translate(16 19.5) scale(0.58)"/>
+    <path d="M-3.2 13a1 1 0 1 0 2 0a1 1 0 1 0 -2 0z" fill="#000" transform="translate(16 19.5) scale(0.58)"/>
+    <path d="M1.2000000000000002 13a1 1 0 1 0 2 0a1 1 0 1 0 -2 0z" fill="#000" transform="translate(16 19.5) scale(0.58)"/>
+    <path d="M-9 36a9 8 0 1 0 18 0a9 8 0 1 0 -18 0z" fill="#ffffff" transform="translate(16 19.5) scale(0.58)"/>
+    <path d="M-3 36a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z" fill="#000" transform="translate(16 19.5) scale(0.58)"/>
+    <path d="M0 4Q9 4 9 14Q9 19 13 24Q18 32 16 42Q15 48 0 48Q-15 48 -16 42Q-18 32 -13 24Q-9 19 -9 14Q-9 4 0 4Z" fill="#b8b8b8" transform="translate(31 29) scale(0.38)"/>
+    <path d="M-6 14a6 6 0 1 0 12 0a6 6 0 1 0 -12 0z" fill="#ffffff" transform="translate(31 29) scale(0.38)"/>
+    <path d="M-3.2 13a1 1 0 1 0 2 0a1 1 0 1 0 -2 0z" fill="#000" transform="translate(31 29) scale(0.38)"/>
+    <path d="M1.2000000000000002 13a1 1 0 1 0 2 0a1 1 0 1 0 -2 0z" fill="#000" transform="translate(31 29) scale(0.38)"/>
+    <path d="M-9 36a9 8 0 1 0 18 0a9 8 0 1 0 -18 0z" fill="#ffffff" transform="translate(31 29) scale(0.38)"/>
+    <path d="M-3 36a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z" fill="#000" transform="translate(31 29) scale(0.38)"/>
+  </g>
+</svg>

@@ -24,6 +24,7 @@ book:
     - "Sintra"
     - "Comporta"
 
+dots_image: "2025-02-23-consuming-fire.dots.svg"
 art:
   place: space
   props: [flame]

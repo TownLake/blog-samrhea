@@ -9,6 +9,7 @@ tags:
   - "texas"
   - hits
 description: "A week spent in an alternate universe run by teenage boys."
+dots_image: "2020-08-22-a-trip-back-to-boys-state.dots.svg"
 art:
   place: hills
   time: day

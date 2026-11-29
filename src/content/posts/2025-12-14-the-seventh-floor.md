@@ -23,6 +23,7 @@ book:
     - "Lisbon"
     - "Sintra"
 
+dots_image: "2025-12-14-the-seventh-floor.dots.svg"
 art:
   place: city
   props: [briefcase]

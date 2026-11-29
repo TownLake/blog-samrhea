@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- The back of a jersey. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <path d="M76 3Q86 8 96 3L110 5L129 17L123 26L118 22V54H54V22L49 26L43 17L62 5Z" fill="#787878" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M54 22v7M118 22v7" stroke="#000"/>
+  <!-- NEVES -->
+  <path fill="#fff" d="M57 11h2v2h-2zM65 11h2v2h-2zM57 13h4v2h-4zM65 13h2v2h-2zM57 15h4v2h-4zM65 15h2v2h-2zM57 17h2v2h-2zM61 17h2v2h-2zM65 17h2v2h-2zM57 19h2v2h-2zM63 19h4v2h-4zM57 21h2v2h-2zM63 21h4v2h-4zM57 23h2v2h-2zM65 23h2v2h-2zM69 11h10v2h-10zM69 13h2v2h-2zM69 15h2v2h-2zM69 17h8v2h-8zM69 19h2v2h-2zM69 21h2v2h-2zM69 23h10v2h-10zM81 11h2v2h-2zM89 11h2v2h-2zM81 13h2v2h-2zM89 13h2v2h-2zM81 15h2v2h-2zM89 15h2v2h-2zM81 17h2v2h-2zM89 17h2v2h-2zM83 19h2v2h-2zM87 19h2v2h-2zM83 21h2v2h-2zM87 21h2v2h-2zM85 23h2v2h-2zM93 11h10v2h-10zM93 13h2v2h-2zM93 15h2v2h-2zM93 17h8v2h-8zM93 19h2v2h-2zM93 21h2v2h-2zM93 23h10v2h-10zM107 11h8v2h-8zM105 13h2v2h-2zM105 15h2v2h-2zM107 17h6v2h-6zM113 19h2v2h-2zM113 21h2v2h-2zM105 23h8v2h-8z"/>
+  <!-- 18 -->
+  <path fill="#fff" d="M76 28h3v3h-3zM73 31h6v3h-6zM76 34h3v3h-3zM76 37h3v3h-3zM76 40h3v3h-3zM76 43h3v3h-3zM73 46h9v3h-9zM91 28h9v3h-9zM88 31h3v3h-3zM100 31h3v3h-3zM88 34h3v3h-3zM100 34h3v3h-3zM91 37h9v3h-9zM88 40h3v3h-3zM100 40h3v3h-3zM88 43h3v3h-3zM100 43h3v3h-3zM91 46h9v3h-9z"/>
+</svg>

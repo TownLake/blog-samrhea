@@ -24,6 +24,7 @@ book:
     - "Sintra"
     - "Austin"
 
+dots_image: "2025-06-03-razors-edge.dots.svg"
 art:
   place: space
   props: [asteroid]

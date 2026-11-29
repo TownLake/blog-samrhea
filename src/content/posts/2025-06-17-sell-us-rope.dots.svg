@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- Two theatre masks. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(45 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M4 15H30V31Q30 46 17 48Q4 46 4 31Z" stroke-width="4"/>
+      <path d="M-31 6H-5V22Q-5 37 -18 39Q-31 37 -31 22Z" stroke-width="4"/>
+    </g>
+    <path d="M4 15H30V31Q30 46 17 48Q4 46 4 31Z" fill="#b8b8b8"/>
+    <path d="M8 26a3 2 0 1 0 6 0a3 2 0 1 0 -6 0z" fill="#000"/>
+    <path d="M20 26a3 2 0 1 0 6 0a3 2 0 1 0 -6 0z" fill="#000"/>
+    <path d="M10 41Q17 34 24 41" fill="none" stroke="#000" stroke-width="2"/>
+    <path d="M-31 6H-5V22Q-5 37 -18 39Q-31 37 -31 22Z" fill="#ffffff"/>
+    <path d="M-27 16a3 2 0 1 0 6 0a3 2 0 1 0 -6 0z" fill="#000"/>
+    <path d="M-15 16a3 2 0 1 0 6 0a3 2 0 1 0 -6 0z" fill="#000"/>
+    <path d="M-25 27Q-18 34 -11 27" fill="none" stroke="#000" stroke-width="2"/>
+  </g>
+</svg>

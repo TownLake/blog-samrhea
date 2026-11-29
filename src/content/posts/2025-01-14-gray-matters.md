@@ -24,6 +24,7 @@ book:
     - "walks to the Lisbon office"
     - "gyms in Utah"
 
+dots_image: "2025-01-14-gray-matters.dots.svg"
 art:
   place: indoors
   props: [brain]

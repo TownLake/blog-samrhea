@@ -9,6 +9,7 @@ tags:
   - "technology"
 description: "The impact of losing your iCloud account."
 
+dots_image: "2024-04-27-icloud-lock.dots.svg"
 art:
   place: grid
   props: [apple]

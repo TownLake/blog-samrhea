@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A wristwatch. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(102 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-7 1h14v50h-14z" stroke-width="4"/>
+      <path d="M13 24h3.5v4h-3.5z" stroke-width="4"/>
+      <path d="M-14 26a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z" stroke-width="4"/>
+      <path d="M0 26V19M0 26L5 29" stroke-width="6" fill="none"/>
+    </g>
+    <path d="M-7 1h14v50h-14z" fill="#b8b8b8"/>
+    <path d="M13 24h3.5v4h-3.5z" fill="#ffffff"/>
+    <path d="M-14 26a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z" fill="#ffffff"/>
+    <path d="M-10 26a10 10 0 1 0 20 0a10 10 0 1 0 -20 0z" fill="#000"/>
+    <path d="M0 26V19M0 26L5 29" fill="none" stroke="#ffffff" stroke-width="2"/>
+  </g>
+</svg>

@@ -22,6 +22,7 @@ book:
   places:
     - "Lisbon"
 
+dots_image: "2024-01-22-power-empire.dots.svg"
 art:
   place: grid
   props: [battery]

@@ -9,6 +9,7 @@ tags:
   - "walkthrough"
   - "Portugal"
 description: "A bizarre, Portuguese version of retail finance solved my fear of loss."
+dots_image: "2019-12-28-multibanco-setup.dots.svg"
 art:
   place: lisbon
   props: [creditcard]

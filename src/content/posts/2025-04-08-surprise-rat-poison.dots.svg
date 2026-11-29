@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A rat. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(60 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M22 38Q36 46 43 37Q48 28 38 23" stroke-width="6" fill="none"/>
+      <path d="M-16 34a20 11 0 1 0 40 0a20 11 0 1 0 -40 0z" stroke-width="4"/>
+      <path d="M-10 25Q-24 26 -35 37Q-26 43 -10 43Z" stroke-width="4"/>
+      <path d="M-17.5 22a5.5 5.5 0 1 0 11 0a5.5 5.5 0 1 0 -11 0z" stroke-width="4"/>
+      <path d="M-10 43h7v3h-7z" stroke-width="4"/>
+      <path d="M11 43h7v3h-7z" stroke-width="4"/>
+    </g>
+    <path d="M22 38Q36 46 43 37Q48 28 38 23" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <path d="M-16 34a20 11 0 1 0 40 0a20 11 0 1 0 -40 0z" fill="#b8b8b8"/>
+    <path d="M-10 25Q-24 26 -35 37Q-26 43 -10 43Z" fill="#b8b8b8"/>
+    <path d="M-17.5 22a5.5 5.5 0 1 0 11 0a5.5 5.5 0 1 0 -11 0z" fill="#ffffff"/>
+    <path d="M-24 33a2 2 0 1 0 4 0a2 2 0 1 0 -4 0z" fill="#000"/>
+    <path d="M-10 43h7v3h-7z" fill="#ffffff"/>
+    <path d="M11 43h7v3h-7z" fill="#ffffff"/>
+  </g>
+</svg>

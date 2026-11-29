@@ -23,6 +23,7 @@ book:
     - "Lisbon"
     - "Comporta"
 
+dots_image: "2024-04-22-copyright.dots.svg"
 art:
   place: city
   time: day

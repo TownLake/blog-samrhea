@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A submarine. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(93 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-16 8a2 2 0 1 0 4 0a2 2 0 1 0 -4 0z" stroke-width="4"/>
+      <path d="M-21.5 13a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0z" stroke-width="4"/>
+      <path d="M2 13V6H8" stroke-width="6" fill="none"/>
+      <path d="M-8 22V13H6L9 22Z" stroke-width="4"/>
+      <path d="M-37 23V37" stroke-width="7" fill="none"/>
+      <path d="M-36 30Q-36 22 -24 22H22Q38 24 38 30Q38 36 22 38H-24Q-36 38 -36 30Z" stroke-width="4"/>
+    </g>
+    <path d="M-16 8a2 2 0 1 0 4 0a2 2 0 1 0 -4 0z" fill="#b8b8b8"/>
+    <path d="M-21.5 13a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0z" fill="#b8b8b8"/>
+    <path d="M2 13V6H8" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <path d="M-8 22V13H6L9 22Z" fill="#ffffff"/>
+    <path d="M-37 23V37" fill="none" stroke="#ffffff" stroke-width="3"/>
+    <path d="M-36 30Q-36 22 -24 22H22Q38 24 38 30Q38 36 22 38H-24Q-36 38 -36 30Z" fill="#b8b8b8"/>
+    <path d="M-4 30a2 2 0 1 0 4 0a2 2 0 1 0 -4 0z" fill="#000"/>
+    <path d="M6 30a2 2 0 1 0 4 0a2 2 0 1 0 -4 0z" fill="#000"/>
+    <path d="M16 30a2 2 0 1 0 4 0a2 2 0 1 0 -4 0z" fill="#000"/>
+  </g>
+</svg>

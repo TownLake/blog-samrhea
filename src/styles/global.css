@@ -1,91 +1,94 @@
-@import 'tailwindcss';
-@plugin '@tailwindcss/typography';
-
-@theme inline {
-  --font-sans: var(--font-inter);
-  --font-display: var(--font-newsreader);
-}
-
 /*
- * Colors are named for their job, not their value, so light and dark mode only swap values.
- * Dark is gold on ink; light is cobalt on warm white.
+ * A night-coloured, typographic theme. Everything is monochrome: the only colour on the site
+ * is the pigment in the dot band (src/dots/band.js), which never appears in CSS.
  */
-@theme {
-  --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
-
-  --color-canvas: #0a0b0e;
-  --color-raised: #121419;
-  --color-elevated: #23262e;
-  --color-line: #22252c;
-  --color-line-strong: #30343d;
-  --color-fg: #f3f1ec;
-  --color-prose: #d6d8dd;
-  --color-fg-2: #aeb2bc;
-  --color-fg-3: #7f8490;
-  --color-accent: #e3b868;
-  --color-on-accent: #1d1608;
-
-  /* Topic tints for emoji tiles. */
-  --color-portugal: #4f7fec;
-  --color-texas: #d9772b;
-  --color-reading: #5bb28d;
-  --color-cloudflare: #f6821f;
-  --color-tech: #9a86f2;
-
-  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
-  --ease-spring: linear(0, 0.009, 0.035 2.1%, 0.141 4.4%, 0.723 12.9%, 0.938 16.7%, 1.017 19.4%, 1.067, 1.099 24.3%, 1.108 26%, 1.103 27.9%, 1.085 30.4%, 1.012 38.6%, 0.988 42.9%, 0.98 47.4%, 0.987 55.3%, 1.002 67.5%, 1);
-}
-
-@media (prefers-color-scheme: light) {
-  :root {
-    --color-canvas: #fbfaf7;
-    --color-raised: #f2f0eb;
-    --color-elevated: #ffffff;
-    --color-line: #e5e2da;
-    --color-line-strong: #d4d0c6;
-    --color-fg: #14161b;
-    --color-prose: #2b2f37;
-    --color-fg-2: #4f545e;
-    --color-fg-3: #6b707b;
-    --color-accent: #1f48b5;
-    --color-on-accent: #ffffff;
-
-    --color-portugal: #1f48b5;
-    --color-texas: #bf5700;
-    --color-reading: #2e8a62;
-    --color-cloudflare: #e06d0b;
-    --color-tech: #6a55d8;
-  }
-}
-
 :root {
-  color-scheme: dark light;
+  --bg: #11100f;
+  --text: #ece6da;
+  --muted: #8f8a80;
+  --line: rgba(236, 230, 218, 0.14);
+
+  --sans: var(--font-inter);
+  --mono: var(--font-jetbrains-mono);
+
+  --column: 680px;
+  --gutter: 24px;
+
+  color-scheme: dark;
 }
 
-html,
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
 body {
+  margin: 0;
   overflow-x: clip;
 }
 
-:focus-visible {
-  outline: 2px solid var(--color-accent);
-  outline-offset: 3px;
-  border-radius: 6px;
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+figure {
+  margin: 0;
 }
 
-/* Cross-document view transitions: the emoji tile flies from the list into the post. */
+/* Inter ships in 400 and 500 only, so 500 is as bold as anything gets. */
+h1,
+h2,
+h3,
+h4,
+strong,
+b,
+th {
+  font-weight: 500;
+}
+
+a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: rgba(236, 230, 218, 0.22);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
 @view-transition {
   navigation: auto;
-}
-
-::view-transition-group(*) {
-  animation-duration: 450ms;
-  animation-timing-function: var(--ease-out);
-}
-
-::view-transition-old(root),
-::view-transition-new(root) {
-  animation-duration: 200ms;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -96,339 +99,571 @@ body {
   }
 }
 
-@layer components {
-  /* Small, quiet labels for sections and metadata. */
-  .eyebrow {
-    font-size: 0.8125rem;
-    font-weight: 500;
-    color: var(--color-fg-3);
-  }
-
-  /* Text links: an accent underline that fills in on hover. */
-  .link {
-    color: var(--color-fg);
-    text-decoration-line: underline;
-    text-decoration-color: color-mix(in oklab, var(--color-accent) 55%, transparent);
-    text-decoration-thickness: 1.5px;
-    text-underline-offset: 0.2em;
-    transition:
-      color 150ms,
-      text-decoration-color 150ms;
-
-    &:hover {
-      color: var(--color-accent);
-      text-decoration-color: var(--color-accent);
-    }
-  }
-
-  /* Translucent material for floating chrome. */
-  .glass {
-    background: color-mix(in oklab, var(--color-canvas) 72%, transparent);
-    backdrop-filter: blur(20px) saturate(160%);
-    box-shadow:
-      inset 0 0 0 1px var(--color-line),
-      inset 0 1px 0 rgb(255 255 255 / 0.05),
-      0 12px 32px -16px rgb(0 0 0 / 0.5);
-  }
-
-  /*
-   * A post's leading emoji, set in a tile tinted by topic. `--s` is the tile size;
-   * the emoji are sized in em so they scale with it.
-   */
-  .tile {
-    --tint: var(--color-fg-3);
-    position: relative;
-    display: block;
-    flex: none;
-    width: var(--s);
-    height: var(--s);
-    font-size: var(--s);
-    border-radius: 28%;
-    background: color-mix(in oklab, var(--tint) 15%, var(--color-raised));
-    box-shadow:
-      inset 0 0 0 1px color-mix(in oklab, var(--tint) 30%, transparent),
-      inset 0 1px 0 rgb(255 255 255 / 0.07);
-    transition: transform 600ms var(--ease-spring);
-
-    & > span {
-      position: absolute;
-      line-height: 1;
-      transition: transform 600ms var(--ease-spring);
-    }
-
-    &[data-n='1'] > span {
-      font-size: 0.6em;
-      left: 50%;
-      top: 50%;
-      translate: -50% -50%;
-    }
-
-    /* Two emoji overlap like stickers; three sit in a triangle. */
-    &[data-n='2'] > span:nth-child(1) {
-      font-size: 0.5em;
-      left: 0.1em;
-      top: 0.09em;
-    }
-    &[data-n='2'] > span:nth-child(2) {
-      font-size: 0.42em;
-      right: 0.08em;
-      bottom: 0.08em;
-      filter: drop-shadow(0 0.02em 0.04em rgb(0 0 0 / 0.35));
-    }
-    &[data-n='3'] > span {
-      font-size: 0.36em;
-    }
-    &[data-n='3'] > span:nth-child(1) {
-      left: 0.1em;
-      top: 0.1em;
-    }
-    &[data-n='3'] > span:nth-child(2) {
-      right: 0.1em;
-      top: 0.1em;
-    }
-    &[data-n='3'] > span:nth-child(3) {
-      left: 50%;
-      bottom: 0.08em;
-      translate: -50% 0;
-    }
-
-    /* A rendered icon fills the tile, like a little window onto a game. */
-    &[data-art] {
-      overflow: hidden;
-      background: var(--color-raised);
-
-      /* Scaled up with hard pixel edges, so it reads as low-res on purpose rather than blurry. */
-      & > img {
-        position: absolute;
-        inset: 0;
-        width: 100%;
-        height: 100%;
-        image-rendering: pixelated;
-      }
-
-      &::after {
-        content: '';
-        position: absolute;
-        inset: 0;
-        border-radius: inherit;
-        box-shadow:
-          inset 0 0 0 1px color-mix(in oklab, var(--color-fg) 12%, transparent),
-          inset 0 1px 0 rgb(255 255 255 / 0.12);
-      }
-    }
-
-    &[data-tint='portugal'] {
-      --tint: var(--color-portugal);
-    }
-    &[data-tint='texas'] {
-      --tint: var(--color-texas);
-    }
-    &[data-tint='reading'] {
-      --tint: var(--color-reading);
-    }
-    &[data-tint='cloudflare'] {
-      --tint: var(--color-cloudflare);
-    }
-    &[data-tint='tech'] {
-      --tint: var(--color-tech);
-    }
-  }
-
-  /* A little wiggle when the row it belongs to is hovered. */
-  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
-    .group:hover .tile {
-      transform: rotate(-6deg) scale(1.06);
-
-      & > span:nth-child(2) {
-        transform: translate(0.03em, 0.02em) rotate(10deg);
-      }
-    }
-  }
-
-  /* An empty tile slot, for the 404 page. */
-  .tile-empty {
-    background: transparent;
-    box-shadow: none;
-    outline: 1.5px dashed var(--color-line-strong);
-    outline-offset: -1.5px;
-  }
-
-  /*
-   * Apple's scroll edge effect: content softens as it scrolls under the floating nav,
-   * instead of the nav sitting on a solid bar.
-   */
-  .scroll-edge {
-    position: fixed;
-    inset: 0 0 auto;
-    height: 5rem;
-    z-index: 40;
-    pointer-events: none;
-    background: linear-gradient(var(--color-canvas) 20%, transparent);
-    backdrop-filter: blur(6px);
-    mask-image: linear-gradient(#000 45%, transparent);
-  }
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
-/* Code blocks follow the color scheme: Shiki emits both themes as variables. */
-.shiki,
-.shiki span {
-  color: var(--shiki-dark);
+/* Dates, navigation and other metadata. */
+.mono,
+.site-nav,
+.topics,
+.pagination,
+.rows time,
+.rows .label {
+  font-family: var(--mono);
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--muted);
+  text-transform: lowercase;
+  font-variant-ligatures: none;
 }
 
-@media (prefers-color-scheme: light) {
-  .shiki,
-  .shiki span {
-    color: var(--shiki-light);
-  }
+/* One centred column. */
+.wrap {
+  width: 100%;
+  max-width: calc(var(--column) + 2 * var(--gutter));
+  margin-inline: auto;
+  padding-inline: var(--gutter);
 }
 
-/* Post bodies: Tailwind Typography, mapped onto the color tokens. */
+.skip {
+  position: absolute;
+  left: var(--gutter);
+  top: -4rem;
+  padding: 6px 10px;
+  background: var(--bg);
+}
+
+.skip:focus {
+  top: 8px;
+}
+
+/* Header: the site's name on the left, the nav on the right. */
+.site-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding-block: 28px 22px;
+}
+
+.site-name {
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.site-nav a,
+.topics a {
+  text-decoration: none;
+}
+
+.site-nav a:hover,
+.topics a:hover,
+.site-name:hover {
+  color: var(--text);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+
+.site-nav a[aria-current],
+.topics a[aria-current] {
+  color: var(--text);
+}
+
+/* A wrapped row of topics breaks after a slash, never before one. */
+.slash {
+  margin-inline: 0.6em;
+}
+
+.topics > span {
+  white-space: nowrap;
+}
+
+/*
+ * The dot band. Its height is reserved here so nothing moves when the canvas arrives. The image
+ * is the build's static render of the same dots; the canvas covers it once it has drawn.
+ */
+.band {
+  position: relative;
+  height: 120px;
+  overflow: hidden;
+}
+
+.band-post {
+  height: 260px;
+  --picture: 680px; /* how wide a post's picture is drawn at this height */
+}
+
+.band img,
+.band canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.band img {
+  object-fit: cover;
+}
+
+/* A narrow band centres a picture on its focus, as far as the picture's edges allow, like the canvas does. */
+.band[data-src] img {
+  object-position: clamp(100%, calc(50% + var(--picture) * (0.5 - var(--focus))), 0px) 50%;
+}
+
+.band.is-live img {
+  visibility: hidden;
+}
+
+main {
+  padding-block: 36px 96px;
+}
+
+/* Listings: a row per post, each a hairline, a date and a title. */
+.topics {
+  display: flex;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.rows {
+  list-style: none;
+  padding: 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.rows a {
+  display: grid;
+  grid-template-columns: 9ch 1fr;
+  gap: 16px;
+  align-items: baseline;
+  padding-block: 13px;
+  border-top: 1px solid var(--line);
+  text-decoration: none;
+}
+
+.rows a:hover .title {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+}
+
+.rows .title {
+  text-wrap: pretty;
+}
+
+.rows .away {
+  color: var(--muted);
+}
+
+.pagination {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.pagination a {
+  color: var(--text);
+}
+
+.pagination > :last-child {
+  text-align: right;
+}
+
+.pagination > * {
+  flex: 1;
+}
+
+.pagination > :nth-child(2) {
+  text-align: center;
+}
+
+/* Page and post titles. */
+.title-block {
+  margin-bottom: 40px;
+}
+
+.title-block h1 {
+  font-size: 30px;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+.title-block .mono {
+  margin-top: 12px;
+}
+
+.post-foot {
+  margin-top: 64px;
+}
+
+.post-foot .mono a {
+  color: var(--text);
+}
+
+.post-foot .rows {
+  margin-top: 20px;
+}
+
+/* Post bodies. */
 .prose {
-  --tw-prose-body: var(--color-prose);
-  --tw-prose-headings: var(--color-fg);
-  --tw-prose-lead: var(--color-fg-2);
-  --tw-prose-links: var(--color-fg);
-  --tw-prose-bold: var(--color-fg);
-  --tw-prose-counters: var(--color-fg-3);
-  --tw-prose-bullets: color-mix(in oklab, var(--color-accent) 70%, transparent);
-  --tw-prose-hr: var(--color-line);
-  --tw-prose-quotes: var(--color-fg-2);
-  --tw-prose-quote-borders: var(--color-line);
-  --tw-prose-captions: var(--color-fg-3);
-  --tw-prose-kbd: var(--color-fg);
-  --tw-prose-code: var(--color-fg);
-  --tw-prose-pre-code: var(--color-prose);
-  --tw-prose-pre-bg: var(--color-raised);
-  --tw-prose-th-borders: var(--color-line-strong);
-  --tw-prose-td-borders: var(--color-line);
+  font-size: 18px;
+  line-height: 1.7;
+  overflow-wrap: break-word;
+}
 
-  font-size: 1.0625rem;
-  line-height: 1.75;
+.prose > * + * {
+  margin-top: 1.3em;
+}
 
-  :where(a) {
-    font-weight: inherit;
-    text-decoration-color: color-mix(in oklab, var(--color-accent) 55%, transparent);
-    text-decoration-thickness: 1.5px;
-    text-underline-offset: 0.2em;
-    transition:
-      color 150ms,
-      text-decoration-color 150ms;
-    &:hover {
-      color: var(--color-accent);
-      text-decoration-color: var(--color-accent);
-    }
-  }
-  :where(h2) {
-    font-family: var(--font-display);
-    font-size: 1.75em;
-    font-weight: 500;
-    line-height: 1.2;
-    letter-spacing: -0.015em;
-    margin-top: 2em;
-    margin-bottom: 0.6em;
-  }
-  :where(h3) {
-    font-size: 1.125em;
-    font-weight: 600;
-    letter-spacing: -0.01em;
-  }
-  :where(li) {
-    margin-block: 0.35em;
-  }
-  :where(img) {
-    border-radius: 1rem;
-  }
-  :where(hr) {
-    margin-block: 3em;
-  }
-  :where(:not(pre) > code) {
-    color: var(--color-accent);
-    background-color: var(--color-raised);
-    box-shadow: inset 0 0 0 1px var(--color-line);
-    border-radius: 0.375rem;
-    padding: 0.125rem 0.375rem;
-    font-weight: 400;
-    font-size: 0.85em;
-    &::before,
-    &::after {
-      content: none;
-    }
-  }
-  :where(pre) {
-    border-radius: 1rem;
-    box-shadow: inset 0 0 0 1px var(--color-line);
-    font-size: 0.85em;
+.prose h2,
+.prose h3,
+.prose h4 {
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+.prose h2 {
+  font-size: 1.3em;
+  margin-top: 2.2em;
+}
+
+.prose h3 {
+  font-size: 1.1em;
+  margin-top: 2em;
+}
+
+.prose h4 {
+  font-size: 1em;
+  margin-top: 1.8em;
+}
+
+.prose :is(h2, h3, h4) + * {
+  margin-top: 0.7em;
+}
+
+.prose :is(ul, ol) {
+  padding-left: 1.3em;
+}
+
+.prose li + li,
+.prose li > :is(ul, ol) {
+  margin-top: 0.45em;
+}
+
+.prose li::marker {
+  color: var(--muted);
+}
+
+.prose blockquote {
+  margin-inline: 0;
+  padding-left: 1.2em;
+  border-left: 1px solid var(--line);
+  color: var(--muted);
+}
+
+.prose blockquote > * + * {
+  margin-top: 1em;
+}
+
+.prose blockquote :is(h2, h3) {
+  font-size: 1em;
+  margin-top: 0;
+}
+
+.prose hr {
+  height: 0;
+  margin-block: 3em;
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+
+.prose img,
+.prose video,
+.prose iframe {
+  display: block;
+  max-width: 100%;
+  margin-block: 2em;
+}
+
+.prose figcaption {
+  font-size: 0.8em;
+  color: var(--muted);
+}
+
+.prose code,
+.prose kbd {
+  font-family: var(--mono);
+  font-size: 0.83em;
+  font-variant-ligatures: none;
+}
+
+/* Code blocks sit between hairlines. Shiki colours each token inline; here they all go monochrome. */
+.prose pre {
+  margin-block: 2em;
+  padding-block: 16px;
+  border-block: 1px solid var(--line);
+  background: none !important;
+  color: var(--text) !important;
+  font-size: 14px;
+  line-height: 1.65;
+  overflow-x: auto;
+  tab-size: 2;
+}
+
+.prose pre code {
+  font-size: inherit;
+}
+
+.prose pre span {
+  color: inherit !important;
+  font-style: normal !important;
+  font-weight: 400 !important;
+}
+
+.prose pre span[style*='6A737D' i] {
+  color: var(--muted) !important;
+}
+
+.prose table {
+  width: 100%;
+  margin-block: 2em;
+  border-collapse: collapse;
+  font-size: 0.86em;
+  line-height: 1.5;
+}
+
+.prose :is(th, td) {
+  padding: 10px 16px 10px 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.prose :is(th, td):last-child {
+  padding-right: 0;
+}
+
+.prose thead th {
+  font-family: var(--mono);
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--muted);
+  text-transform: lowercase;
+}
+
+/* The generated book tables: label and value rows under a hairline, with no visible header. */
+.prose .book-facts table {
+  margin-block: 0;
+  border-top: 1px solid var(--line);
+}
+
+.prose .book-facts thead {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.prose .book-facts td:first-child {
+  width: 40%;
+  color: var(--muted);
+}
+
+.prose .book-facts td:first-child strong {
+  font-weight: 400;
+}
+
+.prose sup {
+  line-height: 0;
+  font-family: var(--mono);
+  font-size: 0.7em;
+}
+
+.prose sup a {
+  text-decoration: none;
+}
+
+.prose :is(.footnotes, [data-footnotes]) {
+  margin-top: 3em;
+  padding-top: 1.5em;
+  border-top: 1px solid var(--line);
+  font-size: 0.86em;
+  color: var(--muted);
+}
+
+.prose summary,
+.about summary {
+  cursor: pointer;
+}
+
+/* The About page: sections under hairlines, each entry a name and its dates. */
+.about .lede {
+  margin-top: 16px;
+  font-size: 18px;
+  line-height: 1.7;
+  text-wrap: pretty;
+}
+
+.about .links {
+  margin-top: 16px;
+}
+
+.about .links a {
+  color: var(--text);
+}
+
+.about .links a + a {
+  margin-left: 1.4em;
+}
+
+.about section {
+  margin-top: 56px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+
+.about .entry {
+  margin-top: 28px;
+}
+
+.about .entry + .entry {
+  margin-top: 44px;
+}
+
+/*
+ * Jobs and schools hang off a vertical hairline. Each is marked by its logo, flattened to a
+ * single tone so it stays monochrome, or by a dot when there is no logo.
+ */
+.about .timeline .entry {
+  position: relative;
+  padding-left: 44px;
+}
+
+.about .timeline .entry::before {
+  content: '';
+  position: absolute;
+  left: 11px;
+  top: 4px;
+  bottom: -44px;
+  width: 1px;
+  background: var(--line);
+}
+
+.about .timeline .entry:last-child::before {
+  bottom: 0;
+}
+
+.about .mark {
+  position: absolute;
+  left: 0;
+  top: -3px;
+  display: grid;
+  place-items: center;
+  width: 23px;
+  height: 35px;
+  background: var(--bg);
+}
+
+.about .mark img {
+  max-width: 23px;
+  max-height: 23px;
+  filter: brightness(0) invert(1);
+  opacity: 0.86;
+}
+
+.about .mark:empty::after {
+  content: '';
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--muted);
+}
+
+.about .heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  column-gap: 16px;
+}
+
+.about h3 {
+  font-size: 18px;
+}
+
+.about h4 {
+  font-size: 16px;
+}
+
+.about .role {
+  margin-top: 20px;
+}
+
+.about .role > p,
+.about .role > ul,
+.about .entry > p,
+.about .entry > details {
+  margin-top: 8px;
+}
+
+.about ul {
+  padding-left: 1.3em;
+  list-style: '–  ';
+}
+
+.about li + li {
+  margin-top: 6px;
+}
+
+.about li::marker,
+.about .quiet {
+  color: var(--muted);
+}
+
+.about details p {
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .band {
+    height: 88px;
   }
 
-  /* Quotes are set as soft cards rather than ruled and italicized. */
-  :where(blockquote) {
-    border: none;
-    border-radius: 1rem;
-    background: var(--color-raised);
-    padding: 1.25rem 1.5rem;
-    font-style: normal;
-    font-weight: 400;
-    box-shadow: inset 0 0 0 1px var(--color-line);
-
-    :where(p:first-of-type)::before,
-    :where(p:last-of-type)::after {
-      content: none;
-    }
-    :where(h2) {
-      font-family: var(--font-sans);
-      font-size: 0.8125rem;
-      font-weight: 600;
-      letter-spacing: 0;
-      color: var(--color-accent);
-      margin: 0 0 0.5rem;
-    }
-    :where(p) {
-      margin-block: 0;
-    }
+  .band-post {
+    height: 180px;
+    --picture: 470.77px;
   }
 
-  /* Tables are set as rounded, grouped lists. */
-  :where(table) {
-    border-collapse: separate;
-    border-spacing: 0;
-    border-radius: 1rem;
-    box-shadow: inset 0 0 0 1px var(--color-line);
-    overflow: hidden;
-    font-size: 0.9375em;
-  }
-  :where(thead th) {
-    font-size: 0.8125rem;
-    font-weight: 600;
-    color: var(--color-fg-3);
-    background: var(--color-raised);
-    border-bottom: 1px solid var(--color-line);
-  }
-  :where(th, td) {
-    padding: 0.7rem 1rem !important;
-  }
-  :where(tbody tr) {
-    border-bottom: none;
-  }
-  :where(tbody tr + tr td) {
-    border-top: 1px solid var(--color-line);
+  main {
+    padding-top: 28px;
   }
 
-  /* The generated book tables: label and value rows, with no header. */
-  :where(.book-facts) {
-    :where(thead) {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      overflow: hidden;
-      clip-path: inset(50%);
-    }
-    :where(td:first-child) {
-      width: 40%;
-      color: var(--color-fg-3);
-    }
-    :where(td:first-child strong) {
-      font-weight: 500;
-      color: inherit;
-    }
+  .title-block h1 {
+    font-size: 26px;
+  }
+
+  .prose,
+  .about .lede {
+    font-size: 17px;
+  }
+
+  .rows a {
+    grid-template-columns: 8ch 1fr;
+    gap: 12px;
+  }
+
+  .about .timeline .entry {
+    padding-left: 36px;
   }
 }

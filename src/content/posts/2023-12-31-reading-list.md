@@ -9,6 +9,7 @@ tags:
   - "reading-list"
   - "books"
 description: "Picking books back up."
+dots_image: "2023-12-31-reading-list.dots.svg"
 art:
   place: indoors
   props:

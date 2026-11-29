@@ -10,6 +10,7 @@ tags:
   - "serverless"
   - "Cloudflare"
 description: "Getting rid of server bills."
+dots_image: "2019-10-01-porting-blog-to-workers-sites.dots.svg"
 art:
   place: beach
   props: [crab]

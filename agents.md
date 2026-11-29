@@ -6,8 +6,9 @@ Personal blog for Sam Rhea, built with Astro as a fully static site and served b
 
 - **Framework**: Astro 7 (static output, no adapter, no server code)
 - **Markdown**: Sätteri (Astro's default processor) with small plugins in `src/markdown/`
-- **Styling**: Tailwind CSS 4 (CSS-first config in `src/styles/global.css`) with the typography plugin
-- **Fonts**: Inter for text and UI, Newsreader for display headings, both self-hosted through Astro's fonts API (`fonts` in `astro.config.mjs`)
+- **Styling**: plain CSS in `src/styles/global.css`. No CSS framework.
+- **Fonts**: Inter (400 and 500) for everything, JetBrains Mono for dates, nav and other metadata, both self-hosted through Astro's fonts API (`fonts` in `astro.config.mjs`)
+- **Scripts**: one page script, `src/dots/band.js` (the dot band). `sharp` is the only build-time image dependency, used by `scripts/dots.mjs`.
 - **Hosting**: Cloudflare Worker `blog` with static assets only (`wrangler.jsonc`), deployed by Workers Builds
 
 ## Project Structure
@@ -17,6 +18,7 @@ astro.config.mjs        # Site URL, Markdown plugins, fonts, sitemap
 wrangler.jsonc          # Static assets config (404 page handling)
 scripts/check-links.mjs # Fails the build on broken internal links
 scripts/image-sizes.mjs # Measures new Cloudflare Images photos into src/data/image-sizes.json
+scripts/dots.mjs        # Dot bands: each post's dot map, a static SVG of every band, and `npm run dots`
 public/
 ├── _redirects          # Old URLs (/category/, /tag/, /pages/, /post/) → current pages
 ├── _headers            # Long-lived caching for fingerprinted /_astro/ files
@@ -32,12 +34,13 @@ src/
 │   ├── image-sizes.json # Display size of each post image, kept current by the build
 │   └── patents.json
 ├── art/                # N64-style post icons, rendered at build time (see Post Icons)
+├── dots/band.js        # The dot band: the page script, and the maths scripts/dots.mjs draws with
 ├── lib/content.ts      # getEntries(), homepage FILTERS, formatDate()
 ├── markdown/
 │   ├── book-details.ts # Generates the reading-post intro and tables from `book` frontmatter
 │   ├── dashes.ts       # `--` → em dash, `. . .` → ellipsis (the blog's historical punctuation)
 │   └── images.ts       # Post images: lazy loading, width/height, srcset of smaller sizes
-├── components/         # Nav, FilterBar, PostCard, EmojiTile, Pagination, TimelineItem
+├── components/         # Nav, Band, Topics, PostRows, Pagination
 ├── layouts/Layout.astro
 └── pages/
     ├── [...path].astro       # Every listing page (see below)
@@ -74,6 +77,8 @@ Categories and tags are lowercased by the schema, so `Portugal` and `portugal` a
   draft: boolean,        // drafts are not built
   book?: Book,           // reading posts only, see below
   art?: Art,             // the post's icon, see Post Icons
+  dots_image?: string,   // the photo or drawing shown in the post's dot band, see The Dot Band
+  dots_focus?: string,   // crop centre for dots_image, "x y"
 }
 ```
 
@@ -196,27 +201,63 @@ A prop can be an object instead of a name: `{ model: car, variant: "#2f6fd8" }`.
 - Pick the one object that best stands for the whole post. It has to read at 48px on a phone, so prefer a clear single object over a scene.
 - New models go in the matching group file in `src/art/models/` (vehicles, creatures, objects, landmarks, symbols, things). Keep them chunky and few-parted; anything thinner than a few percent of the object disappears at 64px.
 - Posts on the Cloudflare blog share one icon, `CLOUDFLARE_ART` in `src/art/index.ts`.
-- A post without `art` falls back to its emoji tile.
+- The current theme doesn't show the icons anywhere. They are still rendered to `/art/<slug>.png`, and `art` stays in each post's frontmatter.
 
 ## Images
 
 Post images are hosted on Cloudflare Images (`imagedelivery.net/BO71HffCLgVKrpfgjL7r7Q/<id>/public`). Write them as normal Markdown images with the `public` variant. The build adds `width`/`height` from `src/data/image-sizes.json` and a `srcset` of smaller flexible-variant sizes (`w=640`, `w=1280`). Flexible variants are enabled on the account. Commit `image-sizes.json` when a build adds new entries.
 
+## The Dot Band
+
+The only decoration on the site is a band of pigment-coloured dots at the top of every page: a strict grid whose dot sizes follow a slow field, so dune shapes drift through it. `src/dots/band.js` draws it on a canvas and is the site's only page script.
+
+- Listing pages, About and 404 share one band: a planet, always the same (120px tall, 88px on phones, 6px pitch).
+- Each post has its own taller band (260px, 180px on phones, 5px pitch). Without a picture it's a planet whose position, size and dunes come from the post's slug.
+- A post can show a photo in dots instead:
+
+```yaml
+dots_image: "https://imagedelivery.net/BO71HffCLgVKrpfgjL7r7Q/<id>/public"  # or a path from the post or the repo root
+dots_focus: "78% 40%"   # optional crop centre, "x y", as percentages or 0-1 fractions
+```
+
+`scripts/dots.mjs` (run by `dev`, `build` and `preview`) crops the photo to the band's shape around the focus, makes it greyscale, boosts contrast and saves a 136×52 PNG next to the post (`<post>.dots.png`, one pixel per dot). Commit that file. The photo itself is never shipped, and a local photo doesn't need to be committed once its dot map is. The map is only remade when the photo, the focus or the recipe changes. On phones the band shows part of the picture, centred on the focus's x.
+
+### Drawings
+
+A post without a good photo can have a small drawing instead: an SVG next to the post, named `<post>.dots.svg`, with `viewBox="0 0 136 52"`. `2023-08-26-benfica.dots.svg` (the back of a jersey) is the example.
+
+```yaml
+dots_image: "2023-08-26-benfica.dots.svg"
+```
+
+- One unit is one dot. Greys are dot sizes: white is the largest dot, mid grey a small one, black none.
+- Wherever nothing is drawn the dunes show through. A black outline a few units wide clears them from around the shape.
+- Draw one object that stands for the post, flat and bold. Phones show about 94 units of the width at 70% of the size, so keep strokes and lettering at least 2 units thick and the object under about 90 units wide.
+- It can sit anywhere across the band. Phones centre on the middle of what's drawn, or on `dots_focus` if it's set.
+- Don't draw club crests or company logos.
+
+The build turns the drawing into the same kind of dot map (`<post>.dots.png`). Commit both files.
+
+The same script writes a static SVG of every band's first frame to `public/dots/` (not committed). Pages show it until the canvas takes over, and for good without JavaScript. Band sizes live in three places that must agree: `.band` in `global.css` (with `--picture`, the width a post's picture is drawn at each height), `HOME`/`POST` in `scripts/dots.mjs`, and `data-pitch` in `Band.astro`.
+
+Preview a photo or a drawing before using it: `npm run dots -- photo.jpg --focus "50% 30%"` writes `dots-preview.png`. After changing a post's `dots_image` while the dev server is running, run `npm run dots`.
+
 ## Styling
 
-- Colors are semantic `@theme` tokens in `src/styles/global.css` (`canvas`, `raised`, `elevated`, `line`, `fg`, `fg-2`, `fg-3`, `accent`, plus topic tints). Use them instead of raw colors; light mode only swaps their values.
-- The site follows the system color scheme: dark is gold on ink, light is cobalt on warm white.
-- Every post title starts with emoji. `splitTitle()` in `src/lib/content.ts` separates them. `EmojiTile` shows the post's rendered icon (see Post Icons), or the emoji tinted by topic (`tintFor()`) when there's no art. The tile shares a view transition name between the list and the post page, so it morphs between them.
-- Shared classes in `global.css`: `.eyebrow` (small labels), `.link`, `.glass` (the nav material), `.tile`, `.scroll-edge` (softens content as it scrolls under the nav).
-- Listing pages have no titles: the topic picker is the header, and it sits in the same place on every page.
-- Post bodies use Tailwind Typography (`prose`), mapped onto the tokens once on `.prose` in `global.css`. Code blocks use Shiki's `vitesse-light`/`vitesse-dark` themes, picked by color scheme.
-- Monospace text uses the system UI monospace font and appears only in code.
+- Dark only. The tokens are at the top of `src/styles/global.css`: `--bg` #11100F, `--text` #ECE6DA, `--muted` #8F8A80, `--line` (hairlines). Everything outside the dot band is monochrome. The pigment colours live only in `PALETTE` in `src/dots/band.js`.
+- No gradients, shadows, cards, rounded boxes, icons or extra colours. Links are the text colour with an underline.
+- One centred column, 680px at most. The header has the site's name on the left and a lowercase mono nav on the right.
+- `.mono` is the metadata style: JetBrains Mono, 13px, muted, lowercase. Dates, nav, topic links and pagination use it.
+- Every post title starts with emoji. `splitTitle()` in `src/lib/content.ts` separates them; pages show the title without them, while `<title>`, link previews and RSS keep the full title.
+- Listings are `.rows`: a hairline, a mono `YYYY-MM` date and the title per post. The topic links (`Topics.astro`) sit above them in the same place on every listing page.
+- Post bodies are styled by `.prose` in `global.css`: 18px (17px on phones) at 1.7 line height. Code blocks sit between hairlines and are monochrome, with comments muted; tables and blockquotes use hairlines and muted text.
 
 ## Commands
 
 ```bash
-npm run dev      # Start dev server
-npm run build    # measure new images, astro check, build to dist/, check internal links
+npm run dev      # draw the dot bands, then start the dev server
+npm run build    # measure new images, draw the dot bands, astro check, build to dist/, check internal links
+npm run dots     # redraw the dot bands; with a photo path or URL, preview it as dots in dots-preview.png
 npm run preview  # Build, then serve dist/ with wrangler (same redirects, headers and 404 handling as production)
 ```
 

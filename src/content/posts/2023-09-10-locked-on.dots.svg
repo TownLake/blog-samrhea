@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A missile. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(55 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-48 25h9v2h-9z" stroke-width="4"/>
+      <path d="M-60 25h6v2h-6z" stroke-width="4"/>
+      <path d="M-30 22L-39 13H-31L-24 22Z" stroke-width="4"/>
+      <path d="M-30 30L-39 39H-31L-24 30Z" stroke-width="4"/>
+      <path d="M-6 22L-11 16H-3L2 22Z" stroke-width="4"/>
+      <path d="M-6 30L-11 36H-3L2 30Z" stroke-width="4"/>
+      <path d="M-30 22H18Q30 23 36 26Q30 29 18 30H-30Z" stroke-width="4"/>
+      <path d="M18 22Q30 23 36 26Q30 29 18 30Z" stroke-width="4"/>
+    </g>
+    <path d="M-48 25h9v2h-9z" fill="#b8b8b8"/>
+    <path d="M-60 25h6v2h-6z" fill="#808080"/>
+    <path d="M-30 22L-39 13H-31L-24 22Z" fill="#ffffff"/>
+    <path d="M-30 30L-39 39H-31L-24 30Z" fill="#ffffff"/>
+    <path d="M-6 22L-11 16H-3L2 22Z" fill="#ffffff"/>
+    <path d="M-6 30L-11 36H-3L2 30Z" fill="#ffffff"/>
+    <path d="M-30 22H18Q30 23 36 26Q30 29 18 30H-30Z" fill="#b8b8b8"/>
+    <path d="M18 22Q30 23 36 26Q30 29 18 30Z" fill="#ffffff"/>
+  </g>
+</svg>

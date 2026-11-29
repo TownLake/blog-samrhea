@@ -10,6 +10,7 @@ tags:
   - "walkthrough"
   - "config"
 description: "Deploy to Cloudflare without a UI or CLI."
+dots_image: "2020-06-21-cloudflare-api-github-actions-config.dots.svg"
 art:
   place: grid
   props: [gear]

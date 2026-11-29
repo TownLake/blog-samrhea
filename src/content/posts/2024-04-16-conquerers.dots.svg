@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A ship under sail. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(58 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-46 49q5 -4 10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0" stroke-width="6" fill="none"/>
+      <path d="M-1 3h2v31h-2z" stroke-width="4"/>
+      <path d="M1 3H9L1 8Z" stroke-width="4"/>
+      <path d="M-13 9Q0 12 13 9V29Q0 32 -13 29Z" stroke-width="4"/>
+      <path d="M17 8L37 31H17Z" stroke-width="4"/>
+      <path d="M-17 10V31H-35Z" stroke-width="4"/>
+      <path d="M-36 28H-24V34H36L28 45H-26L-36 35Z" stroke-width="4"/>
+      <path d="M-24 37h50v2h-50z" stroke-width="4"/>
+    </g>
+    <path d="M-46 49q5 -4 10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0" fill="none" stroke="#b8b8b8" stroke-width="2"/>
+    <path d="M-1 3h2v31h-2z" fill="#ffffff"/>
+    <path d="M1 3H9L1 8Z" fill="#ffffff"/>
+    <path d="M-13 9Q0 12 13 9V29Q0 32 -13 29Z" fill="#ffffff"/>
+    <path d="M-1 13h2v13h-2z" fill="#000"/>
+    <path d="M-6 17h12v2h-12z" fill="#000"/>
+    <path d="M17 8L37 31H17Z" fill="#b8b8b8"/>
+    <path d="M-17 10V31H-35Z" fill="#b8b8b8"/>
+    <path d="M-36 28H-24V34H36L28 45H-26L-36 35Z" fill="#b8b8b8"/>
+    <path d="M-24 37h50v2h-50z" fill="#ffffff"/>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- Two clocks on different times. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(41 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-19 26a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z" stroke-width="7.5" fill="none" transform="translate(-16 0) scale(1)"/>
+      <path d="M-1 10h2v4h-2z" stroke-width="4" transform="translate(-16 0) scale(1)"/>
+      <path d="M-1 38h2v4h-2z" stroke-width="4" transform="translate(-16 0) scale(1)"/>
+      <path d="M-16 25h4v2h-4z" stroke-width="4" transform="translate(-16 0) scale(1)"/>
+      <path d="M12 25h4v2h-4z" stroke-width="4" transform="translate(-16 0) scale(1)"/>
+      <path d="M0 26V14M0 26L9 31" stroke-width="6.5" fill="none" transform="translate(-16 0) scale(1)"/>
+      <path d="M-2 26a2 2 0 1 0 4 0a2 2 0 1 0 -4 0z" stroke-width="4" transform="translate(-16 0) scale(1)"/>
+      <path d="M-19 26a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z" stroke-width="8.5" fill="none" transform="translate(26 16) scale(0.55)"/>
+      <path d="M0 26V12M0 26L-10 20" stroke-width="8" fill="none" transform="translate(26 16) scale(0.55)"/>
+      <path d="M-3 26a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z" stroke-width="4" transform="translate(26 16) scale(0.55)"/>
+    </g>
+    <path d="M-19 26a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z" fill="none" stroke="#ffffff" stroke-width="3.5" transform="translate(-16 0) scale(1)"/>
+    <path d="M-1 10h2v4h-2z" fill="#ffffff" transform="translate(-16 0) scale(1)"/>
+    <path d="M-1 38h2v4h-2z" fill="#ffffff" transform="translate(-16 0) scale(1)"/>
+    <path d="M-16 25h4v2h-4z" fill="#ffffff" transform="translate(-16 0) scale(1)"/>
+    <path d="M12 25h4v2h-4z" fill="#ffffff" transform="translate(-16 0) scale(1)"/>
+    <path d="M0 26V14M0 26L9 31" fill="none" stroke="#ffffff" stroke-width="2.5" transform="translate(-16 0) scale(1)"/>
+    <path d="M-2 26a2 2 0 1 0 4 0a2 2 0 1 0 -4 0z" fill="#ffffff" transform="translate(-16 0) scale(1)"/>
+    <path d="M-19 26a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z" fill="none" stroke="#b8b8b8" stroke-width="4.5" transform="translate(26 16) scale(0.55)"/>
+    <path d="M0 26V12M0 26L-10 20" fill="none" stroke="#b8b8b8" stroke-width="4" transform="translate(26 16) scale(0.55)"/>
+    <path d="M-3 26a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z" fill="#b8b8b8" transform="translate(26 16) scale(0.55)"/>
+  </g>
+</svg>

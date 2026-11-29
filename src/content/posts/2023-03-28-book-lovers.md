@@ -25,6 +25,7 @@ book:
     - "Lisbon"
     - "Sintra"
 
+dots_image: "2023-03-28-book-lovers.dots.svg"
 art:
   place: city
   time: golden

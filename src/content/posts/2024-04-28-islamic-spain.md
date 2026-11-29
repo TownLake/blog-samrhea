@@ -23,6 +23,7 @@ book:
     - "Lisbon"
     - "Sintra"
 
+dots_image: "2024-04-28-islamic-spain.dots.svg"
 art:
   place: desert
   props: [mosque]

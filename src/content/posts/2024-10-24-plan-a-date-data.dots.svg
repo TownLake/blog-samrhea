@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A bar chart with a heart. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(64 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-22 34h8v12h-8z" stroke-width="4"/>
+      <path d="M-10 26h8v20h-8z" stroke-width="4"/>
+      <path d="M2 30h8v16h-8z" stroke-width="4"/>
+      <path d="M14 16h8v30h-8z" stroke-width="4"/>
+      <path d="M-26 46h52v2h-52z" stroke-width="4"/>
+      <path d="M-14 9.3q-3.3000000000000003 -5.5 -7.700000000000001 -2.2q-3.3000000000000003 3.3000000000000003 1.1 8.8l6.6000000000000005 6.6000000000000005l6.6000000000000005 -6.6000000000000005q4.4 -5.5 1.1 -8.8q-4.4 -3.3000000000000003 -7.700000000000001 2.2z" stroke-width="4"/>
+    </g>
+    <path d="M-22 34h8v12h-8z" fill="#b8b8b8"/>
+    <path d="M-10 26h8v20h-8z" fill="#ffffff"/>
+    <path d="M2 30h8v16h-8z" fill="#b8b8b8"/>
+    <path d="M14 16h8v30h-8z" fill="#ffffff"/>
+    <path d="M-26 46h52v2h-52z" fill="#ffffff"/>
+    <path d="M-14 9.3q-3.3000000000000003 -5.5 -7.700000000000001 -2.2q-3.3000000000000003 3.3000000000000003 1.1 8.8l6.6000000000000005 6.6000000000000005l6.6000000000000005 -6.6000000000000005q4.4 -5.5 1.1 -8.8q-4.4 -3.3000000000000003 -7.700000000000001 2.2z" fill="#ffffff"/>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A motorcycle and sidecar. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(59 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-38 38a8 8 0 1 0 16 0a8 8 0 1 0 -16 0z" stroke-width="7" fill="none"/>
+      <path d="M20 38a8 8 0 1 0 16 0a8 8 0 1 0 -16 0z" stroke-width="7" fill="none"/>
+      <path d="M-30 38L-18 24H8L28 38" stroke-width="6.5" fill="none"/>
+      <path d="M-28 20h12v3.5h-12z" stroke-width="4"/>
+      <path d="M-14 19H4L8 25H-14Z" stroke-width="4"/>
+      <path d="M10 26L16 13H22" stroke-width="6.5" fill="none"/>
+      <path d="M17.5 20a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0z" stroke-width="4"/>
+      <path d="M-14 43Q-16 30 -4 29H14Q24 32 22 43Z" stroke-width="4"/>
+      <path d="M2 29L6 22H10V29Z" stroke-width="4"/>
+      <path d="M-0.5 45a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0 -9 0z" stroke-width="4"/>
+    </g>
+    <path d="M-38 38a8 8 0 1 0 16 0a8 8 0 1 0 -16 0z" fill="none" stroke="#ffffff" stroke-width="3"/>
+    <path d="M20 38a8 8 0 1 0 16 0a8 8 0 1 0 -16 0z" fill="none" stroke="#ffffff" stroke-width="3"/>
+    <path d="M-30 38L-18 24H8L28 38" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+    <path d="M-28 20h12v3.5h-12z" fill="#ffffff"/>
+    <path d="M-14 19H4L8 25H-14Z" fill="#ffffff"/>
+    <path d="M10 26L16 13H22" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+    <path d="M17.5 20a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0z" fill="#b8b8b8"/>
+    <path d="M-14 43Q-16 30 -4 29H14Q24 32 22 43Z" fill="#b8b8b8"/>
+    <path d="M2 29L6 22H10V29Z" fill="#ffffff"/>
+    <path d="M-0.5 45a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0 -9 0z" fill="#ffffff"/>
+    <path d="M2.5 45a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0z" fill="#000"/>
+  </g>
+</svg>

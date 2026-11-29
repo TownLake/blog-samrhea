@@ -22,6 +22,7 @@ book:
   places:
     - "Lisbon"
 
+dots_image: "2024-08-27-old-mans-war.dots.svg"
 art:
   place: hills
   time: night

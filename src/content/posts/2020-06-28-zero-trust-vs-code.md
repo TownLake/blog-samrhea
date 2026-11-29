@@ -10,6 +10,7 @@ tags:
   - "walkthrough"
   - "Zero Trust"
 description: "An IDE in the browser, secured by Cloudflare Access."
+dots_image: "2020-06-28-zero-trust-vs-code.dots.svg"
 art:
   place: clouds
   time: dusk

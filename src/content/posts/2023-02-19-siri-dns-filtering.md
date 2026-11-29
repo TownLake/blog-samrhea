@@ -9,6 +9,7 @@ tags:
   - "Zero Trust"
   - "Cloudflare"
 description: "Rapidly deploy a positive security DNS filtering model in an emergency"
+dots_image: "2023-02-19-siri-dns-filtering.dots.svg"
 art:
   place: grid
   props: [shield]

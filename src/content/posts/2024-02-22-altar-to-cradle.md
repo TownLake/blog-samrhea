@@ -11,6 +11,7 @@ tags:
   - "hits"
 description: "Who makes the cut?"
 
+dots_image: "2024-02-22-altar-to-cradle.dots.svg"
 art:
   place: hills
   props: [chapel]

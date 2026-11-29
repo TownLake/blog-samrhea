@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A checklist on a clipboard. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(41 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-14 6h28q3 0 3 3v36q0 3 -3 3h-28q-3 0 -3 -3v-36q0 -3 3 -3z" stroke-width="6.5" fill="none"/>
+      <path d="M-7 3h14v6h-14z" stroke-width="4"/>
+      <path d="M-12 15h4v4h-4z" stroke-width="4"/>
+      <path d="M-5 16h15v2h-15z" stroke-width="4"/>
+      <path d="M-12 23h4v4h-4z" stroke-width="4"/>
+      <path d="M-5 24h15v2h-15z" stroke-width="4"/>
+      <path d="M-12 31h4v4h-4z" stroke-width="4"/>
+      <path d="M-5 32h15v2h-15z" stroke-width="4"/>
+      <path d="M-12 39h4v4h-4z" stroke-width="4"/>
+      <path d="M-5 40h15v2h-15z" stroke-width="4"/>
+    </g>
+    <path d="M-14 6h28q3 0 3 3v36q0 3 -3 3h-28q-3 0 -3 -3v-36q0 -3 3 -3z" fill="none" stroke="#b8b8b8" stroke-width="2.5"/>
+    <path d="M-7 3h14v6h-14z" fill="#ffffff"/>
+    <path d="M-12 15h4v4h-4z" fill="#ffffff"/>
+    <path d="M-5 16h15v2h-15z" fill="#b8b8b8"/>
+    <path d="M-12 23h4v4h-4z" fill="#ffffff"/>
+    <path d="M-5 24h15v2h-15z" fill="#b8b8b8"/>
+    <path d="M-12 31h4v4h-4z" fill="#ffffff"/>
+    <path d="M-5 32h15v2h-15z" fill="#b8b8b8"/>
+    <path d="M-12 39h4v4h-4z" fill="#ffffff"/>
+    <path d="M-5 40h15v2h-15z" fill="#b8b8b8"/>
+  </g>
+</svg>

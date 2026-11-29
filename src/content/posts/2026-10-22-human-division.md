@@ -24,6 +24,7 @@ book:
     - "Lisbon"
     - "Flights between San Francisco and Lisbon"
 
+dots_image: "2026-10-22-human-division.dots.svg"
 art:
   place: space
   props: [globe]

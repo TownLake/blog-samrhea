@@ -11,6 +11,7 @@ tags:
   - "serverless"
   - "config"
 description: "Automating this blog's deployment."
+dots_image: "2019-12-14-workers-github-deploy.dots.svg"
 art:
   place: city
   time: golden

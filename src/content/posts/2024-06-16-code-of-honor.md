@@ -24,6 +24,7 @@ book:
     - "Sintra"
     - "TAP flights to and from London"
 
+dots_image: "2024-06-16-code-of-honor.dots.svg"
 art:
   place: sea
   props: [floppy]

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A fox. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(90 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M8 45Q30 48 30 31Q30 22 21 19Q26 30 10 38Z" stroke-width="4"/>
+      <path d="M21 19Q30 22 30 31L23 27Z" stroke-width="4"/>
+      <path d="M-12 47Q-17 30 -7 24L-11 9L-3 16H3L11 9L7 24Q15 30 11 47Z" stroke-width="4"/>
+    </g>
+    <path d="M8 45Q30 48 30 31Q30 22 21 19Q26 30 10 38Z" fill="#b8b8b8"/>
+    <path d="M21 19Q30 22 30 31L23 27Z" fill="#ffffff"/>
+    <path d="M-12 47Q-17 30 -7 24L-11 9L-3 16H3L11 9L7 24Q15 30 11 47Z" fill="#ffffff"/>
+    <path d="M-5.4 21a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0 -2.8 0z" fill="#000"/>
+    <path d="M2.6 21a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0 -2.8 0z" fill="#000"/>
+    <path d="M-2 26H2L0 29Z" fill="#000"/>
+  </g>
+</svg>

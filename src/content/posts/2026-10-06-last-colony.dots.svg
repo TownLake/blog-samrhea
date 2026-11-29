@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A barn and a silo. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(101 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M18 17h11v30h-11z" stroke-width="4"/>
+      <path d="M18 17Q23.5 8 29 17Z" stroke-width="4"/>
+      <path d="M-22 47V24L-13 13H7L16 24V47Z" stroke-width="4"/>
+      <path d="M-25 25L-14 12H8L19 25" stroke-width="7" fill="none"/>
+      <path d="M-11 32h16v15h-16z" stroke-width="4"/>
+    </g>
+    <path d="M18 17h11v30h-11z" fill="#b8b8b8"/>
+    <path d="M18 17Q23.5 8 29 17Z" fill="#ffffff"/>
+    <path d="M-22 47V24L-13 13H7L16 24V47Z" fill="#b8b8b8"/>
+    <path d="M-25 25L-14 12H8L19 25" fill="none" stroke="#ffffff" stroke-width="3"/>
+    <path d="M-6 18h6v6h-6z" fill="#000"/>
+    <path d="M-11 32h16v15h-16z" fill="#ffffff"/>
+    <path d="M-11 32L5 47M5 32L-11 47" fill="none" stroke="#000" stroke-width="1.6"/>
+  </g>
+</svg>

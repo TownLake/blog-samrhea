@@ -24,6 +24,7 @@ book:
     - "Stockholm"
     - "Flights between Lisbon and Stockholm"
 
+dots_image: "2026-10-06-last-colony.dots.svg"
 art:
   place: hills
   props: [barn]

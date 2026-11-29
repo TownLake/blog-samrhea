@@ -26,6 +26,7 @@ book:
     - "London"
     - "Manchester"
 
+dots_image: "2025-10-15-damascus-station.dots.svg"
 art:
   place: desert
   props: [pin]

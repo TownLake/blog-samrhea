@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A beetle. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(29 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-11 22L-23 16M-12 30H-25M-11 38L-23 46M11 22L23 16M12 30H25M11 38L23 46" stroke-width="6" fill="none"/>
+      <path d="M-3 8L-8 2M3 8L8 2" stroke-width="6" fill="none"/>
+      <path d="M-12.5 31a12.5 16 0 1 0 25 0a12.5 16 0 1 0 -25 0z" stroke-width="4"/>
+      <path d="M-6.5 13a6.5 6.5 0 1 0 13 0a6.5 6.5 0 1 0 -13 0z" stroke-width="4"/>
+    </g>
+    <path d="M-11 22L-23 16M-12 30H-25M-11 38L-23 46M11 22L23 16M12 30H25M11 38L23 46" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <path d="M-3 8L-8 2M3 8L8 2" fill="none" stroke="#b8b8b8" stroke-width="2"/>
+    <path d="M-12.5 31a12.5 16 0 1 0 25 0a12.5 16 0 1 0 -25 0z" fill="#b8b8b8"/>
+    <path d="M-6.5 13a6.5 6.5 0 1 0 13 0a6.5 6.5 0 1 0 -13 0z" fill="#ffffff"/>
+    <path d="M0 19V47" fill="none" stroke="#000" stroke-width="1.5"/>
+  </g>
+</svg>

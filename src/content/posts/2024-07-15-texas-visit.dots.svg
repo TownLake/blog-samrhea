@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A cowboy hat. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(78 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-39 27Q-30 46 0 44Q30 46 39 27Q26 39 0 38Q-26 39 -39 27Z" stroke-width="4"/>
+      <path d="M-16 37Q-19 11 -8 11Q0 18 8 11Q19 11 16 37Q0 40 -16 37Z" stroke-width="4"/>
+    </g>
+    <path d="M-39 27Q-30 46 0 44Q30 46 39 27Q26 39 0 38Q-26 39 -39 27Z" fill="#ffffff"/>
+    <path d="M-16 37Q-19 11 -8 11Q0 18 8 11Q19 11 16 37Q0 40 -16 37Z" fill="#ffffff"/>
+    <path d="M-16.5 30Q0 34 16.5 30" fill="none" stroke="#000" stroke-width="2.5"/>
+    <path d="M-17 36.5Q0 40 17 36.5" fill="none" stroke="#000" stroke-width="1.4"/>
+  </g>
+</svg>

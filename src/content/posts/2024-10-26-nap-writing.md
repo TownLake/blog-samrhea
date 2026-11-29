@@ -8,6 +8,7 @@ category: "parenting"
 tags:
   - "parenting"
 description: "Or how I learned to love a 90-minute alarm"
+dots_image: "2024-10-26-nap-writing.dots.svg"
 art:
   place: grid
   props: [hammer]

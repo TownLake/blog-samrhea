@@ -9,6 +9,7 @@ tags:
   - "portugal"
 description: "Hail Mary."
 
+dots_image: "2024-08-01-pt-daycares.dots.svg"
 art:
   place: clouds
   props: [pacifier]

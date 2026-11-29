@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A warship. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(87 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-46 49q5 -4 10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0" stroke-width="6" fill="none"/>
+      <path d="M-1 5h2v10h-2z" stroke-width="4"/>
+      <path d="M-5 8h10v2h-10z" stroke-width="4"/>
+      <path d="M-4 14h9v11h-9z" stroke-width="4"/>
+      <path d="M-11 24h22v10h-22z" stroke-width="4"/>
+      <path d="M15 29h8v5h-8z" stroke-width="4"/>
+      <path d="M23 30h11v2h-11z" stroke-width="4"/>
+      <path d="M-25 29h8v5h-8z" stroke-width="4"/>
+      <path d="M-40 34H42L34 44H-36Z" stroke-width="4"/>
+    </g>
+    <path d="M-46 49q5 -4 10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0" fill="none" stroke="#b8b8b8" stroke-width="2"/>
+    <path d="M-1 5h2v10h-2z" fill="#b8b8b8"/>
+    <path d="M-5 8h10v2h-10z" fill="#b8b8b8"/>
+    <path d="M-4 14h9v11h-9z" fill="#ffffff"/>
+    <path d="M-11 24h22v10h-22z" fill="#ffffff"/>
+    <path d="M-8 27h16v2h-16z" fill="#000"/>
+    <path d="M15 29h8v5h-8z" fill="#ffffff"/>
+    <path d="M23 30h11v2h-11z" fill="#ffffff"/>
+    <path d="M-25 29h8v5h-8z" fill="#b8b8b8"/>
+    <path d="M-40 34H42L34 44H-36Z" fill="#b8b8b8"/>
+  </g>
+</svg>

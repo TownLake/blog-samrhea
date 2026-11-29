@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A stealth jet from above. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(49 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M0 5L37 41L22 36L12 45L0 38L-12 45L-22 36L-37 41Z" stroke-width="4"/>
+      <path d="M0 13L5.5 25H-5.5Z" stroke-width="4"/>
+    </g>
+    <path d="M0 5L37 41L22 36L12 45L0 38L-12 45L-22 36L-37 41Z" fill="#b8b8b8"/>
+    <path d="M0 13L5.5 25H-5.5Z" fill="#ffffff"/>
+  </g>
+</svg>

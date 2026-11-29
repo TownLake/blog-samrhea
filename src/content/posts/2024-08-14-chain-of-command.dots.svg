@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A capsule and two pills. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(69 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-16 12H0V30H-16Q-25 30 -25 21Q-25 12 -16 12Z" stroke-width="4"/>
+      <path d="M0 12H16Q25 12 25 21Q25 30 16 30H0Z" stroke-width="4"/>
+      <path d="M-15.5 42a5.5 5.5 0 1 0 11 0a5.5 5.5 0 1 0 -11 0z" stroke-width="4"/>
+      <path d="M6.5 42a5.5 5.5 0 1 0 11 0a5.5 5.5 0 1 0 -11 0z" stroke-width="4"/>
+    </g>
+    <path d="M-16 12H0V30H-16Q-25 30 -25 21Q-25 12 -16 12Z" fill="#ffffff"/>
+    <path d="M0 12H16Q25 12 25 21Q25 30 16 30H0Z" fill="#b8b8b8"/>
+    <path d="M-15.5 42a5.5 5.5 0 1 0 11 0a5.5 5.5 0 1 0 -11 0z" fill="#b8b8b8"/>
+    <path d="M-15 42H-5" fill="none" stroke="#000" stroke-width="1.4"/>
+    <path d="M6.5 42a5.5 5.5 0 1 0 11 0a5.5 5.5 0 1 0 -11 0z" fill="#ffffff"/>
+    <path d="M7 42H17" fill="none" stroke="#000" stroke-width="1.4"/>
+  </g>
+</svg>

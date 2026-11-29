@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A nearly flat battery. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(95 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-21 15h40q3 0 3 3v16q0 3 -3 3h-40q-3 0 -3 -3v-16q0 -3 3 -3z" stroke-width="7" fill="none"/>
+      <path d="M23 21h5v10h-5z" stroke-width="4"/>
+      <path d="M-19 20h8v12h-8z" stroke-width="4"/>
+    </g>
+    <path d="M-21 15h40q3 0 3 3v16q0 3 -3 3h-40q-3 0 -3 -3v-16q0 -3 3 -3z" fill="none" stroke="#ffffff" stroke-width="3"/>
+    <path d="M23 21h5v10h-5z" fill="#ffffff"/>
+    <path d="M-19 20h8v12h-8z" fill="#b8b8b8"/>
+  </g>
+</svg>

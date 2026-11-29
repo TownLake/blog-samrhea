@@ -11,6 +11,7 @@ tags:
   - "Cloudflare"
   - "AI"
 description: "Building a Lisbon recommendation webpage without doing any real work."
+dots_image: "2022-12-17-five-minute-ai-site.dots.svg"
 art:
   place: lisbon
   props: [typewriter]

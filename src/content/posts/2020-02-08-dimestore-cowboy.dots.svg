@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A horse. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(107 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-7 20Q-15 28 -15 45" stroke-width="7.5" fill="none"/>
+      <path d="M-12 48Q-12 30 -4 22Q-2 12 4 7L5 1L10 9Q18 18 24 30Q26 36 20 38Q16 38 14 34Q8 32 4 34Q6 42 8 48Z" stroke-width="4"/>
+    </g>
+    <path d="M-7 20Q-15 28 -15 45" fill="none" stroke="#b8b8b8" stroke-width="3.5"/>
+    <path d="M-12 48Q-12 30 -4 22Q-2 12 4 7L5 1L10 9Q18 18 24 30Q26 36 20 38Q16 38 14 34Q8 32 4 34Q6 42 8 48Z" fill="#ffffff"/>
+    <path d="M8.3 20a1.7 1.7 0 1 0 3.4 0a1.7 1.7 0 1 0 -3.4 0z" fill="#000"/>
+    <path d="M19.8 34a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0z" fill="#000"/>
+  </g>
+</svg>

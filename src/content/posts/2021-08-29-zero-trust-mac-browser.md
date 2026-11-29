@@ -9,6 +9,7 @@ tags:
   - "Cloudflare"
   - "walkthrough"
 description: "Connect to your Mac in any browser with Zero Trust security"
+dots_image: "2021-08-29-zero-trust-mac-browser.dots.svg"
 art:
   place: grid
   props: [padlock]

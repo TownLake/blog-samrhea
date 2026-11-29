@@ -9,6 +9,7 @@ tags:
   - "portugal"
   - hits
 description: "Homesick for not Austin."
+dots_image: "2020-02-21-dog-parties-in-portugal.dots.svg"
 art:
   place: lisbon
   props:

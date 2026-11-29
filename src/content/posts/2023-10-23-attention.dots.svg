@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- An hourglass. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(44 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-12 7H12Q12 18 3 26Q12 34 12 45H-12Q-12 34 -3 26Q-12 18 -12 7Z" stroke-width="4"/>
+      <path d="M-9 15H9Q7 21 0 25Q-7 21 -9 15Z" stroke-width="4"/>
+      <path d="M-10 45Q-7 38 0 36Q7 38 10 45Z" stroke-width="4"/>
+      <path d="M-1 25h2v12h-2z" stroke-width="4"/>
+      <path d="M-15 4h30v3h-30z" stroke-width="4"/>
+      <path d="M-15 45h30v3h-30z" stroke-width="4"/>
+    </g>
+    <path d="M-12 7H12Q12 18 3 26Q12 34 12 45H-12Q-12 34 -3 26Q-12 18 -12 7Z" fill="#808080"/>
+    <path d="M-9 15H9Q7 21 0 25Q-7 21 -9 15Z" fill="#ffffff"/>
+    <path d="M-10 45Q-7 38 0 36Q7 38 10 45Z" fill="#ffffff"/>
+    <path d="M-1 25h2v12h-2z" fill="#ffffff"/>
+    <path d="M-15 4h30v3h-30z" fill="#ffffff"/>
+    <path d="M-15 45h30v3h-30z" fill="#ffffff"/>
+  </g>
+</svg>

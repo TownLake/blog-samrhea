@@ -25,6 +25,7 @@ book:
     - "Austin"
     - "London"
 
+dots_image: "2023-10-07-threat-vector.dots.svg"
 art:
   place: grid
   props: [laptop]

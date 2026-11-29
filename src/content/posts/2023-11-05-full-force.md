@@ -24,6 +24,7 @@ book:
     - "San Francisco"
     - "Sintra"
 
+dots_image: "2023-11-05-full-force.dots.svg"
 art:
   place: desert
   props: [pickaxe]

@@ -24,6 +24,7 @@ book:
     - "Lisbon"
     - "Sintra"
 
+dots_image: "2026-02-01-heavens-river.dots.svg"
 art:
   place: hills
   props: [beaver]

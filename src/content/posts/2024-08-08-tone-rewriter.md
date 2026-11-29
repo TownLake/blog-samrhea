@@ -9,6 +9,7 @@ tags:
   - "technology"
 description: "iOS 18 features before iOS 18."
 
+dots_image: "2024-08-08-tone-rewriter.dots.svg"
 art:
   place: grid
   props: [pencil]

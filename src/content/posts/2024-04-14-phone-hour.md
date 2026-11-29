@@ -10,6 +10,7 @@ tags:
   - "time"
 description: "Okay, let's try an audacious goal."
 
+dots_image: "2024-04-14-phone-hour.dots.svg"
 art:
   place: grid
   props: [stopwatch]

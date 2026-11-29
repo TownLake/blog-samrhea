@@ -9,6 +9,7 @@ tags:
   - "work"
 description: "Just find people you like and do hard things with them."
 
+dots_image: "2024-05-20-american-titles.dots.svg"
 art:
   place: city
   time: day

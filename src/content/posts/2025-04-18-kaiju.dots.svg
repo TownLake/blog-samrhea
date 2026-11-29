@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A very large lizard. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(47 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-33 46L-18 30Q-10 20 2 22L6 12Q8 5 16 5L27 9V15L16 17L14 24Q17 34 9 40V47H3V41H-6V47H-12V38Q-22 40 -33 46Z" stroke-width="4"/>
+      <path d="M-16 27L-13 19L-9 24Z" stroke-width="4"/>
+      <path d="M-8 23L-4 15L0 21Z" stroke-width="4"/>
+      <path d="M2 20L5 13L8 17Z" stroke-width="4"/>
+      <path d="M13 24h7v2.5h-7z" stroke-width="4"/>
+    </g>
+    <path d="M-33 46L-18 30Q-10 20 2 22L6 12Q8 5 16 5L27 9V15L16 17L14 24Q17 34 9 40V47H3V41H-6V47H-12V38Q-22 40 -33 46Z" fill="#ffffff"/>
+    <path d="M-16 27L-13 19L-9 24Z" fill="#b8b8b8"/>
+    <path d="M-8 23L-4 15L0 21Z" fill="#b8b8b8"/>
+    <path d="M2 20L5 13L8 17Z" fill="#b8b8b8"/>
+    <path d="M16.5 10a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0z" fill="#000"/>
+    <path d="M13 24h7v2.5h-7z" fill="#ffffff"/>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A flask. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(100 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-5 6H5V20L18 43Q20 47 15 47H-15Q-20 47 -18 43L-5 20Z" stroke-width="4"/>
+      <path d="M-12 32H12L18 43Q20 47 15 47H-15Q-20 47 -18 43Z" stroke-width="4"/>
+      <path d="M-7 4h14v3h-14z" stroke-width="4"/>
+      <path d="M-1 25a2 2 0 1 0 4 0a2 2 0 1 0 -4 0z" stroke-width="4"/>
+      <path d="M-2.5 15a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0z" stroke-width="4"/>
+    </g>
+    <path d="M-5 6H5V20L18 43Q20 47 15 47H-15Q-20 47 -18 43L-5 20Z" fill="#808080"/>
+    <path d="M-12 32H12L18 43Q20 47 15 47H-15Q-20 47 -18 43Z" fill="#ffffff"/>
+    <path d="M-7 4h14v3h-14z" fill="#ffffff"/>
+    <path d="M-7 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0z" fill="#000"/>
+    <path d="M3.4 37a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0z" fill="#000"/>
+    <path d="M-1 25a2 2 0 1 0 4 0a2 2 0 1 0 -4 0z" fill="#ffffff"/>
+    <path d="M-2.5 15a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0z" fill="#ffffff"/>
+  </g>
+</svg>

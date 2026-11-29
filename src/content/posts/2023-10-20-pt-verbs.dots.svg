@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- Mountains. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(88 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-42 47L-14 11L3 33L14 18L42 47Z" stroke-width="4"/>
+      <path d="M-14 11L-23 23L-17 20L-12 25L-6 21Z" stroke-width="4"/>
+      <path d="M14 18L7 27L12 25L17 28L21 25Z" stroke-width="4"/>
+    </g>
+    <path d="M-42 47L-14 11L3 33L14 18L42 47Z" fill="#b8b8b8"/>
+    <path d="M-14 11L-23 23L-17 20L-12 25L-6 21Z" fill="#ffffff"/>
+    <path d="M14 18L7 27L12 25L17 28L21 25Z" fill="#ffffff"/>
+  </g>
+</svg>

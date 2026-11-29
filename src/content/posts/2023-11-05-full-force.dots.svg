@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A pickaxe. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(58 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-2 12h4v37h-4z" stroke-width="4"/>
+      <path d="M-26 24Q0 0 26 24Q0 11 -26 24Z" stroke-width="4"/>
+      <path d="M-3.5 8h7v8h-7z" stroke-width="4"/>
+    </g>
+    <path d="M-2 12h4v37h-4z" fill="#ffffff"/>
+    <path d="M-26 24Q0 0 26 24Q0 11 -26 24Z" fill="#ffffff"/>
+    <path d="M-3.5 8h7v8h-7z" fill="#ffffff"/>
+  </g>
+</svg>

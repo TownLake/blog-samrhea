@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A smart watch with a robot on it. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(34 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-9 1h18v50h-18z" stroke-width="4"/>
+      <path d="M15 20h3v7h-3z" stroke-width="4"/>
+      <path d="M-8 11h16q7 0 7 7v16q0 7 -7 7h-16q-7 0 -7 -7v-16q0 -7 7 -7z" stroke-width="4"/>
+      <path d="M-7 20h4.5v4.5h-4.5z" stroke-width="4"/>
+      <path d="M2.5 20h4.5v4.5h-4.5z" stroke-width="4"/>
+      <path d="M-6 30h12v2.5h-12z" stroke-width="4"/>
+    </g>
+    <path d="M-9 1h18v50h-18z" fill="#b8b8b8"/>
+    <path d="M15 20h3v7h-3z" fill="#ffffff"/>
+    <path d="M-8 11h16q7 0 7 7v16q0 7 -7 7h-16q-7 0 -7 -7v-16q0 -7 7 -7z" fill="#ffffff"/>
+    <path d="M-7.5 14.5h15q4 0 4 4v15q0 4 -4 4h-15q-4 0 -4 -4v-15q0 -4 4 -4z" fill="#000"/>
+    <path d="M-7 20h4.5v4.5h-4.5z" fill="#ffffff"/>
+    <path d="M2.5 20h4.5v4.5h-4.5z" fill="#ffffff"/>
+    <path d="M-6 30h12v2.5h-12z" fill="#ffffff"/>
+  </g>
+</svg>

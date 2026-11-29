@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 52">
+  <!-- A flying saucer. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g transform="translate(83 0)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#000" stroke="#000">
+      <path d="M-10 30L-21 51H21L10 30Z" stroke-width="4"/>
+      <path d="M-11 20Q-11 7 0 7Q11 7 11 20Z" stroke-width="4"/>
+      <path d="M-31 24a31 7 0 1 0 62 0a31 7 0 1 0 -62 0z" stroke-width="4"/>
+    </g>
+    <path d="M-10 30L-21 51H21L10 30Z" fill="#808080"/>
+    <path d="M-11 20Q-11 7 0 7Q11 7 11 20Z" fill="#ffffff"/>
+    <path d="M-31 24a31 7 0 1 0 62 0a31 7 0 1 0 -62 0z" fill="#b8b8b8"/>
+    <path d="M-21 24a2 2 0 1 0 4 0a2 2 0 1 0 -4 0z" fill="#000"/>
+    <path d="M-8.5 25a2 2 0 1 0 4 0a2 2 0 1 0 -4 0z" fill="#000"/>
+    <path d="M4.5 25a2 2 0 1 0 4 0a2 2 0 1 0 -4 0z" fill="#000"/>
+    <path d="M17 24a2 2 0 1 0 4 0a2 2 0 1 0 -4 0z" fill="#000"/>
+  </g>
+</svg>

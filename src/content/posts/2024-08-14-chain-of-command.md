@@ -24,6 +24,7 @@ book:
     - "Sintra"
     - "TAP flights to and from Paris"
 
+dots_image: "2024-08-14-chain-of-command.dots.svg"
 art:
   place: grid
   props: [pill]

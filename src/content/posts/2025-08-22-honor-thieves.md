@@ -23,6 +23,7 @@ book:
     - "Lisbon"
     - "London"
 
+dots_image: "2025-08-22-honor-thieves.dots.svg"
 art:
   place: space
   props: [planet]

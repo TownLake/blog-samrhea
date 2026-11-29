@@ -4,23 +4,22 @@
   "version": "0.0.1",
   "private": true,
   "scripts": {
-    "dev": "astro dev",
-    "build": "node scripts/image-sizes.mjs && astro check && astro build && node scripts/check-links.mjs",
-    "preview": "astro build && wrangler dev",
-    "deploy": "wrangler deploy"
+    "dev": "node scripts/dots.mjs && astro dev",
+    "build": "node scripts/image-sizes.mjs && node scripts/dots.mjs && astro check && astro build && node scripts/check-links.mjs",
+    "preview": "node scripts/dots.mjs && astro build && wrangler dev",
+    "deploy": "wrangler deploy",
+    "dots": "node scripts/dots.mjs"
   },
   "dependencies": {
     "@astrojs/markdown-satteri": "^0.4.3",
     "@astrojs/rss": "^4.0.19",
     "@astrojs/sitemap": "^3.7.4",
-    "@tailwindcss/typography": "^0.5.20",
-    "@tailwindcss/vite": "^4.3.3",
     "astro": "^7.3.8",
-    "satteri": "^0.10.5",
-    "tailwindcss": "^4.3.3"
+    "satteri": "^0.10.5"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.10",
+    "sharp": "^0.35.6",
     "typescript": "^6.0.3",
     "wrangler": "^4.151.0"
   }

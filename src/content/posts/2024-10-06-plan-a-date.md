@@ -12,6 +12,7 @@ tags:
   - "AI"
 description: "The least romantic way to plan a date"
 
+dots_image: "2024-10-06-plan-a-date.dots.svg"
 art:
   place: clouds
   props:

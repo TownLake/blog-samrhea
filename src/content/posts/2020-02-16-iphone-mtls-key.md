@@ -11,6 +11,7 @@ tags:
   - "auth"
   - "Zero Trust"
 description: "Using Cloudflare Access and cfssl for seamless client auth."
+dots_image: "2020-02-16-iphone-mtls-key.dots.svg"
 art:
   place: grid
   props: [key]

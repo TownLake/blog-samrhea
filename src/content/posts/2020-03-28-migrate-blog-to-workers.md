@@ -11,6 +11,7 @@ tags:
   - "Workers"
   - "serverless"
 description: "A weekend project for a better, faster blog."
+dots_image: "2020-03-28-migrate-blog-to-workers.dots.svg"
 art:
   place: space
   props: [rocket]

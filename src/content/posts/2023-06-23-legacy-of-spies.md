@@ -23,6 +23,7 @@ book:
     - "Sintra"
     - "Lisbon"
 
+dots_image: "2023-06-23-legacy-of-spies.dots.svg"
 art:
   place: city
   time: night

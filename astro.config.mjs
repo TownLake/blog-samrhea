@@ -1,7 +1,6 @@
 import { defineConfig, fontProviders } from 'astro/config';
 import { satteri } from '@astrojs/markdown-satteri';
 import sitemap from '@astrojs/sitemap';
-import tailwindcss from '@tailwindcss/vite';
 import { bookDetails } from './src/markdown/book-details.ts';
 import { dashes } from './src/markdown/dashes.ts';
 import { images } from './src/markdown/images.ts';
@@ -12,36 +11,36 @@ export default defineConfig({
   markdown: {
     processor: satteri({
       features: { smartPunctuation: { dashes: false } },
-      // Both themes are emitted as CSS variables; global.css picks one by color scheme.
+      // The theme is monochrome: global.css overrides the token colours Shiki writes.
       shikiConfig: { themes: { light: 'vitesse-light', dark: 'vitesse-dark' }, defaultColor: false },
       mdastPlugins: [dashes, bookDetails],
       hastPlugins: [images],
     }),
   },
+  // Self-hosted: the files are downloaded at build time and served from /_astro/fonts/.
   fonts: [
     {
       provider: fontProviders.fontsource(),
       name: 'Inter',
       cssVariable: '--font-inter',
-      weights: ['100 900'],
+      weights: [400, 500],
       styles: ['normal', 'italic'],
       subsets: ['latin', 'latin-ext'],
+      display: 'swap',
       fallbacks: ['system-ui', '-apple-system', 'sans-serif'],
     },
     {
       provider: fontProviders.fontsource(),
-      name: 'Newsreader',
-      cssVariable: '--font-newsreader',
-      weights: ['200 800'],
-      styles: ['normal', 'italic'],
+      name: 'JetBrains Mono',
+      cssVariable: '--font-jetbrains-mono',
+      weights: [400],
+      styles: ['normal'],
       subsets: ['latin', 'latin-ext'],
-      fallbacks: ['Georgia', 'serif'],
+      display: 'swap',
+      fallbacks: ['ui-monospace', 'SF Mono', 'Menlo', 'monospace'],
     },
   ],
   prefetch: {
     defaultStrategy: 'hover',
-  },
-  vite: {
-    plugins: [tailwindcss()],
   },
 });
