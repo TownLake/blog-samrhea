@@ -19,6 +19,8 @@ wrangler.jsonc          # Static assets config (404 page handling)
 scripts/check-links.mjs # Fails the build on broken internal links
 scripts/image-sizes.mjs # Measures new Cloudflare Images photos into src/data/image-sizes.json
 scripts/dots.mjs        # Dot bands: each post's dot map, a static SVG of every band, and `npm run dots`
+scripts/drawings.mjs    # The dot-band drawings as shapes, one entry per post
+scripts/draw.mjs        # `npm run draw`: writes a post's drawing (SVG) from its entry and previews it
 public/
 ├── _redirects          # Old URLs (/category/, /tag/, /pages/, /post/) → current pages
 ├── _headers            # Long-lived caching for fingerprinted /_astro/ files
@@ -238,6 +240,15 @@ dots_image: "2023-08-26-benfica.dots.svg"
 
 The build turns the drawing into the same kind of dot map (`<post>.dots.png`). Commit both files.
 
+The drawings are generated. `scripts/drawings.mjs` has an entry per post: a list of shapes around x = 0 (fills, lines and black cuts in three tones), with reusable parts for the series (`toothbrush('26 Q1')` for a habits post, `books('2026')` for a reading list). To add one:
+
+1. Add an entry keyed by the post's file name. Copy a similar one. Take the subject from the post, as with its icon.
+2. `npm run draw -- --preview <word from the file name>` writes `dots-preview.png`: the band at the full column width and at a phone's. Look at both, and fix what doesn't read (the notes at the top of `drawings.mjs` say what tends to fail).
+3. `npm run draw -- <word>` writes `<post>.dots.svg`. It only writes the posts it's given, and the outline and the position (where the post's planet would have been) are worked out for you.
+4. Add `dots_image: "<post>.dots.svg"` to the post and run `npm run dots`.
+
+`npm run draw -- --check` lists any SVG that no longer matches its entry. Change the entry, not the SVG, or the next `npm run draw` will undo the edit. The jersey on the Benfica post is the one drawing made by hand, and has no entry.
+
 The same script writes a static SVG of every band's first frame to `public/dots/` (not committed). Pages show it until the canvas takes over, and for good without JavaScript. Band sizes live in three places that must agree: `.band` in `global.css` (with `--picture`, the width a post's picture is drawn at each height), `HOME`/`POST` in `scripts/dots.mjs`, and `data-pitch` in `Band.astro`.
 
 Preview a photo or a drawing before using it: `npm run dots -- photo.jpg --focus "50% 30%"` writes `dots-preview.png`. After changing a post's `dots_image` while the dev server is running, run `npm run dots`.
@@ -258,6 +269,7 @@ Preview a photo or a drawing before using it: `npm run dots -- photo.jpg --focus
 npm run dev      # draw the dot bands, then start the dev server
 npm run build    # measure new images, draw the dot bands, astro check, build to dist/, check internal links
 npm run dots     # redraw the dot bands; with a photo path or URL, preview it as dots in dots-preview.png
+npm run draw     # write and preview dot-band drawings from scripts/drawings.mjs (see Drawings)
 npm run preview  # Build, then serve dist/ with wrangler (same redirects, headers and 404 handling as production)
 ```
 

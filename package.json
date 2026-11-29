@@ -8,7 +8,8 @@
     "build": "node scripts/image-sizes.mjs && node scripts/dots.mjs && astro check && astro build && node scripts/check-links.mjs",
     "preview": "node scripts/dots.mjs && astro build && wrangler dev",
     "deploy": "wrangler deploy",
-    "dots": "node scripts/dots.mjs"
+    "dots": "node scripts/dots.mjs",
+    "draw": "node scripts/draw.mjs"
   },
   "dependencies": {
     "@astrojs/markdown-satteri": "^0.4.3",
