@@ -37,6 +37,7 @@ src/
 │   └── patents.json
 ├── art/                # N64-style post icons, rendered at build time (see Post Icons)
 ├── dots/band.js        # The dot band: the page script, and the maths scripts/dots.mjs draws with
+├── dots/home.dots.svg  # The drawing in the band every page but a post shares (a bridge)
 ├── lib/content.ts      # getEntries(), homepage FILTERS, formatDate()
 ├── markdown/
 │   ├── book-details.ts # Generates the reading-post intro and tables from `book` frontmatter
@@ -213,7 +214,7 @@ Post images are hosted on Cloudflare Images (`imagedelivery.net/BO71HffCLgVKrpfg
 
 The only decoration on the site is a band of pigment-coloured dots at the top of every page: a strict grid whose dot sizes follow a slow field, so dune shapes drift through it. `src/dots/band.js` draws it on a canvas and is the site's only page script.
 
-- Listing pages, About and 404 share one band: a planet, always the same (120px tall, 88px on phones, 6px pitch).
+- Listing pages, About and 404 share one band (120px tall, 88px on phones, 6px pitch): the 25 de Abril bridge under a moon. It's a drawing like a post's, `src/dots/home.dots.svg`, on a `viewBox="0 0 113 20"` canvas, and the build writes its dot map next to it (`home.dots.png`; commit both). Phones show about 77 units of its width, centred on the middle of what's drawn. Delete both files and the band is a planet again.
 - Each post has its own taller band (260px, 180px on phones, 5px pitch). Without a picture it's a planet whose position, size and dunes come from the post's slug.
 - A post can show a photo in dots instead:
 
@@ -249,7 +250,7 @@ The drawings are generated. `scripts/drawings.mjs` has an entry per post: a list
 
 `npm run draw -- --check` lists any SVG that no longer matches its entry. Change the entry, not the SVG, or the next `npm run draw` will undo the edit. The jersey on the Benfica post is the one drawing made by hand, and has no entry.
 
-The same script writes a static SVG of every band's first frame to `public/dots/` (not committed). Pages show it until the canvas takes over, and for good without JavaScript. Band sizes live in three places that must agree: `.band` in `global.css` (with `--picture`, the width a post's picture is drawn at each height), `HOME`/`POST` in `scripts/dots.mjs`, and `data-pitch` in `Band.astro`.
+The same script writes a static SVG of every band's first frame to `public/dots/` (not committed). Pages show it until the canvas takes over, and for good without JavaScript. Band sizes live in three places that must agree: `.band` in `global.css` (with `--picture`, the width a post's picture is drawn at each height), `HOME`/`POST` in `scripts/dots.mjs`, and `data-pitch` in `Band.astro`. The drawings' canvases follow from them: 136×52 for a post, 113×20 for the shared band.
 
 Preview a photo or a drawing before using it: `npm run dots -- photo.jpg --focus "50% 30%"` writes `dots-preview.png`. After changing a post's `dots_image` while the dev server is running, run `npm run dots`.
 

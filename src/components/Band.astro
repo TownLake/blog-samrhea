@@ -4,23 +4,27 @@ import type { CollectionEntry } from 'astro:content';
 import { scene, seedFor } from '../dots/band.js';
 
 interface Props {
-    /** A post gets its own taller band: its `dots_image` in dots, or a planet seeded by its slug. */
+    /**
+     * A post gets its own taller band: its `dots_image` in dots, or a planet seeded by its slug.
+     * Every other page shares one band: the drawing in src/dots/home.dots.svg, or a planet without it.
+     */
     post?: CollectionEntry<'posts'>;
 }
 
-// Dot maps are written next to their posts by scripts/dots.mjs.
-const maps = import.meta.glob<string>('/src/content/posts/**/*.dots.png', { eager: true, query: '?url', import: 'default' });
+// Dot maps are written next to their posts, and next to the shared band's drawing, by scripts/dots.mjs.
+const maps = import.meta.glob<string>(['/src/content/posts/**/*.dots.png', '/src/dots/home.dots.png'], { eager: true, query: '?url', import: 'default' });
 
 const { post } = Astro.props;
 const seed = post ? seedFor(post.id) : 0;
-const map = post?.data.dots_image ? maps[`/${post.filePath?.replace(/\.md$/, '.dots.png')}`] : undefined;
+const mapPath = post ? post.filePath!.replace(/\.md$/, '.dots.png') : 'src/dots/home.dots.png';
+const map = !post || post.data.dots_image ? maps[`/${mapPath}`] : undefined;
 if (post?.data.dots_image && !map) {
     throw new Error(`${post.filePath} has a dots_image but no dot map yet. Run "npm run dots".`);
 }
 // A band narrower than the full column shows part of its picture. The anchor (0 to 1) says which part: the
 // picture's focus, which the dot map records and the band centres on, or where the planet is.
 const anchor = map
-    ? Number(/tEXtdots\0\S+ ([\d.]+)/.exec(readFileSync(post!.filePath!.replace(/\.md$/, '.dots.png'), 'latin1'))?.[1] ?? 0.5)
+    ? Number(/tEXtdots\0\S+ ([\d.]+)/.exec(readFileSync(mapPath, 'latin1'))?.[1] ?? 0.5)
     : scene(seed).cx;
 ---
 

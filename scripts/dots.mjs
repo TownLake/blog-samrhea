@@ -3,7 +3,9 @@
 //   node scripts/dots.mjs                 For every post with `dots_image`, writes its dot map (a tiny
 //                                         greyscale PNG, one pixel per dot) next to the post. Then writes a
 //                                         static SVG of every band to public/dots/, shown until the page
-//                                         script takes over (and for good without JavaScript).
+//                                         script takes over (and for good without JavaScript). The band
+//                                         on every other page shows src/dots/home.dots.svg, a drawing on
+//                                         a 113×20 canvas, or a planet if that file is gone.
 //   npm run dots -- photo.jpg             Previews a photo or a drawing as dots in dots-preview.png.
 //       [--focus "x y"] [--out file.png]
 //
@@ -23,12 +25,14 @@ import { PALETTE, frame, grid, seedFor } from '../src/dots/band.js';
 const root = fileURLToPath(new URL('..', import.meta.url));
 const postsDir = join(root, 'src/content/posts');
 const outDir = join(root, 'public/dots');
+const homeDrawing = join(root, 'src/dots/home.dots.svg');
 
 /** Bands at the full column width. Their heights and pitches match `.band` in global.css. */
 const HOME = { w: 680, h: 120, pitch: 6 };
 const POST = { w: 680, h: 260, pitch: 5 };
-/** A post's dot map has one pixel per dot of the full-width band. */
+/** A dot map has one pixel per dot of the full-width band. */
 const COLS = POST.w / POST.pitch, ROWS = POST.h / POST.pitch;
+const HOME_COLS = Math.floor(HOME.w / HOME.pitch), HOME_ROWS = HOME.h / HOME.pitch;
 /** Bump to regenerate every dot map after changing how they're made. */
 const RECIPE = 'dots-1';
 const BACKGROUND = '#11100F';
@@ -66,15 +70,15 @@ async function dotMap(photo, focus) {
  * A drawing as a dot map: its greys and its transparency, one unit per dot, untouched. Unless a focus
  * is given, the anchor is the middle of what's drawn.
  */
-async function drawingMap(drawing, focus) {
-  const { data } = await sharp(drawing).resize(COLS, ROWS, { fit: 'fill' }).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
+async function drawingMap(drawing, focus, cols = COLS, rows = ROWS) {
+  const { data } = await sharp(drawing).resize(cols, rows, { fit: 'fill' }).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
   let weight = 0, sum = 0;
-  for (let k = 0; k < COLS * ROWS; k++) {
+  for (let k = 0; k < cols * rows; k++) {
     weight += data[k * 4 + 3];
-    sum += data[k * 4 + 3] * ((k % COLS) + 0.5);
+    sum += data[k * 4 + 3] * ((k % cols) + 0.5);
   }
-  const png = await sharp(data, { raw: { width: COLS, height: ROWS, channels: 4 } }).toColourspace('b-w').png({ compressionLevel: 9 }).toBuffer();
-  return { png, anchor: focus ? parseFocus(focus)[0] : weight ? sum / weight / COLS : 0.5 };
+  const png = await sharp(data, { raw: { width: cols, height: rows, channels: 4 } }).toColourspace('b-w').png({ compressionLevel: 9 }).toBuffer();
+  return { png, anchor: focus ? parseFocus(focus)[0] : weight ? sum / weight / cols : 0.5 };
 }
 
 const isDrawing = (ref) => /\.svg$/i.test(ref);
@@ -136,6 +140,17 @@ function field(frontMatter, key) {
   return (match?.[1] ?? match?.[2] ?? match?.[3])?.trim() || undefined;
 }
 
+/** Returns the dot map at `out`, making it first unless it carries `key`: a hash of what it's made from. */
+async function current(out, key, make) {
+  const existing = existsSync(out) ? readFileSync(out) : undefined;
+  if (existing && stampOf(existing)?.startsWith(`${key} `)) return existing;
+  const map = await make();
+  const png = stamp(map.png, `${key} ${map.anchor.toFixed(3)}`);
+  writeFileSync(out, png);
+  console.log(`dots: wrote ${relative(root, out)} (${png.length} bytes)`);
+  return png;
+}
+
 /** Makes sure a post's dot map is current and returns it. `ref` is a URL, or a path from the post or the repo root. */
 async function dotMapFor(file, ref, focus) {
   const out = join(postsDir, file.replace(/\.md$/, '.dots.png'));
@@ -149,13 +164,14 @@ async function dotMapFor(file, ref, focus) {
 
   const hash = createHash('sha1').update(`${RECIPE}|${ref}|${focus ?? ''}|`);
   const key = (local ? hash.update(readFileSync(local)) : hash).digest('hex');
-  if (existing && stampOf(existing)?.startsWith(`${key} `)) return existing;
+  return current(out, key, async () => mapOf(local ?? (await fetchPhoto(ref)), ref, focus));
+}
 
-  const map = await mapOf(local ?? (await fetchPhoto(ref)), ref, focus);
-  const png = stamp(map.png, `${key} ${map.anchor.toFixed(3)}`);
-  writeFileSync(out, png);
-  console.log(`dots: wrote ${relative(root, out)} (${png.length} bytes)`);
-  return png;
+/** The dot map of the drawing in the band every other page shares, if there is one. */
+async function homeMap() {
+  if (!existsSync(homeDrawing)) return;
+  const key = createHash('sha1').update(`${RECIPE}|home|`).update(readFileSync(homeDrawing)).digest('hex');
+  return pixels(await current(homeDrawing.replace(/\.svg$/, '.png'), key, () => drawingMap(homeDrawing, undefined, HOME_COLS, HOME_ROWS)));
 }
 
 async function build() {
@@ -166,7 +182,7 @@ async function build() {
     writeFileSync(path, contents);
   };
 
-  write('home', svg(HOME, 0));
+  write('home', svg(HOME, 0, await homeMap()));
   let pictures = 0, posts = 0;
   for (const file of readdirSync(postsDir).filter((name) => name.endsWith('.md'))) {
     const frontMatter = /^---\r?\n([\s\S]*?)\r?\n---/.exec(readFileSync(join(postsDir, file), 'utf8'))?.[1] ?? '';

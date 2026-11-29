@@ -192,11 +192,12 @@ img {
   position: relative;
   height: 120px;
   overflow: hidden;
+  --picture: 680px; /* how wide the band's picture is drawn at this height */
 }
 
 .band-post {
   height: 260px;
-  --picture: 680px; /* how wide a post's picture is drawn at this height */
+  --picture: 680px;
 }
 
 .band img,
@@ -638,6 +639,7 @@ main {
 @media (max-width: 600px) {
   .band {
     height: 88px;
+    --picture: 498.67px;
   }
 
   .band-post {

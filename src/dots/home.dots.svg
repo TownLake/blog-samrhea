@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 113 20">
+  <!-- The 25 de Abril bridge under a moon, for the band every page but a post shares. One unit is one dot: greys are dot sizes, and the dunes show where nothing is drawn. -->
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- A black edge clears the dunes from around the drawing. -->
+    <g fill="#000" stroke="#000" stroke-width="3">
+      <circle cx="84" cy="7" r="5"/>
+      <path d="M21.5 3Q39.5 25 57.5 3M21.5 3Q11.5 13 1 15M57.5 3Q67.5 13 78 15" fill="none" stroke-width="5"/>
+      <path d="M20 1h3v19h-3zM56 1h3v19h-3zM0 15h113v2H0z"/>
+    </g>
+    <!-- Moon -->
+    <circle cx="84" cy="7" r="5" fill="#fff"/>
+    <!-- Cables, towers and deck -->
+    <path d="M21.5 3Q39.5 25 57.5 3M21.5 3Q11.5 13 1 15M57.5 3Q67.5 13 78 15" fill="none" stroke="#fff" stroke-width="2"/>
+    <path d="M20 1h3v19h-3zM56 1h3v19h-3zM0 15h113v2H0z" fill="#fff"/>
+  </g>
+</svg>
