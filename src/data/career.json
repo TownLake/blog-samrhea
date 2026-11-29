@@ -12,7 +12,23 @@
         "title": "CIO",
         "period": "May 2026 - Present",
         "achievements": [
-          "Equip the builders."
+          "Equip the builders.",
+          [
+            "Deployed ",
+            {
+              "text": "Cloudflare OS",
+              "link": "https://blog.cloudflare.com/how-we-use-ai-with-cloudflare-os/"
+            },
+            " to equip our teams to safely rethink how they get work done with AI."
+          ],
+          [
+            "Ars Technica: ",
+            {
+              "text": "Cloudflare open-sources vibe-coding platform for people who aren't coders",
+              "link": "https://arstechnica.com/ai/2026/08/cloudflare-open-sources-vibe-coding-platform-for-people-who-arent-coders/"
+            },
+            "."
+          ]
         ]
       },
       {
@@ -20,7 +36,7 @@
         "title": "VP of Product",
         "period": "Jun 2024 - May 2026",
         "achievements": [
-          "Handed off the keys to Cloudflare Zero Trust to an amazing team I had built and returned to the lab. Helped build the future in the Emerging Technology and Incubation team at Cloudflare.",
+          "Handed off the keys to Cloudflare One to an amazing team I had assembled and returned to the lab. Rejoined the Emerging Technology and Incubation team at Cloudflare to work on new ideas.",
           [
             "Launched ",
             {
@@ -29,14 +45,13 @@
             },
             " to give publishers control of their content from AI bots."
           ],
-          "Helping build the future at Cloudflare. Also, Head of the Lisbon Office.",
-          "Cloudflare Research: our frontier technology group.",
-          "Cloudflare Privacy: making the Internet more private for anyone, anywhere.",
-          "Cloudflare Radar: our view into the Internet.",
-          "Cloudflare Blog: telling our story to a technical audience.",
-          "Cloudflare Documentation: our product content team that helps users understand our products.",
-          "Cloudflare Content Engineering: our team responsible for building the tools users need to learn how to best use Cloudflare.",
-          "Internal AI Czar: I get to experiment with how we use AI to build better products at Cloudflare."
+          [
+            {
+              "text": "Supporting the future of the open web with Ladybird and Omarchy",
+              "link": "https://blog.cloudflare.com/supporting-the-future-of-the-open-web/"
+            },
+            "."
+          ]
         ]
       },
       {

@@ -1,5 +1,12 @@
 [
   {
+    "id": "how-we-use-ai-with-cloudflare-os",
+    "title": "🟠⛅ How we're rethinking work at Cloudflare with Cloudflare OS",
+    "date": "2026-08-05",
+    "description": "We built Cloudflare OS to equip our teams to safely rethink how they get work done with AI.",
+    "url": "https://blog.cloudflare.com/how-we-use-ai-with-cloudflare-os/"
+  },
+  {
     "id": "open-source-sponsor",
     "title": "🟠⛅ Supporting the future of the open web: sponsoring Ladybird and Omarchy",
     "date": "2025-09-22",
